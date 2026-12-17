@@ -20,7 +20,8 @@ repository holds the Hebrew text, an English translation paragraph by paragraph,
 |---|---|---|---|
 | 1 | Title page and the publisher's preface (Warsaw 1894) | 3,431 | Hebrew only |
 | 2–6 | The author's preface; Gates 1–4 (the general introduction) | 4,537 | 17-Dec-2026, pilot: translated; terminology in `BRIEF.md`. Hebrew checked against the Warsaw 1894 scan (pp. XXXV–XXXVI, 1–10): 11 typing faults corrected; 7 uncertain readings marked ⚠, of which 6 are words that the print has as typed; page starts in `data/he/pages.tsv` |
-| 7–11 | Gates 5–9 | 18,305 | Hebrew only |
+| 7–9 | Gates 5–7 (intention and purpose; the spiritual sign; the nations and their gods) | 9,420 | 17-Dec-2026: translated, with sentence pairs (367 pairs). Hebrew checked against the Warsaw 1894 scan (pp. 10–30): 24 typing faults corrected, two false paragraph breaks in Gate 6 joined; 18 uncertain renderings marked ⚠ |
+| 10–11 | Gates 8–9 | 8,956 | Hebrew only |
 | 12–15 | Gate 10 (the Second Temple period) | 23,810 | Hebrew only |
 | 16–19 | Gate 11 (fourteen notes on the Bible and history) | 24,011 | Hebrew only |
 | 20–22 | Gate 12 (Philo and the Alexandrians) | 9,659 | Hebrew only |
@@ -64,9 +65,9 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   images, 1,200 px wide; committed, because CI does not have the scans). For a new part: add its rows to
   `pages.tsv`, run `scan_images.py`, add the part to `SCAN_CHECKED` in `scripts/config.py`.
   In part 1 only one word of the half-title was corrected (ונבון).
-- **Not yet done:** the check of parts 1 and 7–41 against the scan, and their page numbers; a comparison of the
+- **Not yet done:** the check of parts 1 and 10–41 against the scan, and their page numbers; a comparison of the
   doubtful words with the first edition (Lemberg 1851).
-- **Sentence view:** parts 2–6 have sentence pairs (292 pairs in 29 paragraph rows), for the Display option
+- **Sentence view:** parts 2–9 have sentence pairs (292 pairs in parts 2–6, 367 in parts 7–9), for the Display option
   "Sentences" of the site. `data/seg/part-NN.anchors.txt` is the source: for each pair, the first words of its
   Hebrew and of its English. The pair starts were written by hand (17-Dec-2026); a pair is a sentence or, in
   Krochmal's long periods, a clause. `py -3.13 -I scripts/seg_align.py apply N` writes `data/seg/part-NN.seg.json`,

@@ -5,7 +5,7 @@ type: dataset
 authors:
   - family-names: Brand
     given-names: Ezra
-abstract: "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, with an English translation paragraph by paragraph. Hebrew from Project Ben-Yehuda (Warsaw 1894)."
+abstract: "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, with an English translation paragraph by paragraph. Paragraph-aligned Hebrew and English, with sentence pairs; Hebrew from Project Ben-Yehuda, compared with the scan of Warsaw 1894."
 license: CC-BY-SA-4.0
 url: "https://openseforim.org/krochmal-moreh/"
 repository-code: "https://github.com/openseforim/krochmal-moreh"

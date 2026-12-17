@@ -96,6 +96,15 @@ run the full build.
 | המשכיל | the thinker, the intelligent reader | not "the maskil" |
 | ההמון | the multitude, the common people | |
 | נבוב / נלבב | the empty-headed / the wise-hearted | Job 11:12 |
+| תכלית חיצוני / פנימי; תכלית טבעי | external / inner purpose; natural purpose | Gate 5, after Kant, *Critique of Judgment* §§62–67 |
+| בעל תבנית; תבנית | organized being; organization | Gate 5 |
+| סבה פועלת / תכליתית / מיכאנית | efficient / final / mechanical cause | Gate 5 |
+| מסכים לתכלית | conformable to a purpose | Gate 5 |
+| ציור המחשבה / השכלי / התבוני | representation of thought / of the understanding / of reason | Gates 6–7 |
+| דבורי הסימן | the sign-words | Gate 6 |
+| האלהיים | the divines | Gate 6 |
+| רוח האומה; אלהי האומה; שר האומה | the spirit of the nation; the god of the nation; the prince of the nation | Gate 7; רוח is "spirit", רוחני "the spiritual" |
+| מנות, נחלות (רוחניות) | (spiritual) portions, inheritances | Gate 7 |
 
 Names: Moses our master; Ezra the Scribe; the Men of the Great Assembly; Simeon the Just; Antigonus of Sokho; the
 Hasmoneans; Judah Maccabee; John Hyrcanus; Alexander Jannaeus; Salome Alexandra; Aristobulus; Herod; Agrippa;
