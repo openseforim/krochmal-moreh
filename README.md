@@ -44,6 +44,12 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   (`VK665EXNdUwC`) and HathiTrust (record 100319247); Lemberg 1851 at archive.org (`morenevukhehaze00zunzgoog`). The
   research is in the candidate file
   [krochmal-moreh-nevukhe-ha-zeman.md](https://github.com/openseforim/candidates/blob/main/candidates/krochmal-moreh-nevukhe-ha-zeman.md).
+- **Maimonides against Galen (Gate 5):** Krochmal quotes the end of treatise 25 of *Pirkei Moshe* (the *Medical
+  Aphorisms*) in the medieval Hebrew translation of Nathan ha-Me'ati, from the print of his time (Lemberg;
+  the title page says 1804, the bibliographers date it about 1834), and corrects it as he goes: his text is not
+  the text of any edition. Not on Sefaria. Modern editions (in copyright): S. Muntner, Jerusalem 1959 (Hebrew);
+  G. Bos, *Medical Aphorisms: Treatises 22–25*, Provo 2017 (Arabic and English), and Leiden 2020 (Nathan's Hebrew).
+  The quotation was not compared with any of them.
 - **Translations that exist:** German by A. Lehnardt (Hamburg: Meiner, 2012, in copyright). English: none
   published; one by Elias Sacks and Lawrence Kaplan is under contract with Yale University Press
   ([University of Colorado, 5 Feb 2025](https://www.colorado.edu/jewishstudies/2025/02/05/elias-sacks-produce-first-english-translation-hebrew-philosophical-classic), no date given).
