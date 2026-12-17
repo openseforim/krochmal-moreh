@@ -1,0 +1,22 @@
+# part 18, rows 28-40 (agent c). Row 28 begins on p. 135, about the fourth line; p. 135 itself begins in row 27 (another agent's rows).
+fix	18	28	היא בידרנו, וזה	היא בידנו, וזה	print p. 135: בידנו
+doubt	18	29	שפירש הרמב"ן ז"ל	שפירש הרמב"ן ז"ל	print p. 135 has הרמב"ן as typed; Nahmanides has no commentary on Ecclesiastes; the reading of Eccl. 11:2 is perhaps Ibn Ezra's (ראב"ע)?
+page	18	31	לאמת ברור, שאין להשיב עליו	136	
+fix	18	33	היותר מוכרח לכל סדור	היותר מוכרח ומועיל לכל סדור	print p. 136: מוכרח ומועיל לכל סדור דורות (word missing in the typed text)
+page	18	35	ישובו במשנת סדר עולם, שעליה	137	
+fix	18	36	הנביאים שקורם החרבן	הנביאים שקודם החרבן	print p. 137: שקודם
+doubt	18	37	שבאמת אינו רואה כלל	שבאמת אינו רואה כלל	print p. 137 has רואה as typed; the sense asks perhaps for ראוי
+page	18	38	מאה שנים שהיתה. ארץ ישראל	138	
+fix	18	39	שעור תוזכר מאתנו	שעוד תוזכר מאתנו	print p. 138: שעוד
+fix	18	39	והחל האריך השטרות	והחל תאריך השטרות	print p. 138: תאריך (close crop)
+# Printer's errors that the typed text has put right (not reported as fixes):
+#   p. 135 (row 29): print מוא היונים, typed בוא.
+#   p. 136 (row 34): print בהיבורים, typed בחיבורים.
+#   p. 138 (row 38): print ההלמיים, typed התלמיים; print מכתבים והבירים, typed וחבורים (close crop).
+#   p. 138 (row 39): print ודחל, typed והחל; print ג' אלפים התכ"ח, typed תתכ"ח (3828, close crop); print ק"ע להאריך, typed לתאריך.
+#   p. 137 (row 37): the first letters of נמנה השנה האחת are damaged (could be read נטנה); typed נמנה kept.
+# Paragraph breaks: rows 28, 29, 31, 33, 35 begin a new paragraph in the print; rows 30, 34, 36-40 run on (all typed as + rows). Row 32 is the heading סימן ט (p. 136).
+# Row 40 ends on p. 138 before the heading סימן י; there is no p. 139 in these rows.
+# No notes of the edition: data/he/part-18.fn.he.txt does not exist.
+# Pages read: 135 (from line 4), 136, 137, 138 (to the heading סימן י). All lines read well.
+# Counts: page 3, fix 5, join 0, doubt 2.

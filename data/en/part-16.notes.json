@@ -1,0 +1,42 @@
+{
+ "13:1": {
+  "he": "שנקרא גם בפי ירמיה, יכניה עבדי",
+  "note": "No verse of Jeremiah calls Jeconiah \"my servant\" (searched in the Tanakh on disk). Jeremiah calls Nebuchadnezzar \"My servant\" (Jer 25:9; 27:6); Haggai 2:23 calls Zerubbabel, Jeconiah's grandson, \"My servant\". Krochmal's words are kept."
+ },
+ "20:1": {
+  "he": "כפי מחשבת גדולי ישראל",
+  "note": "Ibn Ezra on Isa 49:7 in Sefaria's text reads גולי ישראל (\"the exiles of Israel\"), not גדולי ישראל. Krochmal builds his explanation on \"the great men of Israel\", so his reading is kept."
+ },
+ "45:1": {
+  "he": "מורה על הנגיד הנזכר",
+  "note": "הנגיד gives no sense here. Read as הענין (\"the sense, the matter\") or הנגוד (\"the contrast\" of outside and inside books); translated \"the sense mentioned\". The print has this form."
+ },
+ "46:1": {
+  "he": "ומשולש בכתובים (ב\"ק כ\"ב ע\"ב)",
+  "note": "The passage that cites Ben Sira as \"a third time in the Writings\" is Bava Kamma 92b (כל עוף למינו ישכון), not 22b: read צ\"ב for כ\"ב. Krochmal's form is kept."
+ },
+ "49:1": {
+  "he": "כארבע וחמש שנים לפני השמד",
+  "note": "The print has \"about four and five years\". From the year 100 of the Seleucid era to the persecution in the year 145 (row 51) is 45 years; read כארבעים וחמש, \"about forty-five years\", as translated."
+ },
+ "53:1": {
+  "he": "והבית נחרב כנודע שנת ש\"פ לשטרות",
+  "note": "Krochmal follows the traditional count of 380 years from the start of the era of contracts to the destruction. By the Seleucid era of 312/311 BCE the destruction of 70 CE falls in the year 381/382; the bracket gives the year 380 by the formula."
+ },
+ "53:2": {
+  "he": "מזמן אלישוב הכהן הגדול",
+  "note": "The print has אלישוב; the high priest is אלישיב (Eliashib), as in row 49 and Neh 3:1. Translated Eliashib."
+ },
+ "56:1": {
+  "he": "מתחלת עהה בדבור סדרן",
+  "note": "עהה is no word; read עתה (\"now it begins\"), as translated. The print has this form."
+ },
+ "57:1": {
+  "he": "הנה יתכן שיהיו כל חלקיו ופרשיותיו נכתבים בעיקר וראשונה מסופר האחד בעצמו",
+  "note": "Literally \"that all its parts and sections were written in the main and at first by the one writer himself\". The reason that follows (Nehemiah speaks for himself from Neh 1 on) shows that the sense is that each part had its own writer, against the one book; translated so."
+ },
+ "58:1": {
+  "he": "וסוברים עליהם יועצים",
+  "note": "Ezra 4:5 has וסכרים, \"and they hired\"; the print's וסוברים is a misprint in the quotation. Translated by the verse."
+ }
+}

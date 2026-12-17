@@ -1,0 +1,17 @@
+# part 19, rows 1-24 (Gate 11, siman 10). Part 19 begins near the foot of p. 138 (heading "סימן י" and the first line of row 2).
+# The part has no notes of the edition (no data/he/part-19.fn.he.txt).
+page	19	2	וראיה ברורה מדברי חז"ל	139	
+page	19	5	הגוים שכניהם הרעים הקטנים	140	
+page	19	12	לשבטי ישראל מקדם, וכדרך	141	
+page	19	17	ימתק תוכן המזמורים ההם	142	
+page	19	23	והסלעים, ואז כתוב על	143	
+fix	19	4	שיקנום בשינוצחו	שיקנום כשינוצחו	p. 139
+fix	19	10	המקדש מירי האויבים	המקדש מידי האויבים	p. 140
+fix	19	12	המצפה כפני הבית	המצפה בפני הבית	p. 141
+fix	19	24	בבוא בכחירם ואלקים	בבוא בכחידס ואלקים	p. 143: the same name as בכחידס in rows 6 and 19
+fix	19	24	העם בשנה קע"א	העם בשנת קע"א	p. 143
+join	19	10			p. 140: row 9 ends "לא" and the print runs on "התחדש" in the same line
+# Printer's errors that the typed text has put right (not reported): row 4 p. 139 בר"ה על עמון (typed בד"ה); row 4 p. 139 בד"ת ובשער (typed בד"ה).
+# Row 10 p. 140 בעבידתם: the print has בעב·דתם with a broken letter (likely a yod); kept as typed. Row 15 p. 141 המתיחשים: the print has it as typed.
+# Pages read: 138 (foot), 139, 140, 141, 142, 143 (to the end of row 24, about mid-page). All read well.
+# Counts: page 5, fix 5, join 1, doubt 0.

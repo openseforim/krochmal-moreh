@@ -1,0 +1,70 @@
+{
+ "6:1": {
+  "he": "ודוד הפושע",
+  "note": "Read דוד as \"uncle\": Yose ben Yoezer was the uncle of Yaqim of Tserorot, whom Krochmal (Gate 10) identifies with Alcimus, the transgressor (Bereshit Rabbah 65:22)."
+ },
+ "13:1": {
+  "he": "בעשרין וכלתא ביה",
+  "note": "Megillat Ta'anit (Iyar) has בעשרין ותלתא ביה, \"on the twenty-third of it\", and 1 Macc 13:51 has the twenty-third of the second month. וכלתא is no word; translated as ותלתא."
+ },
+ "22:1": {
+  "he": "(במלאפום)",
+  "note": "*Melafum* is the Ashkenazi name of the vowel u (shuruk): the name is to be read Beth-Tsur, with u, not Beth-Tsor."
+ },
+ "25:1": {
+  "he": "יתר רעה",
+  "note": "The scholion of Megillat Ta'anit (Sivan) has יתד רעה, \"a harmful peg\" (a thorn in the side); יתר is a fault of one letter. Translated as יתד."
+ },
+ "29:1": {
+  "he": "דורו של שמד לדורו של חזקיה",
+  "note": "These words are not found in the texts on disk. Sanhedrin 20a compares the generation of Hezekiah with the generation of R. Judah bar Ilai, which came after the Hadrianic persecution; this is perhaps the passage that Krochmal means."
+ },
+ "30:1": {
+  "he": "השערתו",
+  "note": "The print has השערתו, \"his conjecture\"; the sense requires השערתי, \"my conjecture\", as at the end of the sentence. Translated as \"my\"."
+ },
+ "31:1": {
+  "he": "דעת לנכון נקל",
+  "note": "Allusion to Prov 14:6, ודעת לנבון נקל, \"knowledge is easy to the man of understanding\". The print has לנכון; translated by the verse."
+ },
+ "36:1": {
+  "he": "(פסחים קי\"א א')",
+  "note": "The dispute on where the Great Hallel begins (מהיכן הלל הגדול) is in Pesachim 118a, not 111a."
+ },
+ "42:1": {
+  "he": "ולא חששו לדעת הקודם לגבול זמן ששב אולי כולל",
+  "note": "The clause is obscure. Read: the sages did not trouble to fix which Hallel was earliest, and a time limit given in the tradition may have been meant to cover the whole collection. Rendered word for word."
+ },
+ "45:1": {
+  "he": "(ק\"ח ב')",
+  "note": "R. Yose's saying, \"May my portion be with those who complete the Hallel every day\", is in Shabbat 118b, not 108b."
+ },
+ "49:1": {
+  "he": "(שבת י\"ג)",
+  "note": "Only the storing away of Ezekiel is in Shabbat 13b. The sages' wish to store away Kohelet and Proverbs is in Shabbat 30b."
+ },
+ "53:1": {
+  "he": "המשנה בתוספתא סוף ידים",
+  "note": "The passage is in the Mishnah, Yadayim 4:8 (the end of the tractate), where the text on disk has צדוקי גלילי; Krochmal's מין גלילי is the reading of the censored prints. It is not found in the Tosefta on disk."
+ },
+ "60:1": {
+  "he": "ירושלמי שבת פרק ט' הלכה ד'",
+  "note": "The passage (the disciples of the House of Shammai killed disciples of the House of Hillel; the day as hard as the day of the calf) is in Yerushalmi Shabbat 1:4, not 9:4."
+ },
+ "60:2": {
+  "he": "(שבת קי\"ג ע\"ב)",
+  "note": "R. Joshua's \"they levelled the measure\" and R. Eliezer's \"they heaped up the measure\" are in Shabbat 153b, not 113b. In the Tosefta they are in Shabbat 1:8 (Lieberman 1:17)."
+ },
+ "61:1": {
+  "he": "(יומא כ\"ד)",
+  "note": "The story of the two priests who ran up the ramp is in Yoma 23a; \"the shedding of blood had become light\" is in Yoma 23b."
+ },
+ "61:2": {
+  "he": "וסיימו במשנה",
+  "note": "The story is a baraita (Yoma 23a; Tosefta Kippurim 1:12), not a mishnah. Krochmal may use \"mishnah\" in the wide sense of a tannaitic teaching."
+ },
+ "61:3": {
+  "he": "מפני מה מוסקין בטהרה ואין בוצרין בטהרה",
+  "note": "Shabbat 17a has the opposite order: Hillel asks why grapes are gathered in purity but olives are not (מפני מה בוצרין בטהרה ואין מוסקין בטהרה), and Shammai answers that he will decree uncleanness on the olive harvest too. Krochmal's wording is translated as it stands."
+ }
+}

@@ -1,0 +1,15 @@
+# Scan check of part 17 (Gate 11), rows 19-36. Row 19 begins in the middle of p. 116 (p. 116 begins in row 18, in the rows of the other agent).
+page	17	20	ייחסו האסיפה לעזרא בסוף ימיו	117
+page	17	22	מלכי היונים שבסוריא, תחת היותה	118
+fix	17	24	לא בלבר מצד	לא בלבד מצד	print p. 118: בלבד
+page	17	26	לבד זו של בנין; ומה היא	119
+doubt	17	28	(יחזקאל י"ח י"ד)	(יחזקאל י"ח י"ד)	print p. 119 has י"ח as typed (checked in a close crop), but the verse "נח דניאל ואיוב" is Ezek. 14:14 (י"ד י"ד)
+page	17	30	בדבור, באדין מלכא הצלח	120
+fix	17	30	ואין בה זכר	ואין בה שום זכר	print p. 120: "ואין בה שום / זכר לדניאל" (שום at the end of the line)
+fix	17	34	ומשונה עור זאת	ומשונה עוד זאת	print p. 120: עוד
+page	17	36	שבאלכסנדריא; מלחמותם וקורותם בבית	121
+# Note 5 (call in row 21, foot of p. 117): read against the print; the same as typed, no fault.
+# Paragraph breaks: rows 19, 21-36 are new (indented) paragraphs in print too; row 20 runs on in print (already a + row).
+# Row 36 ends on p. 121 with "רוב הרמזים הפרטיים." and row 37 (not mine) begins a new paragraph.
+# Pages read: 116 (from row 19), 117, 118, 119, 120, 121 (top). All lines read well.
+# Counts: page 5, fix 3, join 0, doubt 1.

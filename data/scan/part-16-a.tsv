@@ -1,0 +1,23 @@
+# part 16, rows 1-34 (Gate 11). Gate 11 begins at the top of p. 99 (Gate 10 ends on p. 98); my rows end in the lower half of p. 104.
+page	16	1	שער יא: חקר אבות	99	the heading of Gate 11 opens p. 99
+page	16	7	דרכנו כמונח קיום מוחלט	100
+page	16	10	החכם קצת דעתו, שגם	101
+page	16	18	ויאמר לי עבדי אתה	102
+page	16	23	שהוצרך עזרא ונחמיה לגדור	103
+page	16	28	סימן ג	104	p. 104 opens with the running head and the heading סימן ג; the page number in the head is not visible on the scan
+fix	16	9	ולבאר ולפי הצריך	ולבאר הצריך	p. 100: the print has ולבאר / הצריך בהם לבאור (no ולפי)
+fix	16	15	גם הרבור למשיחו	גם הדבור למשיחו	p. 101
+fix	16	16	לפי' הדעה האחרת	לפי' הדעת האחרת	p. 101: the print has הדעת (as in row 9 הדעת שכנגדה)
+fix	16	17	בצל יגו החביאני	בצל ידו החביאני	p. 101 (Isa. 49:2)
+fix	16	22	ווה קרוב מזה	וזה קרוב מזה	p. 102
+fix	16	23	(נ"ח ג' ה')	(נ"ה ג' ה')	p. 102: the print has נ"ה; Isa. 55:3-5 (הטו אזנכם ... חסדי דוד הנאמנים)
+fix	16	26	שאנחנו=שד"ל מכחישים	שאנחנו מכחישים	p. 103: "=שד"ל" is a handwritten pen note in the margin of the scanned copy, not printed
+join	16	6			p. 99: אברהם אבן עזרא בזה הענין is the second line of the one centred heading that begins in row 5
+doubt	16	1	שער יא: חקר אבות	+ (תוספת הערה לשער הקודם) and a motto	p. 99: under the heading the print has the subtitle (תוספת הערה לשער הקודם) and the motto שאל נא לדור ראשון וכונן לחקר אבותם: (איוב ח' ח'); neither is typed. A person must add them (a heading line and a > motto row)
+doubt	16	5	זמַן נבואות הנחמות שבחלק	(heading)	p. 99: rows 5-6 are the title of סימן ב, set as a centred heading in large type; typed as plain paragraphs
+# Printer's errors that the typed text has put right (not reported as fixes):
+# row 3 p. 99: מהחבאים (typed מתחבאִים), יהכן (typed יתכן), (בנחלהו) (typed בנחלתו), אדמת נסר (typed נכר).
+# The note (צד 40) / (צד 41) in the headings of rows 2 and 4 is printed so in the print.
+# No notes of the edition: data/he/part-16.fn.he.txt does not exist.
+# Pages read: 99, 100, 101, 102, 103, 104 (to the end of row 34). All read well.
+# Counts: page 6, fix 7, join 1, doubt 2.

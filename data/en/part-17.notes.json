@@ -1,0 +1,34 @@
+{
+ "4:1": {
+  "he": "ובהתחלת עזרא בט\"ז **ובשנת**",
+  "note": "The print has בט\"ז, which gives no sense here. The point is the opening of Ezra 1:1 with the conjunctive vav, ובשנת (\"And in the year\"), hard at the start of a book; perhaps read בו\"ו. Translated by that sense."
+ },
+ "10:1": {
+  "he": "(זכריה ב' ו')",
+  "note": "The words quoted, רץ דבר אל הנער הלז ... ולכבוד אהיה בתוכה, are Zechariah 2:8–9 (Hebrew numbering; 2:4–5 in English Bibles). Zechariah 2:6 is the measuring of Jerusalem that leads up to them. Krochmal's reference is kept."
+ },
+ "16:1": {
+  "he": "מאה ועשרים כהנים",
+  "note": "The print has כהנים, \"priests\". The tradition is \"a hundred and twenty elders (זקנים), and among them several prophets\" (Megillah 17b), as Krochmal himself quotes it in note 5. Translated as the print has it."
+ },
+ "28:1": {
+  "he": "(יחזקאל י\"ח י\"ד)",
+  "note": "The verse והיו שלשת האנשים האלה בתוכה נח דנאל ואיוב is Ezekiel 14:14 (again 14:20), not 18:14. Krochmal's reference is kept."
+ },
+ "36:1": {
+  "he": "מלחמותם וקורותם בבית",
+  "note": "בבית (\"in the house\") gives little sense; perhaps for ביניהם, \"among themselves\" (the wars of the Seleucids and the Ptolemies with each other, Dan 11). Translated by that sense."
+ },
+ "40:1": {
+  "he": "(ט' י')",
+  "note": "The verse על כן היהודים הפרוזים is Esther 9:19, not 9:10; the following numbers (כ, כג, כח ...) are the verses of chapter 9 in order. Krochmal's reference is kept."
+ },
+ "46:1": {
+  "he": "וד\"מ החת שנכתב",
+  "note": "החת is not a word; read תחת, \"instead of\", as in the parallel ותמורת later in the sentence. Translated so."
+ },
+ "46:2": {
+  "he": "כתוב בסגנון יו\"ד",
+  "note": "\"In the style of yod\" contradicts the sense: in Ezekiel (14:14, 14:20, 28:3) the name is written דנאל, without yod, against דניאל in Daniel. Read בלא יו\"ד or בחסרון יו\"ד; translated \"without yod\"."
+ }
+}

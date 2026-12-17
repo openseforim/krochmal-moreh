@@ -1,0 +1,34 @@
+{
+ "11:1": {
+  "he": "ממחבר אחר",
+  "note": "The print has אחר (\"by another author\"), which goes against the argument: Kohelet, unlike Proverbs and the Song, is one continuous work by a single author. Read as אחד, \"by one author\"."
+ },
+ "13:1": {
+  "he": "(מגלה ז' ב')",
+  "note": "The baraita of R. Simeon ben Menasia (קהלת אינו מטמא את הידים מפני שחכמתו של שלמה הוא) is in Megillah 7a. Krochmal's reference is kept."
+ },
+ "22:1": {
+  "he": "אמרה קהלת (ו' כ\"ז)",
+  "note": "אמרה קהלת is in Eccl 7:27, not 6:27. Krochmal's reference is kept."
+ },
+ "26:1": {
+  "he": "שבא עליה ללכדה דריוש הראשון ... מלחמת מאַראַטאָן",
+  "note": "Krochmal's account. In Herodotus (6.94–117) Darius did not lead the army at Marathon himself (Datis and Artaphernes did), the Persians did not besiege Athens, and of the ten generals half were against fighting (6.109), not all."
+ },
+ "28:1": {
+  "he": "עקקלעזיאסטיקאס",
+  "note": "The name Ecclesiasticus for Ben Sira is from the Latin Church (the Vulgate), not from the Septuagint, where the book is the Wisdom of Sirach. The word is given in the Greek form that Krochmal writes."
+ },
+ "29:1": {
+  "he": "כמו שפירש הרמב\"ן ז\"ל",
+  "note": "The print has הרמב\"ן. Naḥmanides wrote no commentary on Kohelet, and neither Rashi nor Ibn Ezra on Eccl 11:2 gives this reading (checked). Perhaps הרמב\"מ, R. Moses ben Menahem (Mendelssohn), whom Krochmal names in row 15 and who wrote a commentary on Kohelet (1770); not checked against that commentary."
+ },
+ "37:1": {
+  "he": "מה שבאמת אינו רואה כלל",
+  "note": "The print has רואה (\"sees\"), which gives no sense here. Read as ראוי: \"which in truth is not fitting at all\"."
+ },
+ "40:1": {
+  "he": "(ע\"ז י)",
+  "note": "The words of Seder Olam, מכאן ואילך צא וחשוב, with Rashi on them, are in Avodah Zarah 9a; the signs for equating the two reckonings follow on 9b. Krochmal's reference is kept."
+ }
+}

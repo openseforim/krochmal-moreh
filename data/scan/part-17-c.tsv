@@ -1,0 +1,24 @@
+# Scan check of part 17 (Gate 11), rows 37-48. Row 37 begins in the middle of p. 121 (about the fifth line); p. 121 begins in the rows of another agent.
+fix	17	38	אחר נכוכדנאצר,	אחר נבוכדנאצר,	print p. 121: נבוכדנאצר
+fix	17	39	והן הוא בשנה שלש	והן הוא בשנת שלש	print p. 121: בשנת שלש (close crop); the first one, בשנה חדה, is so in the print
+page	17	39	צד האגדה, מפאת שלא נסדרו	122
+# p. 122 line 2: the print has קבלום הסיפרים (printer's error); the typed הסופרים is right, not a fix
+fix	17	39	במו שהוא הדבר	כמו שהוא הדבר	print p. 122: כמו
+fix	17	40	לחשבו ער כה	לחשבו עד כה	print p. 122: עד כה
+fix	17	40	ניכרים למאד ברברי	ניכרים למאד בדברי	print p. 122: בדברי
+# p. 122: the print has שבו נכהב (printer's error); the typed נכתב in row 41 is right, not a fix
+page	17	41	בפסוקים אחרונים אלו קיום	123
+fix	17	43	והמונע הגרול,	והמונע הגדול,	print p. 123: הגדול
+page	17	44	וכאשר נתבונן עוד שם	124
+fix	17	44	הינו החלט	היינו החלט	print p. 124: היינו
+# p. 124: the print has ואומר עלית (printer's error); the typed עליה in row 44 is right, not a fix
+# p. 124: the print has זמן כהיבתו (printer's error); the typed כתיבתו in row 46 is right, not a fix
+doubt	17	46	וד"מ החת שנכתב	וד"מ החת שנכתב	print p. 124 has החת as typed (close crop), but the word looks wrong (perhaps התיבה or השם); a person should decide
+page	17	46	מתכונת המכתב הארמי, הנה	125
+fix	17	46	ממש ברברי האומרים	ממש בדברי האומרים	print p. 125: בדברי
+fix	17	47	הידועה נגר צור	הידועה נגד צור	print p. 125: נגד
+fix	17	48	יכפר בער השוגה	יכפר בעד השוגה	print p. 125: בעד
+# Note of the edition [^6] (call in row 43, p. 123; note at the foot of p. 123, runs on at the foot of p. 124): compared word by word; no difference found.
+# Row 48 ends the section on p. 125; Siman 8 (ספר קהלת) follows on the same page.
+# Pages read: 121 (from row 37), 122, 123, 124, 125 (to the end of row 48). All read well; close crops on p. 121 (בשנת) and p. 124 (החת, כהיבתו).
+# Counts: page 4, fix 10, join 0, doubt 1.

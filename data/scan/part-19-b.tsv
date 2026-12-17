@@ -1,0 +1,21 @@
+# Scan check of part 19 (Gate 11, notes), rows 25-44. Row 25 begins in the middle of p. 143 (p. 143 begins in row 23, in the rows of the other agent).
+fix	19	25	קסרי כת אדום	קסרי בת אדום	print: בת אדום (Megillat Ta'anit scholion)
+fix	19	28	ועור קרוב	ועוד קרוב
+doubt	19	28	שמהדורא שניה	שב?הדורא שניה	print looks like שבמהדורא, letters damaged; the typed form fits the syntax
+page	19	29	דרך מתי יצא דבר מפי	144
+fix	19	29	ספרו במשנתם	מסרו במשנתם
+fix	19	29	ליחס לצנועי	ליחס כל הספר כלו לדוד לבדו, כידוע לכל. ולזה יתכן ג"כ שמסרו הענין עוד ביותר דיוק לצנועי	a whole line of the print is missing in the typed text (p. 144)
+doubt	19	30	קובע השערתו	קובע השערת?	the last letter is blurred at the edge of the page; probably השערתי (with וסברתי)
+doubt	19	31	לנכון נקל	לנכון נקל	print as typed; the verse (Prov 14:6) has לנבון
+page	19	32	העולה ממשנת סוטה	145
+doubt	19	36	קי"א א') בהתחלתו	קי"א א'	print as typed; the passage on הלל הגדול is Pesahim 118a (קי"ח)
+page	19	39	יודע אך זאת נדע	146
+fix	19	39	יודע טבין	יודע מבין
+fix	19	40	נעזב לקגמונינו	נעזב לקדמונינו
+fix	19	41	אומר: המו"ע	אומר: חמו"ע	print: חמו"ע (Hananiah, Mishael and Azariah)
+page	19	43	שעליה יסד החכם לוצאטו	147
+fix	19	43	מרבנן האגדה	מרבנן דאגדה
+# Row 34: the print has a damaged המסומן (looks like המכומן); typed המסומן left as it is.
+# Part 19 has no file of notes of the edition (no part-19.fn.he.txt); no notes compared.
+# Pages read: 143 (from row 25) to 147 (row 44 ends on p. 147; row 45 also begins there). All rows read well.
+# Counts: page 4, fix 8, join 0, doubt 4.

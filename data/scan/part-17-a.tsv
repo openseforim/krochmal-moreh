@@ -1,0 +1,17 @@
+# part 17, rows 1-18 (Gate 11). Part 17 begins in the middle of p. 110 (row 1 "ג ואולם יש בהספר").
+page	17	3	א שנראה נכון שבאסיפה	111	
+page	17	8	שחלקנום, עם חשבון השנים	112	
+page	17	11	הספר שלנו, ורשם אותם	113	
+page	17	16	בעלי הגמרא והסימן קנד"ג	114	
+page	17	18	א הגם שאין ספק	115	
+fix	17	1	הפרסי**; זה בלי ספק	הפרסי**; וזה בלי ספק	p. 110: the print has וזה
+fix	17	8	מלכות פרס, היא תשעים	מלכות פרס, הוא תשעים	p. 112
+fix	17	9	בשגוש הומנים הבאים	בשגוש הזמנים הבאים	p. 112
+fix	17	17	לימי מצוקה היונים	לימי מצוקת היונים	p. 114
+join	17	15			p. 113: rows 14-15 are one heading in two lines of the print
+# Printer's errors that the typed text has put right (not reported): p. 110 שלשה דורוה (row 1); p. 111 הגדולית, יוהר (row 3), החהום (row 4), וההיחשם (row 6), כהובים (row 7); p. 112 יוהר (row 9); p. 114 הכונת for תכונת (row 16).
+# Row 16: the print has "מאה ועשרים כהנים" as typed (the Talmud says זקנים); kept. Row 18: the typed הַפסקא אָכנה"ג has stray vowel points; the print has none.
+# Note 4 (call in row 17; pp. 114-115, small type): fault: the typed "למלגות היונים" is "למלכות היונים" in the print (p. 115). The print has "הכינוי שמים", typed "הכנוי" (spelling only). The rest agrees.
+# Notes 5 and 6 have no call in rows 1-18 (not compared).
+# Pages read: 110 (from row 1), 111, 112, 113, 114, 115, 116 (to the end of row 18). All read well.
+# Counts: page 5, fix 4, join 1, doubt 0.

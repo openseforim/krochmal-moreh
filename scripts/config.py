@@ -43,10 +43,14 @@ PARTS = {
          "The end of the Hasmoneans, Herod and his house, the procurators", 187, 194),
     15: ("Gate 10: New every morning (4)",
          "The great revolt and the destruction, Yavneh, Bar Kokhba, down to the Mishnah", 194, 206),
-    16: ("Gate 11: The inquiry of the fathers (1)", "", 206, 262),
-    17: ("Gate 11: The inquiry of the fathers (2)", "", 262, 302),
-    18: ("Gate 11: The inquiry of the fathers (3)", "", 302, 329),
-    19: ("Gate 11: The inquiry of the fathers (4)", "", 329, 387),
+    16: ("Gate 11: The inquiry of the fathers (1)",
+         "The individual in the life of the nation; the date of Isaiah 40–66 and the hints of Ibn Ezra; Ezra", 206, 262),
+    17: ("Gate 11: The inquiry of the fathers (2)",
+         "The lists of Nehemiah, Chronicles, the Great Assembly; the Book of Daniel, scroll by scroll", 262, 302),
+    18: ("Gate 11: The inquiry of the fathers (3)",
+         "Kohelet: its date, its author, and how it came among the Writings", 302, 329),
+    19: ("Gate 11: The inquiry of the fathers (4)",
+         "The Psalms of the Second Temple period and the Hallel; the storing away of books", 329, 387),
     20: ("Gate 12: Riddles of old (1)", "", 387, 429),
     21: ("Gate 12: Riddles of old (2): Philo and the Greek sages", "", 429, 444),
     22: ("Gate 12: Riddles of old (3): the wisdom of the Alexandrians", "", 444, 452),
@@ -73,7 +77,7 @@ PARTS = {
 # the parts that are translated and built (the rest exist only as Hebrew in data/he/)
 DONE = [k for k in PARTS if __import__("pathlib").Path(__file__).resolve().parents[1].joinpath(
     "data", "en", f"part-{k:02d}.en.txt").exists()]
-REST = "Gates 11–17, the notes and the letters"
+REST = "Gates 12–17, the notes and the letters"
 
 ABOUT = """Naḥman Krochmal (1785–1840) of Żółkiew, in Galicia, the teacher of a generation of Galician maskilim, left
 <i>Moreh Nevukhei ha-Zeman</i>, "A Guide for the Perplexed of the Time", unfinished at his death. Leopold Zunz edited
@@ -115,7 +119,7 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "title": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*", "short_title": "*Moreh Nevukhei ha-Zeman*",
         "title_he": TITLE_HE,
         "author": "Naḥman Krochmal (1785–1840)",
-        "status_label": "In progress · the author's preface and Gates 1–10 of 17",
+        "status_label": "In progress · the author's preface and Gates 1–11 of 17",
         "start": "part-02.html", "start_label": "The author's preface",
         "summary": "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, "
                    "with an English translation paragraph by paragraph.",
@@ -126,4 +130,4 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # Parts whose Hebrew was compared with the scan of the base printing (data/he/pages.tsv).
-SCAN_CHECKED = set(range(2, 16))
+SCAN_CHECKED = set(range(2, 20))

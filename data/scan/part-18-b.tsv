@@ -1,0 +1,15 @@
+# Scan check of part 18 (Gate 11), rows 16-27. Row 16 begins in the lower half of p. 130 (p. 130 begins in the rows of the other agent); row 16 runs on in the print, as typed (+ row).
+fix	18	16	הטעם, כי לכל חפץ	הטעם, כי עת לכל חפץ	print p. 130: "כי עת לכל חפץ ועל כל המעשה שם" (Eccl. 3:17); the typed text left out עת
+page	18	17	ורבים כיוצא בם, הכונה	131
+fix	18	17	נאָטהווענדינקייט	נאָטהווענדיגקייט	print p. 131: ג (Notwendigkeit), checked in a close crop
+page	18	19	להספר, ואינם מן החתום	132
+page	18	22	סופרת, פוכרת; הנה	133
+fix	18	23	זרע דור מצוים	זרע דוד מצוים	print p. 133: דוד
+page	18	25	בדרך זה, מה שהוקשה	134
+page	18	27	שמוכרחים אנו להודות, שלפי	135
+# Printer's errors that the typed text has put right (not reported as fixes): p. 130 "החת השמש" (typed תחת השמש), p. 130 "והנה ההורה אמרה" (typed התורה).
+# Row 21 "בהזמן טוב": the first letter is broken in the print (p. 132); read as typed.
+# Rows 21 and 25 are typed as + rows; the print runs on in the same line there too. No join needed.
+# Part 18 has no file of edition notes (data/he/part-18.fn.he.txt does not exist).
+# Pages read: 130 (lower half), 131, 132, 133, 134, 135 (top lines). All read well.
+# Counts: page 5, fix 3, join 0, doubt 0.

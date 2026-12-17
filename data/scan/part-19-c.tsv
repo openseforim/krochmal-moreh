@@ -1,0 +1,16 @@
+# part 19, rows 45-61 (Gate 11, simanim 10 end to 14). Row 45 begins about two thirds down p. 147 (p. 147 began in row 44).
+# The part has no notes of the edition (no data/he/part-19.fn.he.txt).
+page	19	45	ברואיו ונסים נסתרים שהוא	148	
+page	19	50	שעליה, שחנניה בן חזקיה	149	
+page	19	55	ונבזה; מורה שהמדבר תלמיד	150	
+page	19	60	בדמים או בסכנת שפיכות	151	
+fix	19	51	דמגלת הענית עצמה	דמגלת תענית עצמה	p. 149
+fix	19	58	המלחמה במבואר בשער	המלחמה כמבואר בשער	p. 150
+fix	19	61	כלים יותר שפיכות דמים	כלים יותר משפיכות דמים	p. 151
+doubt	19	60	שבת פרק ט' הלכה ד'	שבת פרק מ' הלכה ד'	p. 150 last line: the print has מ' (broken?); the 18 decrees are in Yerushalmi Shabbat 1:4, so perhaps א'
+doubt	19	60	(שבת קי"ג ע"ב)	(שבת קי"ג ע"ב)	p. 151: print as typed, but "גדשו/מחקו סאה" is Bavli Shabbat 153b (קנ"ג)
+# Printer's errors that the typed text has put right (not reported): p. 147 row 45 הלקי (typed חלקי); p. 149 row 51 השלמתי (typed השלמתו); p. 150 row 58 עיד (typed עוד), והמלהמה; p. 150 row 60 בברייהות; p. 151 row 60 בההלה, בהוכפתא, נוהן, הוכף.
+# Not reported: row 61 (יומא כ"ד) as printed (the story is Yoma 23a).
+# Gate 11 ends on p. 151, a little above the middle of the page, after row 61 ("יכפר עון"); a rule, then the heading שער יב חידות מני קדם.
+# Pages read: 147 (from row 45), 148, 149, 150, 151 (to the end of the gate). All read well.
+# Counts: page 4, fix 3, join 0, doubt 2.

@@ -1,0 +1,26 @@
+# Scan check of part 16 (Gate 11), rows 35-59. Row 35 begins in the lower part of p. 104 (p. 104 begins in the rows of another agent).
+# The part has no notes of the edition (no part-16.fn.he.txt).
+page	16	36	מדבר לאגם מים ויכוננו עיר	105	row 36 runs on from p. 104
+fix	16	36	איזה ומן מסוים	איזה זמן מסוים	print p. 104: זמן
+fix	16	37	אחר הְוכִיר איך	אחר הזכיר איך	print p. 105: הזכיר (no points)
+fix	16	38	ויתבונן חסדי	ויתבוננו חסדי	print p. 105: ויתבוננו (as Ps. 107:43)
+# row 43: the print has 'ואמרו עלית' (printer's error); the typed עליה is right. Left.
+# row 43: the print has 'אותן הספרים שזכרנו אוהם' (broken ת); typed אותם is right. Left.
+doubt	16	43	ומאי טעמא	מאי טעמא	print p. 105: a faint mark before מאי, maybe no ו; look at the image
+page	16	43	לא בפירושי תורה והלכות שבאלו	106	p. 106 begins inside row 43 after '(אך'
+doubt	16	45	(ב"ק כ"ב ע"ב)	(ב"ק כ"ב ע"ב)	print as typed (checked in a crop); the passage 'ומשולש בכתובים' is Bava Kamma 92b, so כ"ב looks like a printer's error for צ"ב
+page	16	47	באושא אחר שבטל השמד	107
+fix	16	48	כהן ומן מועט	כהן זמן מועט	print p. 107: זמן
+fix	16	48	להיות שכהן	ולהיות שכהן	print p. 107: ולהיות
+page	16	50	בתחלת מלוך היונים, היו מתראים	108
+# row 51: the print has 'וא"כ דוא שמעון השני' (printer's error); typed הוא is right. Left.
+doubt	16	52	אלישוב הכהן	אלישוב הכהן	print p. 108 as typed; elsewhere (row 48) the name is אלישיב
+doubt	16	55	מתחלת עהה	מתחלת עהה	print p. 108 as typed; looks wrong, perhaps עתה
+page	16	55	כוונותיה וטעמיה כפי היכולת	109
+doubt	16	57	וסוברים עליהם	וסוברים עליהם	print p. 109 as typed (checked in a crop); Ezra 4:5 has וסכרים
+fix	16	58	בשנה שתים לדריוש	בשנת שתים לדריוש	print p. 109: בשנת (checked in a crop)
+page	16	58	הרשימה חותמת בעברי בספור	110
+# row 59: the print has 'שלא הכלל לבד' (broken ת); typed תכלל is right. Left.
+fix	16	59	) ומן י"ב שנה	) זמן י"ב שנה	print p. 110: זמן
+# Pages read: 104 (lower part), 105, 106, 107, 108, 109, 110 (to the end of row 59, mid p. 110). All read well.
+# Counts: page 6, fix 7, join 0, doubt 5.
