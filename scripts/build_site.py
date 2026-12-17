@@ -124,13 +124,13 @@ def warn_notes(num):
 
 def fmt_he(text):
     out = e(text, quote=False)
-    out = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", out)
+    out = re.sub(r"\*\*((?:[^*]|\*[^*]+\*)+?)\*\*(?!\*)", r"<b>\1</b>", out)
     return CALL.sub(lambda m: f'<sup class="fn"><a href="#fn-{m.group(1)}">{m.group(1)}</a></sup>', out)
 
 
 def fmt_en(text, row):
     """English: italics, citations as Sefaria links, [translator's references], note calls, ⚠ marks (ids per row)."""
-    text = re.sub(r"\*\*([^*]+)\*\*", "\x01\\1\x02", e(text, quote=False))   # **bold** (section letters)
+    text = re.sub(r"\*\*((?:[^*]|\*[^*]+\*)+?)\*\*(?!\*)", "\x01\\1\x02", e(text, quote=False))   # **bold** (section letters)
     text = cite.link_outside_osv(italics(text)).replace("\x01", "<b>").replace("\x02", "</b>")
     text = CALL.sub(lambda m: f'<sup class="fn" id="fnref-{m.group(1)}"><a href="#fn-{m.group(1)}">{m.group(1)}</a></sup>',
                     text)
