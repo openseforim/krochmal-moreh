@@ -122,3 +122,5 @@ Naḥmanides (רמב"ן); Judah Halevi (ריה"ל, the *Kuzari*); Leopold Zunz; 
 The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.
 
 **Spelling of tractates in bracketed references.** The linker knows "Ma'aser Sheni" and "Ma'aserot" with the apostrophe, not "Maaser Sheni": write the form with the apostrophe, and look at the built page (`docs/part-NN.html`) to see that each bracketed reference became a link. A phrase that the search tool gives only as a fuzzy lead (score under 1) is not "not found": read the passage (e.g. התירו פרושין את הדבר, Sanhedrin 82b, found with ן for ם).
+
+**Judah or Judea** (owner, 17-Dec-2026). יהודה, ארץ יהודה as the land in the Greek and Roman periods (from Alexander on) is "Judea" ("king in Judea", "the procurator of Judea", "the hill country of Judea"). Keep "Judah" for a person (Judah the Maccabee, Judah the Galilean, R. Judah), for the tribe and the biblical kingdom, and inside a quotation from the Bible or from 1 Maccabees.
