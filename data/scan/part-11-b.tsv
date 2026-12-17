@@ -1,0 +1,18 @@
+# Scan check of part 11 (Gate 9), rows 13-26. Row 13 begins near the foot of p. 43 (p. 43 begins in the rows of the other agent).
+page	11	13	מצד אחד היה להם לשטן	44
+fix	11	13	תפושה בירי קבוץ	תפושה בידי קבוץ	print p. 43: בידי
+page	11	16	מעליהם עכ"פ במה שהיה מגיע	45
+fix	11	18	מימיו עד בשבעה דורות	מימיו עד כשבעה דורות	print p. 45: כשבעה (checked in a close crop)
+page	11	19	גולים שהתיחסו לכהונה או ללויה	46
+page	11	21	גרזים וכמו שיבוא	47	row 21 ends in the first line of p. 47; row 22 runs on in the same line (already a + row)
+page	11	24	שבע שנים. ועוד נמצא ליוסף	48
+fix	11	26	החשמונאים אילך	החשמונאים ואילך	print p. 48: ואילך (checked in a close crop)
+# Printer's errors that the typed text has put right (not reported as fixes):
+#   p. 44 line 1 (row 13): print מצד אחר, typed מצד אחד (correct: "מצד אחד ... ומצד שני").
+#   p. 45 (row 17): print מטוכותיו, typed מטובותיו.  p. 47 line 3 (row 22): print הטוכים, typed הטובים.
+#   p. 43 (row 13): print וכזמן מאוהר (broken letters), typed ובזמן מאוחר.
+# Checked and the same as typed: row 20 (שפה משפת בני חם) - print has משפת.
+# Paragraph breaks: rows 14-26 are all + rows, and the print runs on in each case; row 13 is a new paragraph in print too.
+# The gate ends on p. 48, about two thirds down the page, with "מאתים ושמונים שנה" and a rule; the rest of p. 48 is blank.
+# Pages read: 43 (lower half), 44, 45, 46, 47, 48. All lines read well. No notes of the edition in these rows.
+# Counts: page 5, fix 3, join 0, doubt 0.

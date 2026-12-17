@@ -1,0 +1,19 @@
+# part 10, rows 16-31 (Gate 8). Row 16 begins in the middle of p. 34 (p. 34 begins in row 14, part-10-a.tsv gives it).
+page	10	17	שבעבודות אלו נראה שהיתה בעיר	35	the print splits הגדולה | שבעבודות at the page break
+page	10	20	נאמן לה' מלט את הכל	36	the print has "אמן" at the head of the page (see the comment below)
+page	10	23	כי לא יכול לבנות בית	37
+page	10	25	ובבית עולמים, הכלל, שהכין	38
+page	10	28	שכני א"י הרעים, קמו	39
+fix	10	16	ולמשפחה לביה אב	ולמשפחה לבית אב	print: לבית אב (p. 34)
+fix	10	17	בהם מקרש ומזבח	בהם מקדש ומזבח	print: מקדש (p. 34)
+fix	10	18	בנצחון גרעון מצינו	בנצחון גדעון מצינו	print clear: גדעון (p. 35)
+fix	10	21	בידר כל העם	ביד כל העם	print: ביד כל העם (p. 36)
+fix	10	29	למען החכם באחריתך	למען תחכם באחריתך	print: תחכם (p. 39; Prov. 19:20)
+doubt	10	16	על ידי נשים וזקנים	נשים	the print has נשים as typed; the sense asks for נשיאים (heads of the tribes)
+doubt	10	26	בעצמם ובכלותם שום	בעצמם ובכלוהם שום	p. 38: the print reads ובכלוהם (or ובכלותם with a worn ת); perhaps meant ובכללותם
+doubt	10	30	***	(no mark)	the print has no break mark between row 29 and row 31; a short rule stands only after row 31, at the end of the gate
+# Not reported: row 20 the print has "נביא | אמן לה'" (the נ of נאמן is missing at the head of p. 36), a printer's error; the typed text has נאמן (1 Sam. 3:20).
+# Rows 17-23, 25-29, 31 are typed as continuations or new paragraphs as in the print; rows 16, 24 and 31 begin new paragraphs in the print too. No join needed.
+# Gate 8 ends on p. 39, about mid-page (after row 31 "... שע"ה שנה. —"); the heading שער ט (מועדי עם עולם) follows on the same page.
+# Pages read: 34 (from row 16), 35, 36, 37, 38, 39 (to the end of the gate). All pages read well.
+# Counts: page 5, fix 5, join 0, doubt 3.

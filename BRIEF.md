@@ -88,6 +88,8 @@ run the full build.
 | עם עולם | the eternal people | Gates 8–9 |
 | צמיחה, עוז (גבורה), כליון / ירידה | growth, strength, decline | the three ages of every nation (Gate 8) |
 | מועד, מועדים | age, ages (of a nation's history) | |
+| מועד הצמיחה והגידול; מועד העוז והמפעל; מועד ההתוך והכליון | the age of growth and development (increase); the age of strength and achievement; the age of dissolution and decline | Gates 8–9, the names of the three ages |
+| (סימן א.) in Gates 8–10 | (Note 1): Krochmal.s numbered notes, which are Gate 11 | |
 | הגוים, האומות | the nations | |
 | חכמת ישראל | the science of Judaism | *Wissenschaft des Judentums* |
 | הרב, הרמב"ם; המורה | Maimonides; the *Guide* | |

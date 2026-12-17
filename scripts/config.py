@@ -31,8 +31,10 @@ PARTS = {
         "All faith is in the spiritual; the sign-words of the Torah: speech, the holy, the pure", 116, 133),
     9: ("Gate 7: The nations and their gods",
         "The spirit of a nation and its god; the absolute spiritual as the portion of Israel", 133, 146),
-    10: ("Gate 8: The eternal people and its ages", "", 146, 158),
-    11: ("Gate 9: The ages of the eternal people", "", 158, 165),
+    10: ("Gate 8: The eternal people and its ages",
+         "The three ages of every nation; the first cycle of Israel, from the patriarchs to the fall of the First Temple", 146, 158),
+    11: ("Gate 9: The ages of the eternal people",
+         "The age of growth of the second cycle: the exile in Babylon, the return, Ezra and Nehemiah, down to Alexander", 158, 165),
     12: ("Gate 10: New every morning (1)", "", 165, 179),
     13: ("Gate 10: New every morning (2)", "", 179, 187),
     14: ("Gate 10: New every morning (3)", "", 187, 194),
@@ -67,7 +69,7 @@ PARTS = {
 # the parts that are translated and built (the rest exist only as Hebrew in data/he/)
 DONE = [k for k in PARTS if __import__("pathlib").Path(__file__).resolve().parents[1].joinpath(
     "data", "en", f"part-{k:02d}.en.txt").exists()]
-REST = "Gates 8–17, the notes and the letters"
+REST = "Gates 10–17, the notes and the letters"
 
 ABOUT = """Naḥman Krochmal (1785–1840) of Żółkiew, in Galicia, the teacher of a generation of Galician maskilim, left
 <i>Moreh Nevukhei ha-Zeman</i>, "A Guide for the Perplexed of the Time", unfinished at his death. Leopold Zunz edited
@@ -109,7 +111,7 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "title": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*", "short_title": "*Moreh Nevukhei ha-Zeman*",
         "title_he": TITLE_HE,
         "author": "Naḥman Krochmal (1785–1840)",
-        "status_label": "In progress · the author's preface and Gates 1–7 of 17",
+        "status_label": "In progress · the author's preface and Gates 1–9 of 17",
         "start": "part-02.html", "start_label": "The author's preface",
         "summary": "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, "
                    "with an English translation paragraph by paragraph.",
@@ -120,4 +122,4 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # Parts whose Hebrew was compared with the scan of the base printing (data/he/pages.tsv).
-SCAN_CHECKED = {2, 3, 4, 5, 6, 7, 8, 9}
+SCAN_CHECKED = {2, 3, 4, 5, 6, 7, 8, 9, 10, 11}

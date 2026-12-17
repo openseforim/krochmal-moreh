@@ -1,0 +1,16 @@
+# part 10, rows 1-15 (Gate 8). Part 10 begins in the lower half of p. 30 (page 30 is in pages.tsv for part 9).
+page	10	6	להתיר כל קשר, ולהפסיד כל	31
+page	10	8	נקיה מצלמים אצל שבט	32
+page	10	11	בתוכם, בכדי להיות כפי	33
+page	10	14	וחזקה באומה בכל הזמנים	34
+fix	10	4	והולר בה הרוחני	והולד בה הרוחני	print clear: והולד
+fix	10	6	קמנו ונתעורר ולא	קמנו ונתעודד ולא	print: ונתעודד
+fix	10	8	מושני אמונה נקיים	מושגי אמונה נקיים	print: מושגי
+fix	10	8	שבט אחר שמו קוראיש	שבט אחד שמו קוראיש	print: אחד (p. 32 line 1)
+fix	10	10	בם בעת, יהיו	בם כעת, יהיו	print: כעת
+fix	10	15	ושבו לאחרים בהנהגה	ושבו לאחדים בהנהגה	print: לאחדים (became one; cf. Ezek. 37:17)
+# Not reported: row 7 the print has (וזהו הנקרא) אחווה, a printer's error; the typed text has אחוזה (correct).
+# Row 14 "ותאבד": the print's first letter after ו is worn (ת or ה); the typed reading is kept.
+# Rows 8-15 are typed as continuations; the print runs on in the same paragraph there too (no join needed).
+# Pages read: 30 (lower half), 31, 32, 33, 34 (to row 15's end, before "משנכנסו ישראל לארץ" = row 16). Page 35 begins after row 15.
+# Counts: page 4, fix 6, join 0, doubt 0.

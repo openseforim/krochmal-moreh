@@ -1,0 +1,19 @@
+# Part 11 (Gate 9), rows 1-12. Pages read: 39, 40, 41, 42, 43 (whole pages, with crops of single words).
+# Gate 9 begins in the middle of p. 39 (after the end of Gate 8): no page line for p. 39.
+# p. 39: the print has "(המשך הקודס)", a printer's error for הקודם; the typed text has it right (row 2).
+# Rows 4-10 and 12 run on in the print, as typed (+). Row 11 is a new paragraph in the print, as typed.
+page	11	3	לאמר: יבשו עצמותינו ואבדה תקותנו	40	
+page	11	5	בהיכל נשרפו עמו, ונאבדו אבדה	41	
+page	11	8	צמיחת הגאולה, בנפול בבל ואילך	42	
+page	11	11	שראתה עתה בחכמתה הבלתי תכלית	43	
+fix	11	4	לפנים הּיו חיי	לפנים היו חיי	stray point (dagesh) in the typed text; the print has plain היו
+fix	11	6	חדשה גדרולה, שגברה	חדשה גדולה, שגברה	p. 41
+fix	11	7	ע"י נכוכדנאצר עד	ע"י נבוכדנאצר עד	p. 41
+fix	11	7	אמר ד' צבאות	אמר ה' צבאות	p. 41 has ה'
+fix	11	8	הלוכד נבוכרנאצר.	הלוכד נבוכדנאצר.	p. 41
+fix	11	10	הנכבשים החת יד	הנכבשים תחת יד	p. 42
+fix	11	11	ונראה ג"כ, שבתחלה צמיחת	ונראה ג"כ, שבתחלת צמיחת	p. 43
+doubt	11	4	סנהדרין כ"ה ע"א	סנהדרין כ"ה ע"א	the print has כ"ה as typed, but the saying (עבד שמכרו רבו) is in Sanhedrin 105a = ק"ה ע"א
+doubt	11	12	הרוחנית. בגאולה זו	הרוחנית בגאולה זו	p. 43 has no stop here: "the divine spiritual guidance in this redemption"; the typed period cuts the sense
+# Counts: 4 page, 7 fix, 0 join, 2 doubt.
+# All five pages read well; no row was hard to read.

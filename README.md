@@ -21,7 +21,7 @@ repository holds the Hebrew text, an English translation paragraph by paragraph,
 | 1 | Title page and the publisher's preface (Warsaw 1894) | 3,431 | Hebrew only |
 | 2–6 | The author's preface; Gates 1–4 (the general introduction) | 4,537 | 17-Dec-2026, pilot: translated; terminology in `BRIEF.md`. Hebrew checked against the Warsaw 1894 scan (pp. XXXV–XXXVI, 1–10): 11 typing faults corrected; 7 uncertain readings marked ⚠, of which 6 are words that the print has as typed; page starts in `data/he/pages.tsv` |
 | 7–9 | Gates 5–7 (intention and purpose; the spiritual sign; the nations and their gods) | 9,420 | 17-Dec-2026: translated, with sentence pairs (367 pairs). Hebrew checked against the Warsaw 1894 scan (pp. 10–30): 24 typing faults corrected, two false paragraph breaks in Gate 6 joined; 18 uncertain renderings marked ⚠ |
-| 10–11 | Gates 8–9 | 8,956 | Hebrew only |
+| 10–11 | Gates 8–9 (the eternal people and its ages; the first two cycles of its history) | 8,956 | 17-Dec-2026: Hebrew checked against the Warsaw 1894 scan first (pp. 30–48; reports in `data/scan/`): 21 typing faults corrected, one stray full stop and one separator row that the print does not have removed; then translated, with sentence pairs |
 | 12–15 | Gate 10 (the Second Temple period) | 23,810 | Hebrew only |
 | 16–19 | Gate 11 (fourteen notes on the Bible and history) | 24,011 | Hebrew only |
 | 20–22 | Gate 12 (Philo and the Alexandrians) | 9,659 | Hebrew only |
@@ -47,9 +47,13 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
 - **Maimonides against Galen (Gate 5):** Krochmal quotes the end of treatise 25 of *Pirkei Moshe* (the *Medical
   Aphorisms*) in the medieval Hebrew translation of Nathan ha-Me'ati, from the print of his time (Lemberg;
   the title page says 1804, the bibliographers date it about 1834), and corrects it as he goes: his text is not
-  the text of any edition. Not on Sefaria. Modern editions (in copyright): S. Muntner, Jerusalem 1959 (Hebrew);
+  the text of any edition. Not on Sefaria. A free scan of the second print, Vilna 1888 (which says on its title page that the book was
+  printed only once before), is at [HebrewBooks 46982](https://www.hebrewbooks.org/46982): the passage begins on
+  leaf 58a (p. 109 of the print; scan page 116), in Rashi type. Its first columns were read
+  against Krochmal's quotation on 17-Dec-2026: the same translation, nearly word for word; it has הד' where
+  Warsaw 1894 has הה' (row 22), and "אברהם אבינו", as the print of Krochmal has. Modern editions (in copyright): S. Muntner, Jerusalem 1959 (Hebrew);
   G. Bos, *Medical Aphorisms: Treatises 22–25*, Provo 2017 (Arabic and English), and Leiden 2020 (Nathan's Hebrew).
-  The quotation was not compared with any of them.
+  The quotation was not compared with the modern editions.
 - **Translations that exist:** German by A. Lehnardt (Hamburg: Meiner, 2012, in copyright). English: none
   published; one by Elias Sacks and Lawrence Kaplan is under contract with Yale University Press
   ([University of Colorado, 5 Feb 2025](https://www.colorado.edu/jewishstudies/2025/02/05/elias-sacks-produce-first-english-translation-hebrew-philosophical-classic), no date given).
@@ -78,7 +82,7 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   `py -3.13 -I scripts/scan_apply.py data/scan/part-NN.tsv --apply` checks every line against the text, corrects
   the Hebrew and writes `pages.tsv`. Then the part is translated by `BRIEF.md`. For parts 7–9 the two steps ran
   at the same time, and the corrections were applied by hand.
-- **Not yet done:** the check of parts 1 and 10–41 against the scan, and their page numbers; a comparison of the
+- **Not yet done:** the check of parts 1 and 12–41 against the scan, and their page numbers; a comparison of the
   doubtful words with the first edition (Lemberg 1851).
 - **Sentence view:** parts 2–9 have sentence pairs (292 pairs in parts 2–6, 367 in parts 7–9), for the Display option
   "Sentences" of the site. `data/seg/part-NN.anchors.txt` is the source: for each pair, the first words of its
