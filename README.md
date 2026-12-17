@@ -62,6 +62,11 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   In part 1 only one word of the half-title was corrected (ונבון).
 - **Not yet done:** the check of parts 1 and 7–41 against the scan, and their page numbers; a comparison of the
   doubtful words with the first edition (Lemberg 1851).
+- **Sentence view:** parts 2–6 have sentence pairs (292 pairs in 29 paragraph rows), for the Display option
+  "Sentences" of the site. `data/seg/part-NN.anchors.txt` is the source: for each pair, the first words of its
+  Hebrew and of its English. The pair starts were written by hand (17-Dec-2026); a pair is a sentence or, in
+  Krochmal's long periods, a clause. `py -3.13 -I scripts/seg_align.py apply N` writes `data/seg/part-NN.seg.json`,
+  which the build reads. A row whose text changed after that is shown as one paragraph until `apply` is run again.
 - **English:** close to the Hebrew, one block per Hebrew row; fixed terms and rules in `BRIEF.md`. The translation
   is by Claude (Anthropic), directed and reviewed by Ezra Brand.
 
