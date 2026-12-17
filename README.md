@@ -58,7 +58,11 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
 - **Scan check:** parts 2–6 were compared word by word with the Google Books scan of Warsaw 1894
   (`VK665EXNdUwC`, greyscale page images, 1,600 px wide) on 17-Dec-2026, by reading the page images; no OCR was
   used. Typing faults were corrected in `data/he/`; the spelling, abbreviations and punctuation of the print
-  stay. `data/he/pages.tsv` has the row in which each printed page starts (the build does not show pages yet).
+  stay. `data/he/pages.tsv` has the row and the first words of each printed page; from it the build puts a page mark
+  (`p. 4`) into the Hebrew where the page starts. The mark links to the page at Google Books and gives the site's
+  Scan panel its image, `docs/scans/<scan page>.jpg` (made by `scripts/scan_images.py` from the saved page
+  images, 1,200 px wide; committed, because CI does not have the scans). For a new part: add its rows to
+  `pages.tsv`, run `scan_images.py`, add the part to `SCAN_CHECKED` in `scripts/config.py`.
   In part 1 only one word of the half-title was corrected (ונבון).
 - **Not yet done:** the check of parts 1 and 7–41 against the scan, and their page numbers; a comparison of the
   doubtful words with the first edition (Lemberg 1851).

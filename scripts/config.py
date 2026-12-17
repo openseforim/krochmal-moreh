@@ -78,7 +78,7 @@ INDEX_BODY = """<h2>The Hebrew text</h2>
 <ul>
 <li><b>Base text:</b> the third edition, Warsaw 1894 (corrected by E. I. Shapira and I. Alapin), as typed by
 <a class="self" href="https://benyehuda.org/read/47208">Project Ben-Yehuda</a> (public domain). Spelling, abbreviations
-and punctuation are as there. The check of the Hebrew against a scan of the print is still to be done.</li>
+and punctuation are as there. The parts that are translated were compared word by word with a scan of the print; their page marks open it.</li>
 <li><b>Notes of the edition:</b> the notes that the editors of the print added at the foot of the page, numbered
 through the book as in the Ben-Yehuda text.</li>
 </ul>
