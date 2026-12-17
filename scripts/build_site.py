@@ -122,6 +122,24 @@ def warn_notes(num):
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
 
 
+def bold_across(parts):
+    """A **bold** phrase that runs over the cut between two sentence pairs: each piece then holds one lone '**'.
+    Give each piece its own <b>…</b>, so that no asterisks are left on the page."""
+    out, is_open = [], False
+    for h in parts:
+        while "**" in h:
+            if is_open:
+                h = "<b>" + h.replace("**", "</b>", 1) if not h.startswith("<b>\x00") else h.replace("**", "</b>", 1)
+                is_open = False
+            else:
+                h = h.replace("**", "<b>\x00", 1)
+                is_open = True
+        if is_open:
+            h = (h if "<b>\x00" in h else "<b>" + h) + "</b>"
+        out.append(h.replace("\x00", ""))
+    return out
+
+
 def fmt_he(text):
     out = e(text, quote=False)
     out = re.sub(r"\*\*((?:[^*]|\*[^*]+\*)+?)\*\*(?!\*)", r"<b>\1</b>", out)
@@ -199,9 +217,10 @@ def part_page(num):
         if sg:
             hp, ep = oslib.seg_split(h, sg["he_cuts"]), oslib.seg_split(x, sg["en_cuts"])
             at = [0] + list(sg["he_cuts"])
-            he_out = " ".join(f'<span class="s" data-s="{k}">{he_html(t, at[k - 1], pm)}</span>'
-                              for k, t in enumerate(hp, 1))
-            en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(t, i)}</span>' for k, t in enumerate(ep, 1))
+            he_out = " ".join(f'<span class="s" data-s="{k}">{t}</span>'
+                              for k, t in enumerate(bold_across([he_html(t, at[k - 1], pm) for k, t in enumerate(hp, 1)]), 1))
+            en_html = " ".join(f'<span class="s" data-s="{k}">{t}</span>'
+                               for k, t in enumerate(bold_across([fmt_en(t, i) for t in ep]), 1))
             cls += " segd"
         else:
             he_out, en_html = he_html(h, 0, pm), fmt_en(x, i)
@@ -220,7 +239,7 @@ def part_page(num):
     warn_rows = "\n".join(
         f'<li id="n{k.replace(":", "-")}" data-label="row {k.split(":")[0]}, note ⚠{k.split(":")[1]}">'
         f'<a href="#r{k.replace(":", "-")}">row {k.split(":")[0]} ⚠</a> '
-        f'<span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span> — {cite.link(italics(e(v["note"], quote=False)))}</li>'
+        f'<span lang="he" dir="rtl" class="he-inline">{e(v["he"]).replace("**", "")}</span> — {cite.link(italics(e(v["note"], quote=False)))}</li>'
         for k, v in sorted(warn.items(), key=lambda kv: wkey(kv[0])))
     gate_link = f'<a class="self" href="{C.BY_URL}">Project Ben-Yehuda</a>'
     page = oslib.HEAD_OWN_CSS.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">

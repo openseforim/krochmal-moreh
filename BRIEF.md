@@ -126,3 +126,5 @@ The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.
 **Judah or Judea** (owner, 17-Dec-2026). יהודה, ארץ יהודה as the land in the Greek and Roman periods (from Alexander on) is "Judea" ("king in Judea", "the procurator of Judea", "the hill country of Judea"). Keep "Judah" for a person (Judah the Maccabee, Judah the Galilean, R. Judah), for the tribe and the biblical kingdom, and inside a quotation from the Bible or from 1 Maccabees.
 
 **Festival names** (owner, 17-Dec-2026): חג השבועות is "Shavuot", not "the feast of Weeks"; likewise Sukkot, Rosh Hashanah, Yom Kippur. Passover and Hanukkah keep their common English names.
+
+**Names with בן** (owner, 17-Dec-2026): a sage or a priest of the rabbinic period is "X ben Y" (Ishmael ben Phiabi, Joshua ben Gamla, Eleazar ben Azariah), not "X son of Y". Keep "son of" for kings and princes (Herod son of Antipater), for biblical persons, and where the text states the descent as a fact. שוני ההלכות is "the teachers of the halakhot", not "of the laws".
