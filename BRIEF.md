@@ -120,3 +120,5 @@ Naḥmanides (רמב"ן); Judah Halevi (ריה"ל, the *Kuzari*); Leopold Zunz; 
 ## Credit
 
 The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.
+
+**Spelling of tractates in bracketed references.** The linker knows "Ma'aser Sheni" and "Ma'aserot" with the apostrophe, not "Maaser Sheni": write the form with the apostrophe, and look at the built page (`docs/part-NN.html`) to see that each bracketed reference became a link. A phrase that the search tool gives only as a fuzzy lead (score under 1) is not "not found": read the passage (e.g. התירו פרושין את הדבר, Sanhedrin 82b, found with ן for ם).
