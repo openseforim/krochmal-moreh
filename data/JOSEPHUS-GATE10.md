@@ -1,7 +1,7 @@
 # Josephus in Gate 10 (parts 12–15): check against Whiston
 
 Checked 17-Dec-2026 against Whiston's English (`corpora\sefaria-en\Josephus\`), places as book.chapter.section of
-Whiston. *Life* is not on disk, so places from it are "not found". Brackets were added in the English where Josephus
+Whiston. The five places from the *Life* were checked on 17-Dec-2026 against Whiston's text from Project Gutenberg (no. 2846; `corpora\sefaria-en\Josephus\Life of Flavius Josephus (Whiston).txt`), by its section numbers. Brackets were added in the English where Josephus
 agrees; ⚠ notes where he differs. Krochmal's own references in parentheses got no bracket.
 
 | Part | Row | What Krochmal says | Place in Josephus | Result |
@@ -14,11 +14,11 @@ agrees; ⚠ notes where he differs. Krochmal's own references in parentheses got
 | 12 | 32–33 | (own ref. ch. 10) envy of the Pharisees; Eleazar to be flogged, Pharisees mild in punishments | *Ant.* 13.10.5–6 | agrees; own reference, no bracket |
 | 12 | 33 | (own ref. 18.1) Judah the Gaulonite of Gadara and Zadok, Pharisees, against the census | *Ant.* 18.1.1; *War* 2.8.1 | differs (Gamala, not Gadara; only Zadok called a Pharisee): existing ⚠1 checked, correct |
 | 12 | 33–35 | (own ref. 18.1) three sects from ancient times; Pharisees despise luxury, fate and free will, souls | *Ant.* 18.1.2–3 | agrees |
-| 12 | 35 | (own ref. "his life") sects at 16, Pharisee at 19, like the Stoics | *Life* 2 | not found (*Life* not on disk) |
+| 12 | 35 | (own ref. "his life") sects at 16, Pharisee at 19, like the Stoics | *Life* 2 | agrees (ages 16 and 19, the three sects, "of kin to the sect of the Stoics"); bracket |
 | 13 | 1 | Pharisees "the first to form a society", "as copied above" | back-reference to row 12:35 | no change |
 | 13 | 2 | (own refs. *Ant.* 13 ch. 5, ch. 10) Sadducees deny fate; Hyrcanus turns to the Sadducees; rich with them, people with the Pharisees | *Ant.* 13.5.9; 13.10.6 | agrees; own references |
 | 13 | 4 | Sadducees the rich and holders of high office | *Ant.* 13.10.6 (also 18.1.4) | agrees; bracket |
-| 13 | 4 | Josephus compares the Pharisees to the Stoics | *Life* 2 | not found (*Life* not on disk) |
+| 13 | 4 | Josephus compares the Pharisees to the Stoics | *Life* 2 | agrees; bracket |
 | 13 | 5 | Josephus calls the Essenes the second sect | *Ant.* 13.5.9, *War* 2.8.2 (third); *Ant.* 18.1.2 (first) | differs: never second; new ⚠1 |
 | 13 | 5 | much on the Essenes in Josephus | *War* 2.8.2–13 | agrees; bracket |
 | 13 | 7 | Pharisees jealous of Hyrcanus before the event | *Ant.* 13.10.5 | agrees; bracket |
@@ -59,10 +59,10 @@ agrees; ⚠ notes where he differs. Krochmal's own references in parentheses got
 | 15 | 8 | portents before the disaster | *War* 6.5.3 | agrees; bracket |
 | 15 | 9–10 | quotation: high priest removed, Phannias son of Samuel of Aphtha chosen by lot, priests wept | *War* 4.3.6–8 | agrees (Josephus does not name the deposed priest; Matthias son of Theophilus was Agrippa's last appointee, *Ant.* 20.9.7); bracket |
 | 15 | 10 | Phinehas of "Ha-Bata, as in Josephus" | *War* 4.3.8 (Aphtha) | agrees |
-| 15 | 10 | Joshua son of Gamla Josephus's friend | *Life* 38 (204) | not found (*Life* not on disk) |
+| 15 | 10 | Joshua son of Gamla Josephus's friend | *Life* 38 (204) | agrees ("a friend and companion of mine"), but the place is *Life* 41 in Whiston; bracket |
 | 15 | 10 | Joshua son of Gamla rebuked the people for their sloth | *War* 4.3.9 | agrees; bracket |
-| 15 | 11 | Simeon son of Gamaliel in the war council, Josephus's enemy | *Life* 38–39 | not found (*Life* not on disk) |
+| 15 | 11 | Simeon son of Gamaliel in the war council, Josephus's enemy | *Life* 38–39 | agrees (Simon in the council, "had a difference with me", worked to remove him from Galilee, and yet praised); the reason "a suspicion of leaning towards the Romans" is not in Josephus, it is Krochmal's own; bracket |
 | 15 | 11 | Gorion son of Joseph and Simeon son of Gamaliel urged the people against the zealots | *War* 4.3.9 | agrees; bracket |
 | 15 | 11 | they burned the archive of bonds | *War* 2.17.6 | agrees; bracket |
 | 15 | 12, 22 | general | – | no change |
-| 15 | 14 | captives freed at the request of Agrippa and Josephus | *Life* 75 | not found (*Life* not on disk) |
+| 15 | 14 | captives freed at the request of Agrippa and Josephus | *Life* 75 | agrees for Josephus (his brother and fifty friends, about 190 captives in the Temple, three taken down from the cross); Agrippa is not named there; bracket with cf. |
