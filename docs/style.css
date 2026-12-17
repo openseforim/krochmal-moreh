@@ -1,0 +1,7 @@
+/* Moreh Nevukhei ha-Zeman: only the rules of this work; the shared rules are in /assets/reader.css */
+.row.motto p { font-style: italic; }
+.row.motto .he { font-style: normal; text-align: center; }
+.row.motto .en { text-align: center; }
+/* a row that goes on with the print paragraph of the row before: no line between them */
+.prose .row.cont { padding-top: 2px; }
+.row .he b { font-weight: 600; }

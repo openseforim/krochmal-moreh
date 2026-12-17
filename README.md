@@ -1,0 +1,80 @@
+# Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*: Hebrew and English
+
+Naḥman Krochmal (1785–1840) of Żółkiew left *Moreh Nevukhei ha-Zeman*, "A Guide for the Perplexed of the Time",
+unfinished at his death; Leopold Zunz published it in Lemberg in 1851. It is the founding work of modern Jewish
+historical thought: a philosophy of Jewish history in the language of German idealism, and the first critical chapters
+on the Second Temple period, the Oral Law, the aggadah and the sects. No English translation has been published. This
+repository holds the Hebrew text, an English translation paragraph by paragraph, and the scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/krochmal-moreh](https://openseforim.org/krochmal-moreh/)**
+
+- **Status:** Pilot · the author's preface and Gates 1–4
+- **Cite:** Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/krochmal-moreh/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/krochmal-moreh/issues) on this repository.
+<!-- end of top block -->
+
+## Status
+
+| Part | Contents | Hebrew words | Status |
+|---|---|---|---|
+| 1 | Title page and the publisher's preface (Warsaw 1894) | 3,431 | Hebrew only |
+| 2–6 | The author's preface; Gates 1–4 (the general introduction) | 4,537 | 17-Dec-2026, pilot: translated; terminology in `BRIEF.md`; 10 uncertain readings marked ⚠ |
+| 7–11 | Gates 5–9 | 18,305 | Hebrew only |
+| 12–15 | Gate 10 (the Second Temple period) | 23,810 | Hebrew only |
+| 16–19 | Gate 11 (fourteen notes on the Bible and history) | 24,011 | Hebrew only |
+| 20–22 | Gate 12 (Philo and the Alexandrians) | 9,659 | Hebrew only |
+| 23–26 | Gate 13 (the Oral Law, halakhah) | 21,654 | Hebrew only |
+| 27–28 | Gate 14 (the aggadah) | 8,312 | Hebrew only |
+| 29–30 | Gates 15–16 | 9,225 | Hebrew only |
+| 31–39 | Gate 17 (Ibn Ezra), and the excerpts from Ibn Ezra | 49,806 | Hebrew only |
+| 40–41 | Notes to various essays; letters | 10,823 | Hebrew only |
+
+Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words).
+
+## Sources
+
+- **Base text:** the third edition, Warsaw: Alapin, 1894 (corrected by E. I. Shapira and I. Alapin), as typed by
+  [Project Ben-Yehuda, work 47208](https://benyehuda.org/read/47208) (public domain). The HTML of its public-domain
+  dump is `data/source/m47208.html`
+  ([projectbenyehuda/public_domain_dump](https://github.com/projectbenyehuda/public_domain_dump), `html/p1220/m47208.html`,
+  fetched 17-Dec-2026). Sefaria's text (*Moreh Nevukhei HaZeman*) is taken from it.
+- **Scans, for the check still to be done:** Warsaw 1894 at Daat (three PDFs, 1-bit), Google Books
+  (`VK665EXNdUwC`) and HathiTrust (record 100319247); Lemberg 1851 at archive.org (`morenevukhehaze00zunzgoog`). The
+  research is in the candidate file
+  [krochmal-moreh-nevukhe-ha-zeman.md](https://github.com/openseforim/candidates/blob/main/candidates/krochmal-moreh-nevukhe-ha-zeman.md).
+- **Translations that exist:** German by A. Lehnardt (Hamburg: Meiner, 2012, in copyright). English: none
+  published; one by Elias Sacks and Lawrence Kaplan is under contract with Yale University Press
+  ([University of Colorado, 5 Feb 2025](https://www.colorado.edu/jewishstudies/2025/02/05/elias-sacks-produce-first-english-translation-hebrew-philosophical-classic), no date given).
+
+## Method
+
+- **Hebrew:** `scripts/split_source.py` (run once, 17-Dec-2026) made `data/he/part-NN.he.txt` from the Ben-Yehuda
+  HTML: one row per paragraph; a paragraph of more than 300 words is cut at the end of a sentence into rows of about
+  180 words (`+ ` rows); the motto under a gate's title is one row (`> `); the short "סימן" lines of Gate 11 are
+  headings. Since then `data/he/` is the text: corrections go there, not into the script. Hand changes so far: in
+  part 4 the paragraph break after "ומוחשת" (Gate 2, section A) is joined (a page break in Ben-Yehuda); in part 2 the
+  verse "פתחו שערים" is the motto before Gate 1.
+- **Not yet done:** the check of the Hebrew against a scan of the print, and the printed page numbers.
+- **English:** close to the Hebrew, one block per Hebrew row; fixed terms and rules in `BRIEF.md`. The translation
+  is by Claude (Anthropic), directed and reviewed by Ezra Brand.
+
+## Files
+
+- `data/he/part-NN.he.txt`: the Hebrew rows (`# ` heading, `> ` motto, `+ ` continuation, `[^N]` a note of the
+  edition, `**bold**`); `part-NN.fn.he.txt`: the notes of the edition in the part.
+- `data/en/part-NN.en.txt`, `part-NN.fn.en.txt`, `part-NN.notes.json`: English rows, notes, uncertain renderings.
+- `scripts/config.py`: the parts (fixed numbers for the whole book) and the work's settings; `scripts/build_site.py`
+  builds `docs/` (`--show N`, `--check N` for one part); `BRIEF.md`: the brief for translating a part.
+
+## Licence
+
+Text and translation: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Hebrew original is in the
+public domain.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
