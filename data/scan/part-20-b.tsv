@@ -1,0 +1,26 @@
+# part 20, rows 20-45 (Gate 12). Row 20 begins in the middle of p. 156; p. 156 begins inside row 19 (other agent).
+page	20	22	הלכה בשום מקום, מפני	157
+page	20	29	אמר ר' שמעון חסידא	158
+page	20	36	בהשחתה, שבהשחתת הארץ	159
+page	20	41	ובארץ אין ברייתו אלא מן	160
+fix	20	20	והעובר מאנשי	והעובד מאנשי	print: והעובד (sharp dalet corner, p. 156); contrast with החסיד
+fix	20	21	(במלאפוס)	(במלאפום)	print ends in final mem (square, p. 156): the vowel name melafum
+fix	20	22	נגר רשב"י חברו בדאיתא	נגד רשב"י חברו כדאיתא	print p. 157 line 1-2
+fix	20	25	מרת הרחמים	מדת הרחמים	print p. 157 (spaced type)
+fix	20	32	(בכ"מ קי"ח)	(בב"מ קי"ח)	print p. 158 has בב"מ (Bava Metzia)
+fix	20	34	לו לדעה היאך	לו לדעת היאך	print p. 158
+fix	20	34	ובורא אה העולם	ובורא את העולם	print p. 158
+doubt	20	35	על הרא דר' נחמיה	על הרא דר' נחמיה	print has הרא as typed; the Midrash idiom is הדא (על הדא דר' נחמיה)
+doubt	20	38	(דניאל ח' ט"ו)	(דניאל ח' ט"ו)	print has ט"ו as typed; ואשמע קול אדם בין אולי is Daniel 8:16
+# Printer's errors that the typed text put right (not reported as fix):
+# row 20 p. 156: print בהו לאשה, typed בתו לאשה.
+# row 23 p. 157: print פת במלח האכל, typed תאכל; print אהה עמל, typed אתה עמל.
+# row 25 p. 157: print ולהכונתו, typed ולתכונתו.
+# row 28 p. 157: print ועהדה (twice), typed ועתדה.
+# row 30 p. 158: print השירצע התה לנטילה, typed היתה.
+# row 36 p. 158: print ההיה בהשחתה, typed תהיה.
+# row 38 p. 159: print (קהלת כ' כ"א), typed ב' (Kohelet 2:21 is right).
+# row 44 p. 160: print looks like אהת מהרין (worn ח?), typed אחת מתרין; left as typed.
+# No notes of the edition in this part (no part-20.fn.he.txt).
+# Pages read: 156, 157, 158, 159, 160 (row 45 ends on p. 160, before the heading ידידיה (פילא) והחכמים היונים). All pages read well.
+# Counts: page 4, fix 7, join 0, doubt 2.

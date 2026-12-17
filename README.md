@@ -24,7 +24,7 @@ repository holds the Hebrew text, an English translation paragraph by paragraph,
 | 10–11 | Gates 8–9 (the eternal people and its ages; the first two cycles of its history) | 8,956 | 17-Dec-2026: Hebrew checked against the Warsaw 1894 scan first (pp. 30–48; reports in `data/scan/`): 21 typing faults corrected, one stray full stop and one separator row that the print does not have removed; then translated, with sentence pairs |
 | 12–15 | Gate 10 (the Second Temple period, from Alexander to the Mishnah) | 23,911 | 17-Dec-2026: Hebrew checked against the Warsaw 1894 scan first (pp. 49–98; eleven reports in `data/scan/`): 72 typing faults corrected, two stray full stops removed, one false paragraph break joined, one word of a note of the edition corrected; then translated, with sentence pairs |
 | 16–19 | Gate 11 (fourteen notes on the late books of the Bible) | 24,060 | 17-Dec-2026: Hebrew checked against the Warsaw 1894 scan first (pp. 99–151; eleven reports in `data/scan/`, whose row numbers for part 16 are one lower than the file's since the motto row was added): 66 typing faults corrected, the gate's subtitle and motto added from the print, three false paragraph breaks joined, one word of a note of the edition corrected; then translated, with sentence pairs |
-| 20–22 | Gate 12 (Philo and the Alexandrians) | 9,659 | Hebrew only |
+| 20–22 | Gate 12 (Philo and the Alexandrians) | 9,690 | 17-Dec-2026: Hebrew checked against the Warsaw 1894 scan first (pp. 151–172; five reports in `data/scan/`): 22 typing faults corrected, one false paragraph break joined, the first line of the heading of part 22 added from the print, and "(הגנוסטיקים)" taken out of part 22 (a reader's pen note in the scanned copy, not print); then translated, with sentence pairs |
 | 23–26 | Gate 13 (the Oral Law, halakhah) | 21,654 | Hebrew only |
 | 27–28 | Gate 14 (the aggadah) | 8,312 | Hebrew only |
 | 29–30 | Gates 15–16 | 9,225 | Hebrew only |
@@ -82,7 +82,7 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   `py -3.13 -I scripts/scan_apply.py data/scan/part-NN.tsv --apply` checks every line against the text, corrects
   the Hebrew and writes `pages.tsv`. Then the part is translated by `BRIEF.md`. For parts 7–9 the two steps ran
   at the same time, and the corrections were applied by hand.
-- **Not yet done:** the check of parts 1 and 20–41 against the scan, and their page numbers; a comparison of the
+- **Not yet done:** the check of parts 1 and 23–41 against the scan, and their page numbers; a comparison of the
   doubtful words with the first edition (Lemberg 1851).
 - **Sentence view:** parts 2–9 have sentence pairs (292 pairs in parts 2–6, 367 in parts 7–9), for the Display option
   "Sentences" of the site. `data/seg/part-NN.anchors.txt` is the source: for each pair, the first words of its

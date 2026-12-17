@@ -1,0 +1,62 @@
+{
+ "2:1": {
+  "he": "שמות הלמודים והכתות",
+  "note": "The print has שמות (\"names\"), which gives no sense as \"the source and beginning\" of the Gnostic systems. Read שטות (\"systems\"), as the same sentence goes on (לשטות היודעים); translated so."
+ },
+ "2:2": {
+  "he": "ומרמז לחיי הרוחני",
+  "note": "The print has ומרמז (\"and a hint\"). Read ומרכז (\"and a centre\"), which fits \"a place of gathering … and a centre for the spiritual life\"; translated so."
+ },
+ "2:3": {
+  "he": "מחשבות ידיעות באלהות",
+  "note": "The print has a gap here: the word is ידיעות or ידיעת. Either way the sense is \"speculations of knowledge (gnosis) about the divine\"; translated so."
+ },
+ "4:1": {
+  "he": "(טאָסאָמאַ)",
+  "note": "Read as Greek τὸ σῶμα, \"the body\", that is, the substance, in Philo's pair body and shadow (σῶμα, σκιά) for the inner sense and the letter. Krochmal's Hebrew gloss is \"the object beyond which there is nothing to seek\"."
+ },
+ "5:1": {
+  "he": "אך כמעט וכדומה",
+  "note": "The first word may be זך (\"pure\") in the print: then \"as philosophy apprehended it, pure\". Translated by the form in the text, \"only barely\": philosophy came only near to the pure faith in unity that Israel lived."
+ },
+ "8:1": {
+  "he": "(יוצא מאחר בתולדתו, צד 304)",
+  "note": "Read as Krochmal's gloss on \"the Unbegotten\" (Greek ἀγένητος): \"that does not issue from another in its generation\"; the negation is understood from בלתי נולד. It is not a title of a treatise. The page reference is kept."
+ },
+ "10:1": {
+  "he": "זה אלי",
+  "note": "\"This is my God\" are the words of Exod 15:2. Their place in the list of the names of the Logos (Place, the fullness) is not clear; perhaps Krochmal links the name Makom (\"Place\") with the rabbinic name of God. Translated as they stand."
+ },
+ "11:1": {
+  "he": "(לאָגיאָ)",
+  "note": "The Hebrew letters read logio; the sense, \"the particular words\", wants the plural λόγοι, logoi. Translated logoi."
+ },
+ "12:1": {
+  "he": "ס\"ג פ' י\"ג",
+  "note": "The fragment of Philo on \"the second God, who is His Word\" is usually cited from Eusebius, Praeparatio evangelica book 7, chapter 13 (ס\"ז); ג and ז are alike in some types. Not checked on a text on disk; Krochmal's \"book 3\" is kept."
+ },
+ "13:1": {
+  "he": "סתור וחשוב ונעלם",
+  "note": "וחשוב (\"and important\") does not fit the series \"hidden … and concealed\". Read perhaps וחבוי (\"and secret\"); translated \"secret\"."
+ },
+ "14:1": {
+  "he": "ולא עלתה בידי כלום",
+  "note": "The print has בידי (\"in my hand\"); the sense wants בידו, that Neander gained nothing by reading his own faith into Philo. Translated so."
+ },
+ "17:1": {
+  "he": "בעלי נפש, ואמונת בעלי הנשמה",
+  "note": "The Gnostic pair is the pneumatics (men of spirit) and the psychics (men of soul). In row 18 Krochmal gives the supreme God to the men of nefesh and the demiurge to the men of neshamah, so here nefesh stands for pneuma and neshamah for psyche, against the usual Hebrew order. Both terms are kept in transliteration."
+ },
+ "19:1": {
+  "he": "(גענאָס אָיקאו – טיקאָן)",
+  "note": "The Hebrew letters are corrupt. Read as γένος ἱκετικόν, genos hiketikon, \"the suppliant race\", Philo's name for Israel. Uncertain."
+ },
+ "19:2": {
+  "he": "למספר בני ישראל",
+  "note": "Krochmal quotes the Masoretic text of Deut 32:8 (checked on disk), but his point is the reading of the Septuagint, \"according to the number of the angels of God\", which makes the nations subject to angels. The Hebrew words are translated as they stand."
+ },
+ "21:1": {
+  "he": "(אַראַטיקאַן גענאָם)",
+  "note": "The print has גענאָם; read Greek γένος, genos (\"race\"): ὁρατικὸν γένος, horatikon genos, \"the seeing race\"."
+ }
+}

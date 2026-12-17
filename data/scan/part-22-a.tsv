@@ -1,0 +1,16 @@
+# part 22, rows 1-12 (Gate 12, Neander on Philo). Part 22 begins in the lower half of p. 164 (heading in the middle of the page), so no page line for p. 164.
+page	22	3	קצרי לב, התולין עצמן בפשט	165	
+page	22	5	מדבר (מהלך אברהם, צד 102)	166	
+page	22	8	אבי העולם (מרמזי התורה	167	
+page	22	10	הנעלם בחביון עוזו, ואינו נוגע	168	
+fix	22	8	בתולדתו, צד 204)	בתולדתו, צד 304)	p. 167, line 6: the print has 304
+fix	22	12	בין הנשמות, הרוחניים צבא	בין הנשמות, ובין הרוחניים צבא	p. 168: the print has "ובין" at the end of the line
+join	22	5			p. 165: row 4 ends "לדעתו באלהות" at the end of a line and the print runs on "ובדברי האלהים" in the same paragraph (no indent)
+doubt	22	1	שׁער חידות מני קדם על חכמת האלכסנדריים	קצור דברי נעאנדער על ידידיה ושיטתו באלהיות לצורך / שער חידות מני קדם על חכמת האלכסנדריים	p. 164: the heading has two lines; the typed row has only the second
+doubt	22	2	היודעים** (הגנוסטיקים), שאנו	היודעים, שאנו	p. 164: "(הגנוסטיקים)" is not printed; a reader of the scanned copy wrote "הגנוסטיקא" by hand in the margin. Remove?
+doubt	22	2	מחשבות ידיעות באלהות	מחשבות ידיע·ת באלהות	p. 164: a gap after ע, a letter (ו?) dropped or ידיעת
+doubt	22	5	אותו אך כמעט	אותו זך(?) כמעט	p. 165, last lines: first letter broken, looks like ז; "זך" (pure) fits the sense
+# No fault found in the note of the edition: [^8] (row 5) = p. 166 foot "*) עיין למעלה צד 135." as typed.
+# Printer's errors that the typed text has put right (not reported): p. 164 "הכמי הדת" (typed חכמי); p. 166 "אנקלום", "דינאַמעים", "דינאַמים", p. 167 "פֿראָנעזים", "דינאַמעים", "אידעאַם אַאָראַטאַם", p. 168 "אָראַזים" (final mem for samekh); p. 166 "מהילוף שמות" (typed מחילוף); p. 167 "ונלפו" (typed וגלפו).
+# Pages read: 164 (lower half), 165, 166, 167, 168 (to the end of row 12, near the middle of the page). All read well; Greek words compared in Hebrew letters (vowel signs not compared).
+# Counts: page 4, fix 2, join 1, doubt 4.

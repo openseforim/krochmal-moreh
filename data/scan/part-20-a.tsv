@@ -1,0 +1,21 @@
+# part 20, rows 1-19 (Gate 12, heading, motto, introduction, start of the collection of sayings on the Essenes). Row 1 begins a little above the middle of p. 151 (p. 151 began in part 19), after a rule.
+# The part has no notes of the edition (no data/he/part-20.fn.he.txt).
+# Heading on p. 151: "שער יב" / "חידות מני קדם:", then the subtitle "בביאור פילוסופיא ... אחרי כן." and the motto "אשר שמענו ונדעם ואבותינו ספרו לנו: (תהלים ע"ח ג')". All are typed (rows 1-2); the print has no other subtitle or motto.
+page	20	3	והנדחים שעמו, ועמם ירמיהו	152
+page	20	6	בן מנחם באור לנתיבה	153
+page	20	8	אלא שהם גרגרים מועטים	154
+page	20	14	שחכמתו מרובה ממעשיו אין	155
+page	20	19	**הצדיק וירא חטא** למדרגת	156
+fix	20	3	ונסחחם מעל	ונסחתם מעל	p. 151; Deut 28:63
+fix	20	3	פתמטיה אבי	פתמטיח אבי	p. 152 (Psammetich)
+fix	20	6	בסגנון אחר של	בסגנון אחד של	p. 153
+fix	20	12	ב"ב דף ב"ה ע"א	ב"ב דף כ"ה ע"א	p. 154; Bava Batra 25a
+fix	20	12	לבד ממזרח	לבר ממזרח	p. 154; as in the Talmud
+fix	20	15	המדינותה מוכרחים	המדינות מוכרחים	p. 155
+fix	20	15	וראה או יראת	יראה או יראת	p. 155
+doubt	20	19	שמשומם העובד	שמש?ם העובד	p. 156: the letter after the second ש is broken (ו or י); the sense asks for שמשימם ("which the worker puts on himself")
+doubt	20	3	בתחלת הגבול	בתחלה הגבול	p. 152: the last letter looks like ה in the print; the typed ת gives the sense
+# Printer's errors that the typed text has put right (not reported): p. 152 row 6 הלמי (תלמי), בחקירהם; p. 153 row 7 הרווים (חרוזים); p. 154 row 13 ואהריו, הסידות; p. 155 row 15 אלעור; p. 156 row 19 בהושיהם.
+# Not reported: row 4 "בעזר תלמי חוניו רביעי ע"י בן חוניו" is as printed.
+# Pages read: 151 (from the heading), 152, 153, 154, 155, 156 (to the end of row 19, a little above the middle of the page; row 20 "צירוף מדרגות" begins a new paragraph). All read well.
+# Counts: page 5, fix 7, join 0, doubt 2.

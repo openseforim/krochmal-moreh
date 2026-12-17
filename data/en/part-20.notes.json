@@ -1,0 +1,46 @@
+{
+ "4:1": {
+  "he": "יוני **אליניסטין**",
+  "note": "Krochmal's אליניסטין is most likely the Greek adverb hellēnisti, \"in Greek\" (the rabbinic יוונית); his following יהודי אליניוסטן is the Greek Hellēnistai (Acts 6:1), glossed by him as German Hellenisten. Rendered \"Greek Hellenistin\"."
+ },
+ "4:2": {
+  "he": "משפחת יהושע בן יהויכין",
+  "note": "The high priest who came back from Babylon is Joshua son of Jehozadak (Hag 1:1; Ezra 3:2); Joiakim was Joshua's son (Neh 12:10). Krochmal's \"son of Jehoiachin\" is kept."
+ },
+ "19:1": {
+  "he": "שמשומם העובד על נפשו",
+  "note": "The print has שמשומם; the sense asks for שמשימם, \"which (the one who serves) lays upon his soul\". Translated so."
+ },
+ "20:1": {
+  "he": "שנתן לו רבן גמליאל הזקן בתו לאשה",
+  "note": "Tosefta Avodah Zarah 3:3 on disk reads that Rabban Gamaliel the Elder married his daughter's daughter (בת בתו) to Simeon ben Nethanel the priest, on condition that she should not prepare purities with him. Krochmal's \"his daughter\" is kept."
+ },
+ "23:1": {
+  "he": "בשער החיצונים",
+  "note": "The table of contents of the book (part 1) has no gate of this name; the work was left unfinished. The sense of החיצונים here is probably \"the outsiders\", the minim and Gnostics, or the outside books; rendered literally."
+ },
+ "29:1": {
+  "he": "סוטה מ\"ה",
+  "note": "The passages (R. Isaac on the added letter of Joseph; R. Simeon the Pious; R. Yoḥanan on the image of Jacob in the window) are in Sotah 36b, not 45 (checked in the Bavli on disk). Krochmal's reference is kept."
+ },
+ "35:1": {
+  "he": "ר' ברכיה על הרא דר' נחמיה",
+  "note": "The print has הרא; Bereshit Rabbah 12:4 on disk reads על הדא דר' נחמיה, \"on this (saying) of R. Nehemiah\". Translated so."
+ },
+ "37:1": {
+  "he": "ויתבוננו החכמים **בעשירות וידברו בה**",
+  "note": "Naḥmanides on Gen 1:1 on disk reads בעשירית, \"the tenth\" (one of the ten measures); Krochmal's בעשירות (\"wealth\") gives no sense. Translated \"the tenth\"."
+ },
+ "38:1": {
+  "he": "(דניאל ח' ט\"ו)",
+  "note": "\"And I heard the voice of a man between the banks of Ulai\" is Daniel 8:16 (Bereshit Rabbah 27:1 on disk cites it so). Krochmal's 8:15 is kept."
+ },
+ "42:1": {
+  "he": "(המליץ בייני נווטיהם)",
+  "note": "Unclear. Bereshit Rabbah 12:12 on disk ends: ונוטיהם, ונווטיהם כתיב (\"their stretchers\" – it is written \"their pilots\"). Krochmal's note seems to give this reading of the word; בייני is not clear (perhaps a corruption of כתיב). Rendered literally."
+ },
+ "45:1": {
+  "he": "העיד ריב\"ן אליקים",
+  "note": "Berakhot 9b on disk: העיד רבי יוסי בן אליקים. The print's ריב\"ן stands for R. Yose ben; translated \"R. Yose ben Eliakim\"."
+ }
+}

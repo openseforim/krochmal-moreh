@@ -1,0 +1,14 @@
+# part 21, rows 1-19 (Gate 12). Part 21 begins in the middle of p. 160 (heading row 1 after the end of part 20).
+page	21	2	למצוא בפרשה מן הפרשיות	161	
+page	21	10	שזכרו חז"ל (ב"ר פ' ח'): דו	162	
+page	21	14	לך. – הן אנשי אמת	163	
+page	21	17	בימי החול? וככה לא	164	
+fix	21	5	בצלמנו בדמותנו	בצלמנו כדמותנו	p. 161: the print has כדמותנו (LXX κατ' ὁμοίωσιν)
+fix	21	10	צד 16 80 ורמזי	צד 16 30 ורמזי	p. 162: the print has 30
+doubt	21	13	תתן אתה חלק	התן (first letter ה or ת)	p. 162: the first letter looks like ה; תתן fits the sense
+doubt	21	15	ולא הסיר לבבם	לבבם (as typed)	p. 163: the print has לבבם; the sense asks for לבבכם
+# Note 7 (call in row 13, foot of p. 162, in Rashi type): matches the print, no fault.
+# Row 11 (העתקות מן ספרי ידידיה) and row 19 (קצור דברי נעאנדער...) are centered headings in the print, typed as (p); row 19 heading goes on in a second line שער חידות מני קדם על חכמת האלכסנדריים (next rows, other agent).
+# Row 14 p. 162 end: the print has המכנוות as typed.
+# Pages read: 160 (lower half), 161, 162, 163, 164 (to row 19, about mid-page). All read well.
+# Counts: page 4, fix 2, join 0, doubt 2.

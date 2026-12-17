@@ -1,0 +1,19 @@
+# part 22, rows 13-22 (Gate 12, end). Row 13 begins in the middle of p. 168 ("לפי שהאלוה יושב קדם"), in the same paragraph as row 12; p. 168 began in row 12.
+# The notes of the edition: none has its call in rows 13-22 (note 8 is in row 5). No note compared.
+page	22	14	לא יודע לרוב האנשים, ולא	169	
+page	22	16	בעצמו, והשגתו ע"י מאמרו והעולם	170	
+page	22	19	מהוה, או מושל מנהיג	171	
+page	22	21	השם, יוכל השם להיות נגלה	172	
+fix	22	13	היינו שתתגלה חיות	היינו שהתגלה חיות	p. 168
+fix	22	13	ושהוא מושגה במעשיו	ושהוא מושגח במעשיו	p. 168, clear ח
+fix	22	13	הנהו כחם סתור	הנהו בהם סתור	p. 168
+fix	22	14	הנה איש יצמח שמי ומתחתיו	הנה איש צמח שמו ומתחתיו	p. 169: line begins צמח (Zech. 6:12); last letter of שמו is broken, the verse has שמו
+doubt	22	14	ולא עלתה בידי כלום	ולא עלתה בידי כלום	p. 169: print looks like בידי; the sense (Neander) wants בידו
+doubt	22	19	למספר בני ישראל	למספר בני ישראל	p. 171: print as typed (the Hebrew of Deut. 32:8), but the point is the LXX reading "angels of God" (בני אל)
+doubt	22	21	(אַראַטיקאַן גענאָם)	(אַראַטיקאַן גענאָם)	p. 171: print as typed; Greek genos wants ס (the print has ם also in אסטעטאם, נאָעטאם, which the typed text has put right)
+doubt	22	21	בהשגה ודביקית	בהשגה ודביקית	p. 171: print as typed; looks like an error for ודביקות
+# Printer's errors that the typed text has put right (not reported): p. 169 row 15 המתיחם (typed המתיחס); p. 170 row 19 ביפלתה; p. 171 row 19 גענאָם (typed גענאָס); row 20 מתהלפות, מהחת; row 21 אסטעטאם, נאָעטאם.
+# Paragraphs: rows 14, 16, 17, 18, 19, 20, 22 run on in the print as typed (+); rows 15 and 21 begin a new paragraph in the print as typed.
+# Gate 12 ends on p. 172, about one third down the page, after row 22 ("ותארו הרומז עליו"); a rule, then the heading שער יג.
+# Pages read: 168 (from row 13), 169, 170, 171, 172 (to the end of the gate). All read well.
+# Counts: page 4, fix 4, join 0, doubt 4.
