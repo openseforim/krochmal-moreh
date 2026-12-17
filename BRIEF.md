@@ -128,3 +128,5 @@ The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.
 **Festival names** (owner, 17-Dec-2026): חג השבועות is "Shavuot", not "the feast of Weeks"; likewise Sukkot, Rosh Hashanah, Yom Kippur. Passover and Hanukkah keep their common English names.
 
 **Names with בן** (owner, 17-Dec-2026): a sage or a priest of the rabbinic period is "X ben Y" (Ishmael ben Phiabi, Joshua ben Gamla, Eleazar ben Azariah), not "X son of Y". Keep "son of" for kings and princes (Herod son of Antipater), for biblical persons, and where the text states the descent as a fact. שוני ההלכות is "the teachers of the halakhot", not "of the laws".
+
+**נשיא** (owner, 17-Dec-2026): the head of the council is "the *nasi*" (plural *nesi'im*; נשיאות: "the office of *nasi*"), not "president".
