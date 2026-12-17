@@ -81,6 +81,13 @@ def fmt_en(text, row):
                   f'title="uncertain rendering">⚠</a>', text)
 
 
+def en_text(kind, x):
+    """The English block of a row without its mark ('# ', '> ', and '+ ' where the translator repeated it)."""
+    if kind in "hm" or (kind == "c" and x.startswith("+ ")):
+        return x[2:]
+    return x
+
+
 def check(num):
     """The faults of part num, as a list of strings (empty: all well)."""
     he, en = he_rows(num), read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.en.txt")
@@ -115,15 +122,31 @@ def part_page(num):
     bad = check(num)
     if bad:
         sys.exit(f"part {num}:\n  " + "\n  ".join(bad))
-    rows, para = [], 0
+    rows, para, segs = [], 0, oslib.seg_rows(ROOT, num)
+    checked = ("it was compared with the scan of that printing (page starts in <code>data/he/pages.tsv</code> of the "
+               "repository)" if num in C.SCAN_CHECKED else "it has not yet been checked against a scan")
     for i, ((kind, h), x) in enumerate(zip(he, en), 1):
         if kind == "p":
             para += 1
         cls = {"h": "row head", "m": "row motto", "c": "row cont", "p": "row"}[kind]
-        x = x[2:] if kind in "hm" else x
+        x = en_text(kind, x)
         lab = f"row {i}" + (f", paragraph {para}" if kind in "pc" else "")
+        # Sentence pairs (data/seg, scripts/seg_align.py): each pair is a span.s with the same data-s on both sides;
+        # the site's Display option "Sentences" shows the pairs of a row with class segd one under the other.
+        sg = segs.get(f"u{i}")
+        if sg and (sg["he"] != oslib.seg_hash(h) or sg["en"] != oslib.seg_hash(x)):
+            print(f"part {num}: row u{i} changed since it was aligned; shown as one paragraph "
+                  f"(run scripts/seg_align.py apply {num})")
+            sg = None
+        if sg:
+            hp, ep = oslib.seg_split(h, sg["he_cuts"]), oslib.seg_split(x, sg["en_cuts"])
+            he_html = " ".join(f'<span class="s" data-s="{k}">{fmt_he(t)}</span>' for k, t in enumerate(hp, 1))
+            en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(t, i)}</span>' for k, t in enumerate(ep, 1))
+            cls += " segd"
+        else:
+            he_html, en_html = fmt_he(h), fmt_en(x, i)
         rows.append(f'<div class="{cls}" id="u{i}" data-label="{lab}"><a class="ln" href="#u{i}">{i}</a>'
-                    f'<p class="en">{fmt_en(x, i)}</p><p class="he" lang="he" dir="rtl">{fmt_he(h)}</p></div>')
+                    f'<p class="en">{en_html}</p><p class="he" lang="he" dir="rtl">{he_html}</p></div>')
     fnrows = []
     for (n, h), (_, x) in zip(hn, enn):
         fnrows.append(f'<div class="row fnrow" id="fn-{n}" data-label="note {n}"><a class="ln back" href="#fnref-{n}" '
@@ -146,11 +169,11 @@ def part_page(num):
 <h1>{e(title)}</h1>
 {f'<p class="sub">{e(sub)}</p>' if sub else ''}
 <details class="about"><summary>About this text</summary>
-<p class="meta">The Hebrew is the text of the {C.EDITION} printing as typed by {gate_link}; it has not yet been checked
-against a scan. One row is one heading or one paragraph of the print; a long paragraph is cut into several rows at the
+<p class="meta">The Hebrew is the text of the {C.EDITION} printing as typed by {gate_link};
+{checked}. One row is one heading or one paragraph of the print; a long paragraph is cut into several rows at the
 end of a sentence, and a row that goes on with the paragraph above it is not indented. Notes of the edition follow
 the text. References in <span class="ref">[gray brackets]</span> are the translator's.
-<a class="warn" href="#notes">⚠</a> marks an uncertain rendering.</p>
+<a class="warn" href="#notes">⚠</a> marks an uncertain rendering.{' The Display option "Sentences" shows each paragraph as pairs of sentences or clauses, the Hebrew beside its English.' if segs else ''}</p>
 </details>
 </header>
 <main class="prose">

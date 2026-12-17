@@ -4,3 +4,6 @@ logs/
 # built by GitHub Actions (.github/workflows/build.yml), not committed
 docs/*.html
 docs/work.json
+
+# review print of the sentence pairs (scripts/seg_align.py apply)
+data/seg/*.pairs.txt

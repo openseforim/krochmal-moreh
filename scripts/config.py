@@ -115,3 +115,6 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "cite": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
         "url": "https://openseforim.org/krochmal-moreh/", "repo": "https://github.com/openseforim/krochmal-moreh",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
+
+# Parts whose Hebrew was compared with the scan of the base printing (data/he/pages.tsv).
+SCAN_CHECKED = {2, 3, 4, 5, 6}

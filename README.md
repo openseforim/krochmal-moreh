@@ -19,7 +19,7 @@ repository holds the Hebrew text, an English translation paragraph by paragraph,
 | Part | Contents | Hebrew words | Status |
 |---|---|---|---|
 | 1 | Title page and the publisher's preface (Warsaw 1894) | 3,431 | Hebrew only |
-| 2–6 | The author's preface; Gates 1–4 (the general introduction) | 4,537 | 17-Dec-2026, pilot: translated; terminology in `BRIEF.md`; 10 uncertain readings marked ⚠ |
+| 2–6 | The author's preface; Gates 1–4 (the general introduction) | 4,537 | 17-Dec-2026, pilot: translated; terminology in `BRIEF.md`. Hebrew checked against the Warsaw 1894 scan (pp. XXXV–XXXVI, 1–10): 11 typing faults corrected; 7 uncertain readings marked ⚠, of which 6 are words that the print has as typed; page starts in `data/he/pages.tsv` |
 | 7–11 | Gates 5–9 | 18,305 | Hebrew only |
 | 12–15 | Gate 10 (the Second Temple period) | 23,810 | Hebrew only |
 | 16–19 | Gate 11 (fourteen notes on the Bible and history) | 24,011 | Hebrew only |
@@ -55,7 +55,18 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   headings. Since then `data/he/` is the text: corrections go there, not into the script. Hand changes so far: in
   part 4 the paragraph break after "ומוחשת" (Gate 2, section A) is joined (a page break in Ben-Yehuda); in part 2 the
   verse "פתחו שערים" is the motto before Gate 1.
-- **Not yet done:** the check of the Hebrew against a scan of the print, and the printed page numbers.
+- **Scan check:** parts 2–6 were compared word by word with the Google Books scan of Warsaw 1894
+  (`VK665EXNdUwC`, greyscale page images, 1,600 px wide) on 17-Dec-2026, by reading the page images; no OCR was
+  used. Typing faults were corrected in `data/he/`; the spelling, abbreviations and punctuation of the print
+  stay. `data/he/pages.tsv` has the row in which each printed page starts (the build does not show pages yet).
+  In part 1 only one word of the half-title was corrected (ונבון).
+- **Not yet done:** the check of parts 1 and 7–41 against the scan, and their page numbers; a comparison of the
+  doubtful words with the first edition (Lemberg 1851).
+- **Sentence view:** parts 2–6 have sentence pairs (292 pairs in 29 paragraph rows), for the Display option
+  "Sentences" of the site. `data/seg/part-NN.anchors.txt` is the source: for each pair, the first words of its
+  Hebrew and of its English. The pair starts were written by hand (17-Dec-2026); a pair is a sentence or, in
+  Krochmal's long periods, a clause. `py -3.13 -I scripts/seg_align.py apply N` writes `data/seg/part-NN.seg.json`,
+  which the build reads. A row whose text changed after that is shown as one paragraph until `apply` is run again.
 - **English:** close to the Hebrew, one block per Hebrew row; fixed terms and rules in `BRIEF.md`. The translation
   is by Claude (Anthropic), directed and reviewed by Ezra Brand.
 
