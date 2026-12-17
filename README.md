@@ -65,6 +65,13 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   images, 1,200 px wide; committed, because CI does not have the scans). For a new part: add its rows to
   `pages.tsv`, run `scan_images.py`, add the part to `SCAN_CHECKED` in `scripts/config.py`.
   In part 1 only one word of the half-title was corrected (ונבון).
+- **Order of work for a new part (since 17-Dec-2026):** the scan check comes first, the translation after it.
+  All page images of the scan are on disk (PR1–36, PA1–392; fetched with `tools/google_books_fetch.js` of the
+  workspace) and are cut into five strips a page (`scripts/scan_strips.py`). An agent compares the rows with the
+  strips by `SCAN_BRIEF.md` and writes a report, `data/scan/part-NN.tsv` (lines `fix`, `page`, `join`, `doubt`);
+  `py -3.13 -I scripts/scan_apply.py data/scan/part-NN.tsv --apply` checks every line against the text, corrects
+  the Hebrew and writes `pages.tsv`. Then the part is translated by `BRIEF.md`. For parts 7–9 the two steps ran
+  at the same time, and the corrections were applied by hand.
 - **Not yet done:** the check of parts 1 and 10–41 against the scan, and their page numbers; a comparison of the
   doubtful words with the first edition (Lemberg 1851).
 - **Sentence view:** parts 2–9 have sentence pairs (292 pairs in parts 2–6, 367 in parts 7–9), for the Display option

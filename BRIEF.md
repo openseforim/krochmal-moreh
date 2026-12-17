@@ -45,8 +45,10 @@ run the full build.
 - **Book titles** in italics: the *Guide*, *Eight Chapters*, *Kerem Ḥemed*, *Antiquities*. Tractates and biblical
   books are not in italics. Transliterated Hebrew words that Krochmal discusses are in italics.
 - **Abbreviations** expanded in the English (ד"מ → for example, עאכ"ו → how much more, ית"ש → blessed be His name).
-  Typing faults of the Ben-Yehuda text that are plain (ועור for ועוד, בררך for בדרך) are translated in the right
-  form with no note; a fault that changes the sense gets ⚠ ("to be checked on the scan").
+  The Hebrew of your part was compared with the scan of the print before you got it (`SCAN_BRIEF.md`), so a
+  word that looks wrong is most often what the print has: translate your reading and give it ⚠ with the reason. Do
+  not write "to be checked on the scan". If a plain typing fault is still there (ועור for ועוד), translate the
+  right form and name the row and the word in your report.
 - **Dates (NEW_READER.md §5):** every date in a Jewish era gets its common-era year in brackets, every time.
   Krochmal counts mostly in the Seleucid era ("for the Greeks", ליונים, לשטרות): `שנת ק"ע ליונים` → `the year 170
   of the Greeks [143/142 BCE]` (SE year n = (313 − n)/(312 − n) BCE when n ≤ 312, CE (n − 312)/(n − 311) after);
