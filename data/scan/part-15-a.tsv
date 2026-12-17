@@ -1,0 +1,19 @@
+# part 15, rows 1-13 (Gate 10). Part 15 begins in the middle of p. 86 (row 1 "שנת שע"ג" is not at the top of a page).
+page	15	4	עליו אחיו בני כהנים גדולים	87	
+page	15	7	וההגמון בראותו כי רעה	88	
+page	15	9	הביאוהו מן השדה והלבישוהו	89	
+page	15	12	בית אלהינו, ובכבוש איזה	90	
+fix	15	2	הגרנות, לקחו כל	הגרנות, ולקחו כל	p. 86: the print has ולקחו
+fix	15	3	אולם עככם ברומי	אולם עכבם ברומי	p. 86
+fix	15	9	והלבישוהו בגרי קדש	והלבישוהו בגדי קדש	p. 89
+fix	15	11	ועם ואת בהנוגע	ועם זאת בהנוגע	p. 89
+fix	15	11	להקנאים העיר בפירוש	להקנאים העיד בפירוש	p. 89: Josephus testifies
+fix	15	12	הקנאים עודד לשנה	הקנאים עוד לשנה	p. 90
+fix	15	12	כל הדרברים והמרורות	כל הדברים והמרורות	p. 90
+doubt	15	6	ותחל המצה והחיל	והחל המצה והחיל	p. 87: the print has והחל; the typed ותחל agrees with the feminine המצה and may be a silent correction
+# Printer's errors that the typed text has put right (not reported as fixes):
+# row 1 p. 86 שדם היושבים (typed שהם); row 2 p. 86 רהבת ידים (typed רחבת); row 5 p. 87 ליהרב (typed ליחרב);
+# row 10 p. 89 ונדאה להגיה (typed ונראה); row 12 p. 89 לניונות רומי (typed לגיונות).
+# row 6 המגדל נוניא and row 7 עהה/עתה: the print has נוניא as typed (for אנטוניא); kept.
+# Pages read: 86 (from the middle), 87, 88, 89, 90 (to the end of row 13, near the foot of p. 90). All read well.
+# Counts: page 4, fix 7, join 0, doubt 1.

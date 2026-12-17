@@ -1,0 +1,21 @@
+# Scan check of part 12 (Gate 10), rows 26-37. Row 26 begins in the middle of p. 59 (p. 59 begins in row 25, the rows of another agent).
+fix	12	26	ושבזה שלשלה יהושע	ושבזה שלשלת יהושע	print p. 59: שלשלת
+fix	12	27	ולזה בשנבדלה עתה	ולזה כשנבדלה עתה	print p. 59: כשנבדלה
+fix	12	27	בשער היוצא כשוק	בשער היוצא בשוק	print p. 59: בשוק
+page	12	28	על הכהנים והעניים, שיקחו	60
+fix	12	28	ככר היא מתוקנת	כבר היא מתוקנת	print p. 60: כבר
+fix	12	29	שהעביר אה וידוי	שהעביר את וידוי	print p. 60: את
+fix	12	29	על אורות השינויים	על אודות השינויים	print p. 60: אודות
+fix	12	29	ולפי שכימי הורקנוס	ולפי שבימי הורקנוס	print p. 60: שבימי
+fix	12	29	ולוזה נתיחסו	ולזה נתיחסו	print p. 60: ולזה
+fix	12	30	וכהחלת מועד הירידה	ובתחלת מועד הירידה	print p. 60: ובתחלת
+page	12	31	בעקבותם, הנה בדור הזה	61
+fix	12	33	מליתהן כסף	מליתן כסף	print p. 61: מליתן
+doubt	12	33	היותו הטוב	היותו הטיב	print p. 61 has הטיב; typed הטוב may be a silent correction, or the author's form
+page	12	34	שיתחבר ויתערב, מה שיגזור	62
+page	12	37	לחכמים, ליתן הודאה על	63
+# Printer's errors that the typed text has put right (no fix): row 26 p. 59 "החת אביהו" (typed תחת); row 27 p. 59 "הושבי הערים" (typed תושבי); row 32 p. 61 "שהיה כין הפרושים" (typed מן), "נחכמתם" (typed בחכמתם); row 34 p. 61 "יכלהו" (typed יכלתו); row 35 p. 62 "החת המות" (typed תחת); row 37 p. 63 "והשבו (שם)" (typed וחשבו).
+# Notes of the edition: no note call [^N] is in rows 26-37, so no note was compared.
+# Paragraphs: all + rows run on in the print; rows 30 and 31 begin new paragraphs in the print, as typed. No join.
+# Pages read: 59 (from the middle), 60, 61, 62, 63 (to the end of row 37, near the top). All read well.
+# Counts: page 4, fix 10, join 0, doubt 1.

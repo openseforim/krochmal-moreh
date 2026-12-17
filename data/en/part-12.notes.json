@@ -1,0 +1,46 @@
+{
+ "9:1": {
+  "he": "בגמרתנו (י\"ב טו)",
+  "note": "The print has (י\"ב טו), which names no tractate. The baraita on the writing of the books (אנשי כנסת הגדולה כתבו יחזקאל ושנים עשר דניאל ומגילת אסתר) is in Bava Batra 15a: read ב\"ב ט\"ו. Krochmal's form is kept."
+ },
+ "10:1": {
+  "he": "בתלמוד (כ\"ב י\"ג ע\"ב)",
+  "note": "The print has (כ\"ב י\"ג ע\"ב). The baraita on sewing the Torah, the Prophets and the Writings together in one scroll (מדביק אדם תורה נביאים וכתובים כאחד) is in Bava Batra 13b: read ב\"ב. There R. Meir permits it and R. Judah requires each division by itself; Krochmal follows R. Judah."
+ },
+ "14:1": {
+  "he": "בשנת קל\"ב ליונים",
+  "note": "The Egyptian campaigns of Antiochus IV and the circle drawn by the Roman envoy (Popillius Laenas) were in 170–168 BCE, about the years 142–144 of the Seleucid era, not 132. Krochmal's year is kept, with the bracket by the formula; the same year comes again in row 15."
+ },
+ "20:1": {
+  "he": "אם אשקור לכם",
+  "note": "אשקור is not a Hebrew form; read as אשקוד, \"I will plot\" (cf. שקד לרעה, Jer 44:27), as the sense of 1 Macc 7:15 requires. The print has this form."
+ },
+ "22:1": {
+  "he": "והשבית על היונים",
+  "note": "The phrase is unclear (no subject; perhaps a fault for ושבת, or והשביתו). Read as: the war ended with the victory over the Greeks."
+ },
+ "28:1": {
+  "he": "להפרושים והעוברים",
+  "note": "העוברים (\"those who pass by\") is unexpected beside the Pharisees; perhaps a fault for והחברים, \"and the associates\" (ḥaverim), whom the sentence names below (מחבר או נאמן). Translated as the print has it."
+ },
+ "29:1": {
+  "he": "אלהים באו גוים בנחלתך",
+  "note": "The Mishnah (Maaser Sheni 5:15; Sotah 9:10) says that John abolished the \"awakeners\" (המעוררים), and Sotah 48a explains that the Levites said \"Awake, why do You sleep, O Lord\" (Ps 44:24), with the objection \"Is there sleep before the Omnipresent?\" (the \"harsh word\" that Krochmal names). Krochmal names Ps 79:1 instead; his reading is kept."
+ },
+ "31:1": {
+  "he": "שלא יאמרו העם התירו פרושים את הדבר",
+  "note": "A saying in this form was not found in the texts on disk (Bavli, Yerushalmi, Mishnah, Tosefta, midrashim); Krochmal probably cites from memory."
+ },
+ "32:1": {
+  "he": "(קדמוניות היהודים ס' י\"ג פ')",
+  "note": "The number of the chapter is missing in the print. The passage on the three sects in the time of Jonathan is Antiquities 13.5.9 (13.171–173)."
+ },
+ "33:1": {
+  "he": "יהודה הגבלני, פרוש אחד מעיר גדרה בגליל",
+  "note": "הגבלני read as \"the Gaulonite\" (Josephus, Antiquities 18.1.1: Judas, a Gaulonite of the city of Gamala; War 2.8.1: Judas the Galilean). Josephus names Gamala, not Gadara, and calls Zadok, not Judah, a Pharisee. Krochmal's words are kept."
+ },
+ "37:1": {
+  "he": "הנהו אומר ומצוה ... ואומר עוד שבידם נמסרו מפתחות החכמה",
+  "note": "\"He\" is Jesus in the Gospels, which \"those who argue against us\" quote: Matthew 23:2–3 (the scribes and Pharisees sit on the seat of Moses; do all that they tell you). The keys: cf. Luke 11:52 (\"you have taken away the key of knowledge\"), which is a reproach. The Gospels are not on disk, so no bracketed reference is given."
+ }
+}

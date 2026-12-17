@@ -1,0 +1,66 @@
+{
+ "4:1": {
+  "he": "פפואל",
+  "note": "Herod's elder brother Phasael (Josephus: Phasaelus), in Hebrew usually פצאל. Taken by the Parthians, he died in their hands (by his own hand, in Josephus). The print has this form."
+ },
+ "5:1": {
+  "he": "ואנטיגנוס ואגוסטוס",
+  "note": "The sense wants Antony (Antonius), who with Octavian (Augustus) had Herod proclaimed king in 40 BCE; Krochmal writes him אנטונינוס in rows 2–3. Antigonus was Herod's enemy, the king set up by the Parthians. The print has this form."
+ },
+ "7:1": {
+  "he": "דברי הורדוס מלחמותיו",
+  "note": "Read as ומלחמותיו, \"the acts of Herod and his wars\" (cf. the formula of Kings, דברי … ומלחמותיו); the vav is missing in the print."
+ },
+ "9:1": {
+  "he": "ובעבדותנו לא עזבנו את אלהינו",
+  "note": "Ezra 9:9 reads ובעבדתנו לא עזבנו אלהינו, \"in our slavery our God has not forsaken us\". Krochmal's added את makes \"we\" the subject; translated as he writes it."
+ },
+ "10:1": {
+  "he": "(ג' פ' י\"ט עד כ')",
+  "note": "The line of Zerubbabel's descendants runs over 1 Chr 3:19–24, not only to verse 20; the reference may be cut short (for כ\"ד, 24). Kept as Krochmal gives it."
+ },
+ "22:1": {
+  "he": "פולמוס ראשון של סבינוס",
+  "note": "The sources do not name a \"polemos of Sabinus\". Seder Olam Rabbah 30 has מפולמוס של אסוירוס (usually read as Varus, the governor of Syria) to the polemos of Vespasian; Mishnah Sotah 9:14 names the polemos of Vespasian, of Titus (or Quietus) and the last polemos. Krochmal's names are his own reading of these."
+ },
+ "23:1": {
+  "he": "על הגליל והבשן",
+  "note": "Antipas's tetrarchy was Galilee and Peraea (beyond the Jordan); Bashan (Batanaea) was in Philip's share, as the next clause says. Kept as Krochmal writes it."
+ },
+ "27:1": {
+  "he": "יום כ\"ב תמוז",
+  "note": "Megillat Ta'anit puts the day when the work that the enemy (Gasqalgas, Caligula) had ordered for the Temple was stopped on 22 Shevat (Megillat Ta'anit, Shevat; the scholion names Gasqalgas), not 22 Tammuz. Kept as the print has it."
+ },
+ "29:1": {
+  "he": "(בבא קמא פרק ג' ע\"א)",
+  "note": "The saying of R. Simeon ben Gamaliel is in Bava Kamma 83a (also Sotah 49b). \"פרק ג'\" probably stands for an older פ\"ג, \"leaf 83\". Kept as the text gives it."
+ },
+ "31:1": {
+  "he": "נשיא רובע חלקים",
+  "note": "Herod of Chalcis, brother of Agrippa I; Chalcis in Hebrew letters would be חלקיס. The text has חלקים, the print הלקים; translated by the sense."
+ },
+ "32:1": {
+  "he": "יוחנן בן נדבאי",
+  "note": "The baraita of Pesachim 57a names the great eater יוחנן בן נרבאי (Narbai). Nedavai is closer to Josephus's Ananias son of Nedebaeus, the high priest of these years, with whom Krochmal identifies him. The print has this form."
+ },
+ "33:1": {
+  "he": "אצל אשת נירון קיסר",
+  "note": "Josephus (Antiquities 20.6.3) has Agrippa intercede with Agrippina, the wife of the emperor Claudius (and Nero's mother); Nero was not yet emperor in 52 CE. Kept as Krochmal writes it."
+ },
+ "34:1": {
+  "he": "(דאָלכמענגער)",
+  "note": "The Hebrew letters spell \"Dolchmenger\"; read as Dolchmänner, \"dagger-men\", the German for sicarii."
+ },
+ "34:2": {
+  "he": "סיקא בלשון יוני",
+  "note": "sica, the short dagger, is a Latin word (the Greek writers took it over as σίκα, sikarioi); Krochmal says Greek."
+ },
+ "34:3": {
+  "he": "שטמנו דגלתן במים",
+  "note": "Mishnah Makhshirin 1:6 reads שטמנו דבילתן, \"their fig cakes\"; דגלתן is a fault of letters (ג for ב). Translated by the Mishnah."
+ },
+ "34:4": {
+  "he": "(סוטה ט' מ\"ז)",
+  "note": "Krochmal gives the chapter and the leaf: Sotah chapter 9, leaf 47 (Mishnah Sotah 9:9, in the Bavli at Sotah 47a)."
+ }
+}

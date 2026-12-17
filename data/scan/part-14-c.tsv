@@ -1,0 +1,15 @@
+# part 14, rows 24-34 (Gate 10, third part). Row 24 begins in the last line of p. 81 ("ותשב ארץ יהודה").
+page	14	24	המדינה חלק מן סוריא תחת	82	
+page	14	26	ועליהם צורת הקיסר טיבריוס	83	
+page	14	29	תמיד, על הסדר שהם	84	
+page	14	32	מדי, ששבה היא ובניה	85	
+page	14	34	ובכל הארץ נשמע קול	86	
+fix	14	24	חדשה, שהיתת המדינה	חדשה, שהיתה המדינה	p. 81 last line
+fix	14	27	שבתוך הומן נהרג	שבתוך הזמן נהרג	p. 83
+fix	14	30	שככר זכרנוה	שכבר זכרנוה	p. 84
+fix	14	33	שס"ד ער שנת	שס"ד עד שנת	p. 85
+doubt	14	31	נשיא רובע חלקים	נשיא רובע הלקים	p. 84: print has ה (printer error, typed ח is right); the place is Chalcis, so perhaps read חלקיס (samekh/final mem)
+doubt	14	34	(סוטה ט' ט"ז)	(סוטה ט' מ"ז)	p. 85: print reads מ"ז, not ט"ז; the Mishnah is Sotah 9:9, so both look wrong
+# pages read: 81 (end), 82, 83, 84, 85, 86 (top). All read well.
+# p. 84 has a handwritten check mark before "עוד ארבע ועשרים" (row 31): not part of the print.
+# counts: page 5, fix 4, join 0, doubt 2

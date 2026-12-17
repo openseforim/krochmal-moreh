@@ -1,0 +1,21 @@
+# Scan check of part 14 (Gate 10), rows 13-23. Row 13 begins near the foot of p. 77 (p. 77 begins in the rows of another agent).
+fix	14	13	ביחד, יררה קרן	ביחד, ירדה קרן	print p. 77: ירדה
+page	14	13	בלבד העולה מדברי חכמינו	78
+fix	14	14	לפי רוב ההוחלת והתקוה	לפי רוב התוחלת והתקוה	print p. 78: התוחלת (checked in a close crop)
+page	14	15	הדעות כאחד גם בין חכמי	79
+fix	14	16	והיא בתכניתה ובענינה	והיא בתבניתה ובענינה	print p. 79: בתבניתה (checked in a close crop)
+fix	14	17	וסמוך לפגי מותו	וסמוך לפני מותו	print p. 79: לפני (checked in a close crop)
+fix	14	18	הנה בעת זו עלינו	הנה בעת כזו עלינו	print p. 79: כזו (checked in a close crop)
+fix	14	18	לוחמי מלחמה היונים	לוחמי מלחמת היונים	print p. 79: מלחמת (checked in a close crop)
+page	14	18	לדרכי התורה, ולמנהגי אבות	80
+fix	14	19	בדברי חו"ל במקומות	בדברי חז"ל במקומות	print p. 80 has הז"ל (printer's error, ה for ח); the ז is clear, so typed חו"ל is wrong
+doubt	14	20	ווה הדבר שהוציאו	וזה הדבר שהוציאו	print p. 80 also has ווה (checked at 4x); the sense needs וזה
+page	14	21	מלך קשה בדור קשה	81
+# Printer's errors that the typed text has put right (not reported as fixes):
+#   p. 77 (row 13): print ביהד, typed ביחד; print והזרו (or a blurred ח), typed וחזרו.
+# Checked and the same as typed: row 13 לשכת הבולעווטין (two vavs in print); row 14 פרוע כמה שהיה (print כמה).
+# Paragraph breaks: rows 17 and 23 are new paragraphs in print too (indented); all + rows run on in print.
+# p. 82 begins after row 23 (row 24 is still on p. 81), so no page line for it here.
+# Pages read: 77 (lower part), 78, 79, 80, 81. The right edge of p. 77 is cut in the scan (first letters of lines lost), but the words of row 13 can be read.
+# No notes of the edition in these rows.
+# Counts: page 4, fix 7, join 0, doubt 1.

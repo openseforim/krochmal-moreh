@@ -1,0 +1,23 @@
+# Part 12 (Gate 10), rows 1-14. Pages read: 49, 50, 51, 52, 53, 54, top of 55 (strips, with crops of single words).
+# p. 48 ends Gate 9; the gate's heading is at the top of p. 49.
+# p. 49: the print has "(המשך הקודס)", a printer's error for הקודם; the typed text has it right (row 2).
+# Rows 4-6, 8-11, 13-14 run on in the print, as typed (+). Rows 3, 7 and 12 are new paragraphs in the print, as typed.
+# The print marks the notes with "*)"; the typed text has [^2] (row 5, p. 50) and [^3] (row 9, p. 52).
+# Note 2 (pp. 50-51): matches the print, but one word: typed "והוא ממש אוו נוסח הסורסי", the print has "אותו" (והוא ממש אותו נוסח). Fix it in part-12.fn.he.txt by hand.
+# Note 2: the print, like the typed text, has no letter ד before "דברי הימים השני" (the two books of Maccabees are both under ג).
+# Note 3 (p. 52): matches the print.
+page	12	1	שער י: חדשים לבקרים	49	heading at the top of p. 49
+page	12	5	היו בו בחלוף העתים	50
+page	12	6	ונימוס. וכמו ששבחו אותו	51
+page	12	7	בזמן עד שמעון בן חוניו	52
+page	12	9	סיג לתורה (שמירת הנוסח	53
+page	12	12	שוני הלכות (תנאים) והוא	54
+page	12	14	עד שיחוה דעתו, אם	55
+fix	12	8	חכמי הבנסיה שהזכירו	חכמי הכנסיה שהזכירו	p. 52
+fix	12	12	ירושלים בעיר מושב	ירושלים כעיר מושב	p. 54: כ (no foot), compare the ב of מושב
+fix	12	13	החת ממשלת מלכי	תחת ממשלת מלכי	p. 54
+fix	12	14	היכלות ומקרשים שלא	היכלות ומקדשים שלא	p. 54
+doubt	12	9	בגמרתנו (י"ב טו)	(?"ב טו), first letter damaged	p. 53: the first letter is broken; the source is Bava Batra 15a, so ב"ב טו is likely
+doubt	12	10	בתלמוד (כ"ב י"ג ע"ב)	(ב"ב י"ג ע"ב)?	p. 53: the first letter is small and may be ב; the source (scrolls of the Bible joined) is Bava Batra 13b
+# Counts: 7 page, 4 fix, 0 join, 2 doubt.
+# All pages read well; the head of p. 53 is faint in places (row 9 reference) but readable.

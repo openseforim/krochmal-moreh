@@ -1,0 +1,20 @@
+# Part 14 (Gate 10, third part), rows 1-12. Pages read: 73, 74, 75, 76, 77 (strips, with crops of single words).
+# Part 14 begins in the middle of p. 73 (after the Rashi quotation on Song 6:12): no page line for p. 73.
+# Row 1 and row 7 are new paragraphs in the print, as typed; rows 2-6 and 8-12 run on, as typed. Row 12 ends on p. 77; row 13 also begins on p. 77.
+page	14	2	ובתואנה, ועדיין היתה יהודה	74
+page	14	5	טוב היות להם בארץ	75
+page	14	7	שאריתם, גם נגד יוצאי	76
+page	14	10	ישראל, כמו שכרת הברית	77
+fix	14	2	יהודה עב"פ למראה	יהודה עכ"פ למראה	p. 74
+fix	14	4	האפשרי במעמק)	האפשרי במעמד)	p. 74
+fix	14	4	וכרתו את אוניו	וכרתו את אזניו	p. 74 (they cut off his ears)
+fix	14	7	והנה עוג הפעם	והנה עוד הפעם	p. 75
+fix	14	8	בסבותם שהילידום	בסבותם שהולידום	p. 76
+fix	14	8	אחר הוגיעו העון	אחר הודיעו העון	p. 76
+fix	14	10	הימים ושפלו,	הימים הושפלו,	p. 77
+fix	14	10	הגולה. באותה מגלת	הגולה. ובאותה מגלת	p. 77
+doubt	14	4	ואת פפואל	ואת פפואל	p. 74 has פפואל as typed; Herod's brother Phasael is usually פצאל
+doubt	14	5	ואנטיגנוס ואגוסטוס ויתר	ואנטיגנוס ואגוסטוס ויתר	p. 75 has אנטיגנוס as typed; the sense (Rome crowns Herod) wants Antonius (אנטונינוס, as in rows 2-3)
+doubt	14	7	הורדוס מלחמותיו	הורדוס ומלחמותיו	p. 75, first word of a line: a faint letter at the margin, probably ו
+# Counts: 4 page, 8 fix, 0 join, 3 doubt.
+# All five pages read well; only the line start "ומלחמותיו" on p. 75 is faint.

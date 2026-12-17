@@ -1,0 +1,13 @@
+# part 12, rows 15-25 (Gate 10). Row 15 begins in line 2 of p. 55; p. 55 began in row 14.
+page	12	17	גדודים בצחיחים ובסלעים שבקשום האויבים	56	
+page	12	20	וידבר אליקים להם לשלום וישבע	57	
+page	12	22	השנים, שכך היה הדבר נמשך	58	
+page	12	25	הספרים ונשרפו ונשחתו גם נזדייפו	59	
+fix	12	16	ער שהתערבו	עד שהתערבו	p. 55: print has עד
+fix	12	16	(מן שבע שנים	(זמן שבע שנים	p. 55: print has זמן
+fix	12	24	המוכר בזה השם	המוזכר בזה השם	p. 58: print has המוזכר
+doubt	12	20	וירא כי כלתה. אליו הרעה	וירא כי כלתה אליו הרעה	p. 57: the print has no stop after כלתה; the typed stop cuts the phrase (1 Sam. 20:7 idiom)
+# printer's errors that the typed text has put right (not reported as fixes): p. 56 row 18 print הכונת (typed תכונת); p. 58 row 25 print השמונאי (typed חשמונאי); p. 58 row 25 print במבואר (typed כמבואר).
+# notes of the edition: none of [^2], [^3] is called in rows 15-25 (both are in earlier rows), so no note was compared.
+# pages read: 55 (from line 2), 56, 57, 58, 59 (to the end of row 25, line 10). All read well.
+# counts: page 4, fix 3, join 0, doubt 1

@@ -1,0 +1,23 @@
+# Scan check of part 15 (Gate 10), rows 26-37 (the last rows of the gate). Row 26 begins in the middle of p. 94 (about the fourth line of strip 4); p. 94 begins in the rows of another agent.
+page	15	27	מעשה באיזמל, בכדי שלא יוכלו	95
+fix	15	27	ער שנמנו	עד שנמנו	print p. 95: עד שנמנו
+fix	15	27	מפסח וער העצרת	מפסח ועד העצרת	print p. 95: ועד העצרת
+fix	15	29	להגמון אגיוס או	להגמון אניוס או	print p. 95: אניוס (checked in a close crop; נ, not ג)
+page	15	29	ויער לעולם	96	row 29 ends in the first line of p. 96; row 30 runs on in the same line (already a + row)
+fix	15	30	שזה הומן שנקבעה	שזה הזמן שנקבעה	print p. 96: הזמן
+fix	15	30	בר כוככא	בר כוכבא	print p. 96: בר כוכבא
+fix	15	32	זכרו מטבעות אלו	ונזכרו מטבעות אלו	print p. 96: ונזכרו מטבעות אלו
+fix	15	32	יוליאוס סוירו,	יוליאוס סוירוס,	print p. 96: the word has a last letter after ו (close crop); ס and ם look alike in this type; Severus, so ס
+page	15	32	העיר ויהרסו אותה, נאספו העם	97
+fix	15	35	הטבת מעמרם	הטבת מעמדם	print p. 97: מעמדם
+page	15	35	שהשתנה ברב או במעט	98	the page number in the head of p. 98 is printed badly (looks like 93)
+fix	15	35	שהן תבאים צריכים	שהן תנאים צריכים	print p. 98: תנאים (close crop)
+fix	15	37	בשָגדלו הישמעאלים	כשָגדלו הישמעאלים	print p. 98: כשגדלו (close crop)
+# Printer's errors that the typed text has put right (not reported as fixes):
+#   p. 94 (row 26): print ולההחבא, typed ולהתחבא.
+#   p. 95 (row 28): print הנסיפר (broken letters), typed המסופר.
+#   p. 98 (row 36): print כאיד מוצל מאש, typed כאוד (Zech. 3:2).
+# Paragraph breaks: rows 26-37 are all + rows, and the print runs on in each case (no break in the print).
+# The gate ends on p. 98, about three quarters down the page, with "רחב ידים להתגדר בו." and a dotted rule; the rest of p. 98 is blank (the next gate, שער יא, is not on p. 98).
+# Pages read: 94 (lower half), 95, 96, 97, 98. All lines read well. No notes of the edition in these rows.
+# Counts: page 4, fix 10, join 0, doubt 0.

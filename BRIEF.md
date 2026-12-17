@@ -89,6 +89,7 @@ run the full build.
 | צמיחה, עוז (גבורה), כליון / ירידה | growth, strength, decline | the three ages of every nation (Gate 8) |
 | מועד, מועדים | age, ages (of a nation's history) | |
 | מועד הצמיחה והגידול; מועד העוז והמפעל; מועד ההתוך והכליון | the age of growth and development (increase); the age of strength and achievement; the age of dissolution and decline | Gates 8–9, the names of the three ages |
+| הגמון; הגמוניא; הנציב; נשיא העם; נשיא רובע; פולמוס; יוסף הכהן; לשטרות / ליונים (Gate 10) | procurator or governor; province; legate; ethnarch; tetrarch; war (*polemos*); Joseph the priest [Josephus]; of the Seleucid era / of the Greeks, with the common-era year in brackets |
 | (סימן א.) in Gates 8–10 | (Note 1): Krochmal.s numbered notes, which are Gate 11 | |
 | הגוים, האומות | the nations | |
 | חכמת ישראל | the science of Judaism | *Wissenschaft des Judentums* |

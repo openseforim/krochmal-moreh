@@ -1,0 +1,19 @@
+# Scan check of part 15 (Gate 10), rows 14-25. Row 14 begins in the lower half of p. 90 (p. 90 begins in the rows of the other agent).
+page	15	15	של סבינוס, ובדבור משרבו	91
+page	15	17	ובכשרון גדול, ושהצליחו הרבה	92
+fix	15	17	הרבה כם במלאכת	הרבה גם במלאכת	print p. 92: גם (checked in a close crop)
+fix	15	17	הצורך והנדר	הצורך וההדר	print p. 92: וההדר (checked in a close crop)
+fix	15	18	(סכות כ"ד)	(מכות כ"ד)	print p. 92: מכות (checked in a close crop); Makkot 24b, the elders walking to Rome and on the Temple mount
+fix	15	18	ווה עפ"י	וזה עפ"י	print p. 92: וזה
+fix	15	19	עמר ר' יהושע	עמד ר' יהושע	print p. 92: עמד
+fix	15	20	מלחמה החרבן	מלחמת החרבן	print p. 92: מלחמת
+join	15	21			print p. 92: "למשפחת בית / הורדוס" runs on in the same paragraph, mid-sentence
+page	15	21	בעלי מלחמת רומי מלפנים	93
+fix	15	23	(גטין נ"ז ע"א)	(גיטין נ"ז ע"א)	print p. 93: גיטין (checked in a close crop)
+page	15	24	במשנה הר המלך, ובאגדה	94
+fix	15	24	ובאגדה באוכלוסין	ובאגדה למרובה באוכלוסין	print p. 94: the word למרובה stands at the end of the line (checked in a close crop; a pen stroke crosses it, but it reads clearly)
+# Checked and the same as typed: row 22 "ואיך ראוי להתאונן"; row 24 "שר צבאו טוכבא", "כאשר ידאה הנשר" (as Deut. 28:49).
+# Paragraph breaks: rows 14, 17, 18, 19, 20, 23 are new paragraphs in print too; rows 15, 16, 22, 24, 25 run on in print (already + rows); row 21 is the join above.
+# Row 25 ends on p. 94 with "בתלמודים ובמדרשות." and row 26 "גם הלכות" goes on in the same line.
+# Pages read: 90 (lower half), 91, 92, 93, 94 (upper two thirds). All lines read well. No notes of the edition in these rows.
+# Counts: page 4, fix 8, join 1, doubt 0.
