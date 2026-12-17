@@ -242,7 +242,6 @@ the text. References in <span class="ref">[gray brackets]</span> are the transla
 </main>
 <footer id="notes">
 {('<h2>Uncertain renderings</h2>' + chr(10) + '<ul class="notes">' + chr(10) + warn_rows + chr(10) + '</ul>') if warn_rows else ''}
-<nav class="crumb foot" aria-label="Parts"><span><a href="index.html">All parts</a></span></nav>
 </footer>
 </body>
 </html>
