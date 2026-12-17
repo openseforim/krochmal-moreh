@@ -1,7 +1,19 @@
 {
+ "2:1": {
+  "he": "זה המסופר מיוסף מה שראה בעיניו",
+  "note": "Josephus (Antiquities 20.8.8; 20.9.2) tells that the servants of the high priests took the tithes from the threshing floors, so that poor priests died of want, and that no one stopped them. He does not tell of the elders quieting the quarrel or of a fair division."
+ },
+ "4:1": {
+  "he": "ושנצח בזרוע",
+  "note": "In Josephus (Antiquities 20.9.4) the quarrel is between Jesus son of Gamaliel and Jesus son of Damneus, whom he replaced; their bands threw stones at each other, and it was Ananias who prevailed by his riches. Josephus does not say that Jesus son of Gamaliel won."
+ },
+ "4:2": {
+  "he": "ובקשו הכהנים למנעם",
+  "note": "Josephus (Antiquities 20.9.6) does not say that the priests opposed the Levites' request; he gives his own judgment against it afterwards."
+ },
  "5:1": {
   "he": "במועד חג הפסח שנת שע\"ד",
-  "note": "Cestius Gallus came to Jerusalem at Passover 66 CE (Josephus, War 2.280), that is, the year 377/378 of the Greeks, after Albinus, whom Krochmal himself puts in 376 (row 4). The year 374 does not fit the order of events; translated as the text has it."
+  "note": "Cestius Gallus came to Jerusalem at Passover 66 CE (Josephus, War 2.14.3; Niese 2.280), that is, the year 377/378 of the Greeks, after Albinus, whom Krochmal himself puts in 376 (row 4). The year 374 does not fit the order of events; translated as the text has it."
  },
  "6:1": {
   "he": "ותחל המצה",
@@ -9,7 +21,7 @@
  },
  "6:2": {
   "he": "המגדל נוניא",
-  "note": "Read as the tower Antonia (Josephus, War 2.328–330), the fortress at the Temple Mount; נוניא is a shortened or faulty form of אנטוניא."
+  "note": "Read as the tower Antonia (Josephus, War 2.15.5; Niese 2.328–330), the fortress at the Temple Mount; נוניא is a shortened or faulty form of אנטוניא."
  },
  "17:1": {
   "he": "שמת בשנת כ\"ג לחרבן",

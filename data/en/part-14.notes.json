@@ -27,6 +27,10 @@
   "he": "על הגליל והבשן",
   "note": "Antipas's tetrarchy was Galilee and Peraea (beyond the Jordan); Bashan (Batanaea) was in Philip's share, as the next clause says. Kept as Krochmal writes it."
  },
+ "24:1": {
+  "he": "ואומר שהיה מפחד, כי לא יאומן לולא שראוהו הרומיים בעיניהם הרבה",
+  "note": "In Antiquities 18.1.6 Josephus says the opposite: their resolve is well known to many, he is not afraid that he will be disbelieved, but rather that he has said too little of it. The Romans are not named there."
+ },
  "27:1": {
   "he": "יום כ\"ב תמוז",
   "note": "Megillat Ta'anit puts the day when the work that the enemy (Gasqalgas, Caligula) had ordered for the Temple was stopped on 22 Shevat (Megillat Ta'anit, Shevat; the scholion names Gasqalgas), not 22 Tammuz. Kept as the print has it."
@@ -41,7 +45,7 @@
  },
  "32:1": {
   "he": "יוחנן בן נדבאי",
-  "note": "The baraita of Pesachim 57a names the great eater יוחנן בן נרבאי (Narbai). Nedavai is closer to Josephus's Ananias son of Nedebaeus, the high priest of these years, with whom Krochmal identifies him. The print has this form."
+  "note": "The baraita of Pesachim 57a names the great eater יוחנן בן נרבאי (Narbai). Nedavai is closer to Josephus's Ananias son of Nebedeus (Antiquities 20.5.2), the high priest of these years, with whom Krochmal identifies him. The print has this form."
  },
  "33:1": {
   "he": "אצל אשת נירון קיסר",
@@ -60,6 +64,10 @@
   "note": "Mishnah Makhshirin 1:6 reads שטמנו דבילתן, \"their fig cakes\"; דגלתן is a fault of letters (ג for ב). Translated by the Mishnah."
  },
  "34:4": {
+  "he": "ונסלח לו שם על פי מליצת פיליכס בעצמו, וחזר ליהודה",
+  "note": "Josephus (Antiquities 20.8.5; War 2.13.2) says only that Felix took Eleazar son of Dineus by treachery and sent him bound to Rome; he says nothing of a pardon or a return to Judaea."
+ },
+ "34:5": {
   "he": "(סוטה ט' מ\"ז)",
   "note": "Krochmal gives the chapter and the leaf: Sotah chapter 9, leaf 47 (Mishnah Sotah 9:9, in the Bavli at Sotah 47a)."
  }

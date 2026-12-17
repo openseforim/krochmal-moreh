@@ -7,9 +7,21 @@
   "he": "ור' אליעזר בן הורקנוס עודנו נער",
   "note": "In the sources the witness who saw the burning of the priest's daughter as a child is R. Eleazar ben Zadok (Mishnah Sanhedrin 7:2; Sanhedrin 52b), not R. Eliezer ben Hyrcanus. The print has this form."
  },
+ "5:1": {
+  "he": "יוסף קורא אותה השנית",
+  "note": "Josephus does not count the Essenes second: he names them third in Antiquities 13.5.9 and War 2.8.2, and first in Antiquities 18.1.2. Kept as Krochmal writes it."
+ },
  "8:1": {
   "he": "יהודה בן גרידי",
   "note": "Kiddushin 66a (Vilna) reads יהודה בן גדידיה. Krochmal's form (twice) is kept."
+ },
+ "11:1": {
+  "he": "ל\"ט שנה, ולנוסח אחר מכוון יותר ל\"א שנה",
+  "note": "Whiston's Josephus has thirty-one years in Antiquities 13.10.7 and thirty-three in War 1.2.8; the figure thirty-nine is not in it."
+ },
+ "13:1": {
+  "he": "עברו ארבע מאות שמונים ואחת שנה",
+  "note": "Josephus (Antiquities 13.11.1) counts the 481 years and three months from the return from the Babylonian captivity, not from Zedekiah; War 1.3.1 has 471 years and three months from the same return."
  },
  "20:1": {
   "he": "מגדל נוניא",
@@ -22,6 +34,14 @@
  "24:2": {
   "he": "גם על ריבם",
   "note": "ריבם (\"their quarrel\") does not fit. Read as רובם, \"their excess\": in Mishnah Taanit 3:8 Ḥoni prayed first for rain and then for the rain to stop."
+ },
+ "28:1": {
+  "he": "עד שהשתומם פומפיוס והחיה מהם רבים שנתפשו חיים",
+  "note": "Josephus tells that Pompey admired the priests who kept the service under fire (War 1.7.4; Antiquities 14.4.3), but he does not say that Pompey spared many of those taken alive."
+ },
+ "28:2": {
+  "he": "ובתוכם את אבישלום בנו של יוחנן הורקנוס",
+  "note": "Josephus says only that Absalom, uncle and father-in-law of Aristobulus, was taken captive (Antiquities 14.4.4; War 1.7.6); he does not say that he was put to death. Pompey had the authors of the war beheaded, and Josephus does not say it was done in secret."
  },
  "29:1": {
   "he": "סקויריוס",
