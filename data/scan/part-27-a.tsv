@@ -1,0 +1,18 @@
+# part 27, rows 1-14 (Gate 14, האגדה ובעלי האגדה, from its beginning). Part 27 begins on p. 222, about one third down the page, after the end of Gate 13 (a rule, then the heading שער יד / האגדה ובעלי האגדה). p. 222 began in part 26: no page line for it.
+page	27	5	ומלותיהם, על דרכים ומדות מיוחדות	223
+page	27	8	רחוק כל כך ממנו, השיב	224
+page	27	10	להם ביותר מקומות הקשים	225
+page	27	13	ומדרשה, בדבור הרגיל: וכי	226
+fix	27	6	לתכלית מה ולתועלה נרצה	לתכלית מה ולתועלת נרצה	p. 223, clear ת
+fix	27	6	ומחשבת מרה טובה	ומחשבת מדה טובה	p. 223, clear ד
+fix	27	9	נמצאו עוג בכללים	נמצאו עוד בכללים	p. 224, clear ד
+# Notes of the edition with the call in rows 1-14: note 21 (row 5) and note 22 (row 11).
+# Note 21: begins at the foot of p. 222 ("השם הגדה לפסח ... והגדת לבנך") and ends at the foot of p. 223 ("(שמות י"ג) ... כל ישראל"). Compared word by word: same as the print.
+# Note 22: at the foot of p. 225. Same as the print. The print (Rashi type) has צבי with the tall-stroke צ that looks like ל ("לבי"); typed צבי is right (R. Zvi Hirsch Chajes). Not reported.
+# Notes 23 and 24 have their calls in rows 15 and later (other agent).
+# Printer's errors or broken letters that the typed text has right (not reported): p. 224 row 9 "מהכמים" (typed מחכמים); p. 225 row 11 "היק הספר" (broken ת, typed תיק); p. 226 row 14 "הכתבלות" (typed הסתכלות); p. 226 row 14 "מהח?את", the fourth letter broken (typed מהחפאת, the allusion to 2 Kings 17:9 "ויחפאו ... דברים אשר לא כן"; left as typed).
+# Typed row 13 has "רּ' יוסי" with a stray dagesh in the ר; the print has plain ר'. A point only, not reported as a fix.
+# Paragraphs: rows 1-5 and 14 begin new paragraphs (or are heading/mottoes) in the print, as typed; rows 6-13 run on in the print, as typed (+). No join.
+# Row 15 ("דע כי בהלכה") begins a new paragraph lower on p. 226; p. 226 began in row 13, so the next page (227) is for the other agent.
+# Pages read: 222 (from the heading, and the foot note), 223, 224, 225, 226 (to the end of row 14). All read well.
+# Counts: page 4, fix 3, join 0, doubt 0.

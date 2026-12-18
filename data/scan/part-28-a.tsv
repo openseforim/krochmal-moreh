@@ -1,0 +1,18 @@
+# part 28, rows 1-20 (Gate 14). Part 28 begins on p. 230, about one third down the page ("על זה הדרך שבארנו"), as a new paragraph. p. 230 began in part 27 (no page line for it).
+page	28	3	נכר. מחמת אותן אגדות רבות	231
+page	28	6	אחריו אפילו מעט. ואם בשכבר	232
+page	28	9	שהיה הכל באזני ההמון	233
+page	28	12	במה שנוגע לתלמידים ורבותיהם	234
+page	28	19	השנים. ואמרו (שבועות	235
+fix	28	7	וגם כבור חכמים יעמוד, ועור יתנשא	וגם כבוד חכמים יעמוד, ועוד יתנשא	p. 232, clear ד in both words
+fix	28	13	(ומי יודע במה עוד)	(ומי יודע כמה עוד)	p. 234, clear כ
+fix	28	20	דהוה כתוב בספר	דהוה כתיב בספר	p. 235, clear י; Sanhedrin 57b has כתיב
+join	28	20			p. 235: "המובאים / למעלה בראש השער" is one sentence in one paragraph; row 19 ends in the middle of the sentence
+doubt	28	9	(שבת כ"ח)	(שבת כ"ה)	p. 232: the last letter looks more like ה than ח. Neither page is right: "שבת של מי היתה ... ובמה היתה הגדה היום" is Berakhot 28a / Hagigah 3a, not Shabbat. Perhaps read (ברכות כ"ח)
+# Notes of the edition with the call in rows 1-20: only note 25 (call in row 10, p. 233). It is at the foot of p. 233 and ends there. Note 26 (call in row 32) is for the other agent.
+# Note 25: compared word by word (Rashi type); same as the print, except:
+#   - "ואיתא ש"ר דאגדתא": the print has "ואיהא ש"ר" (Rashi ה, not ת); Sotah 49a has "ואיהא שמיה רבא דאגדתא". The typed note should read ואיהא.
+#   - "ענמא אמאי קאי": the print has the same short letter (ענמא/עגמא, no tall stroke of a Rashi ל); Sotah 49a has "עלמא אמאי קא מקיים". Printer's error, typed as printed; a person may want to read עלמא.
+# Printer's errors and unclear letters that the typed text has right (not reported): p. 231 row 4 "מורה אני לך מלך הכוזר" (ד/ר not clear in the print; typed מודה is right).
+# Pages read: 229 (foot only), 230, 231, 232, 233, 234, 235 (to the end of row 20). All rows read well.
+# Counts: page 5, fix 3, join 1, doubt 1.

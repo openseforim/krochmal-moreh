@@ -1,0 +1,21 @@
+# part 28, rows 21-35 (Gate 14, end). Row 21 ("ה להיות שאנו רואים") begins on p. 235, about 55% down the page, as a new paragraph. p. 235 began in row 20 (other agents).
+page	28	22	ס"ז). – והנה אלה הפחותים	236
+page	28	25	כלילא. הרי אפילו שמצא	237
+page	28	29	שחיו ונשארו לרוב באותן	238
+page	28	31	האוכל והפסולת יחדו, לא	239
+page	28	34	צריך לא למאמינים בה	240
+fix	28	21	על איוה ספר	על איזה ספר	p. 235, clear ז
+fix	28	23	הנבלות, שגרשו בהם	הנבלות, שדרשו בהם	p. 236, clear ד (the sense: the jesters "expounded" lewd things)
+fix	28	30	הפסקאות** שמצאו בה	הפסקאות** שנמצאו בה	p. 238, clear נ
+fix	28	30	איוה ענין שלם	איזה ענין שלם	p. 238, clear ז
+fix	28	32	בהם **מספרי אגדתא**	בהם **מספרי דאגדתא**	p. 239, spaced type, clear ד
+fix	28	32	בזמן דור אַלרוי	בזמן דוד אַלרוי	p. 239, clear ד (David Alroy)
+fix	28	35	שהכתוב מעיר עליו	שהכתוב מעיד עליו	p. 240, clear ד
+doubt	28	34	יני יודע איך	יני יודע איך	p. 240: the print has "יני" as typed; the sense needs "איני" (printer's error, kept by the typist). A person may decide whether to correct
+# Note of the edition with the call in rows 21-35: only note 26 (row 32, "בבבל[^26]"; the print has "*)"). It is at the foot of p. 239 (Rashi type), whole on that page. Note 25 has its call in row 20 or before (other agents).
+# Note 26: compared word by word; same as the print. "גזרה ל"א": the Rashi alef has the same shape as in "לא בא" in the same line, so ל"א is right. "אות ק"ס", "דף מ"ז", "ר' ח"ו", "ר' חיים כהן" as typed. No difference.
+# Printer's errors and broken letters that the typed text has right (not reported): p. 235 row 21 "ישרק" (broken ו; typed ושרק), "וחכמים" (typed החכמים); p. 236 row 25 "מהבעית" (typed מתבעית); p. 237 row 28 "בעוות" (typed בעדות); p. 238 row 30 "והתימתה" (typed וחתימתה); p. 240 row 34 "בזת" (typed בזה).
+# Paragraphs: rows 23, 28 and 29 run on in the print as typed (+). All other rows 21-35 begin a new paragraph in the print, as typed. No join.
+# Part 28 (Gate 14) ends on p. 240, about 60% down the page, after row 35 ("ונשוב עתה דברים אמרים עקריים"); a rule, then the heading שער טו / דרך החיצונים, its motto (Hagigah), and the first line of Gate 15 ("כבר ידוע, שמלבד ההתנגדות").
+# Pages read: 235 (from row 21), 236, 237, 238, 239 (with note 26), 240 (to the end of the gate). Also 233-234 (top strip only) to find the start. All read well.
+# Counts: page 5, fix 7, join 0, doubt 1.

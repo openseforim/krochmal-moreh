@@ -1,0 +1,22 @@
+# part 27, rows 15-26 (Gate 14). Row 15 ("דע כי בהלכה") begins on p. 226, about half way down, as a new paragraph. p. 226 began in row 14 (other agent).
+page	27	15	כפי הצורך, ידוע ורגיל לקדמונים	227
+page	27	20	המקדש, וגלות נבוזראדן, המסופר	228
+page	27	23	את תפקידם, ולהשתמש בהם	229
+page	27	26	וכן שלמים): כי החכמות	230
+fix	27	15	(בהקדמתו לפי' המשנה)	(בהקדמתו לפי' דמשנה)	p. 226, clear ד
+fix	27	19	נציג לבד ספור אחר בלשונו	נציג לבד ספור אחד בלשונו	p. 227, clear ד
+fix	27	19	תני תרומת מעשר ראשון	תני תרומה מעשר ראשון	p. 227, clear ה; Yalkut Shimoni (Torah 750) has "תני תרומה ומעשר ראשון"
+fix	27	22	ועונשה (חולין פ')	ועונשה (חולין ס')	p. 228, clear ס; the passage (אמרה ירח לפני הקב"ה) is Hullin 60b
+fix	27	24	יהי בעיניך בעובד ע"ג	יהי בעיניך כעובד ע"ג	p. 229, clear כ
+doubt	27	21	ומעין זה המשל (הגם	¶ ומעין זה המשל (הגם	p. 228: the print begins a new paragraph (indented line) at "ומעין זה המשל (הגם שהוא יותר בשביל איזה למוד)"; the typed row runs on. A split, not a join: a person decides
+doubt	27	25	(ירושלמי פאה פ"ה)	(ירושלמי פאה פ"ה)	p. 229: print as typed, but "אין למדין לא מן ההלכות ולא מן ההגדות" is Yerushalmi Peah 2:4 (פ"ב), corpus search
+doubt	27	26	אמר רב (מורה	אמר הרב (מורה	p. 229, last line of the text: a broken letter before רב, most likely ה ("הרב" = Maimonides, as in row 15)
+# Notes of the edition with the call in rows 15-26: note 23 (row 21, foot of p. 228) and note 24 (row 25, foot of p. 229). Both end on their page.
+# Note 23: compared word by word (Rashi type); same as the print ("לחיאל ביה האלי", "דימו ספור שלם", "לע"ג" all as typed).
+# Note 24: compared word by word (Rashi type); same as the print ("ר' שמשון בלאך הלוי", "הערה 37", "חבר הרב הלוי").
+# No צ/ל question came up in the notes.
+# Checked and as typed: row 17 "(ב"ר פ' ט"ז)" (the last letter is small; Genesis Rabbah 16 has the Euphrates passage, so ט"ז is right); row 26 "(מורה ח"ג פי"ה)" as printed (not checked against the Guide's chapter count).
+# Paragraphs: row 15 and rows 16-19, 22-26 each begin a new paragraph in the print, as typed; rows 20 and 21 run on with the paragraph before (typed +), as the print has it.
+# Part 27 (Gate 14) ends on p. 230, about one third down the page, after row 26 ("בחלוף האמת הברור."); part 28 begins on the next line of the same page as a new paragraph ("על זה הדרך שבארנו"), no heading between.
+# Pages read: 226 (from row 15), 227, 228, 229 (with notes 23, 24), 230 (to the end of the part). All read well.
+# Counts: page 4, fix 5, join 0, doubt 3.

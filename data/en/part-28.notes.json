@@ -1,0 +1,70 @@
+{
+ "4:1": {
+  "he": "שבווכוח לפני המלך בקשטיליא",
+  "note": "Naḥmanides' disputation (Barcelona, 1263) was held before James I, king of Aragon, not a king of Castile. Translated as printed."
+ },
+ "5:1": {
+  "he": "תהא במאמינו (באותו ספור האגדה לא נהרהר אחר דבריו, שכונתו לשמים), ולא לדבר החדש",
+  "note": "Krochmal's quotation of Naḥmanides' answer, with his own gloss in parentheses, is short and hard to construe; read as: the aggadah stays with him who believes it, and is not a new article of faith. The wording is not that of the printed *Vikkuaḥ*; the sources he names (*Milḥamah Ḥovah*, *Me'or Einayim*) are not on disk."
+ },
+ "5:2": {
+  "he": "וגדר החפץ להשתמש בכתרה של תורה",
+  "note": "וגדר (\"and the fence/limit of\") gives no sense here; translated as if וגבר, \"and the desire … has grown\"."
+ },
+ "7:1": {
+  "he": "ובירור הגמרא היוצאת",
+  "note": "ובירור (\"and the clarifying of\") is unclear; perhaps \"ובפרט\" or a word for the printing of the Gemara. Translated \"through the Gemara that comes out [in print]\"."
+ },
+ "8:1": {
+  "he": "ותולדות סיפרינו וספריהם",
+  "note": "Read סיפרינו as סופרינו, \"our writers\" (\"the history of our writers and their books\")."
+ },
+ "9:1": {
+  "he": "(שבת כ\"ח)",
+  "note": "\"Whose Sabbath was it? … And on what was the haggadah today?\" is in Berakhot 28a and Chagigah 3a, not in Shabbat; the print may have כ\"ה. Kept as Krochmal gives it."
+ },
+ "9:2": {
+  "he": "(שבת כ\"ד)",
+  "note": "The homily of R. Tanḥum of Nave (\"the Torah is called a lamp …\") is at Shabbat 30a–b, and Rashi's comments on it at Shabbat 30b; כ\"ד looks like a misprint (perhaps for ל'). Kept as Krochmal gives it."
+ },
+ "10:1": {
+  "he": "ענמא אמאי קאי (note 25)",
+  "note": "In note 25 the print has ענמא, a printer's error for עלמא, \"the world\" (Sotah 49a: עלמא אמאי קא מקיים); translated \"the world\". The print's ש\"ר is שמיה רבא."
+ },
+ "13:1": {
+  "he": "מעשה בראשית עד וארא מגמרינן",
+  "note": "In Chagigah 13a the words \"up to *Va-ere* we teach\" concern the Account of the Chariot (Ezek 1), not the Account of Creation. Translated as printed."
+ },
+ "19:1": {
+  "he": "(שבועות מ\"ו): רבא אפיק ספרא דאגדתא מיתמי",
+  "note": "Not found in Shevuot 46. The saying \"Rava took … a book of aggadah away from orphans … among things that are made to be lent and hired out\" is in Bava Metzia 116a and Bava Batra 52a. Kept as Krochmal gives it."
+ },
+ "20:1": {
+  "he": "כתוב \"אדוניקי\" באגדתה",
+  "note": "The Bavli on disk (Chullin 60b) has ארונקי (*arunqi*, a word for the Philistine lords), not אדוניקי; ד and ר are easily confused. Transliterated as printed."
+ },
+ "21:1": {
+  "he": "(קדושין ע\"א)",
+  "note": "The passage on the speech of the sages against the speech of the people (\"*etrog*, as the rabbis call it, or *etronga*, as people say\") is at Kiddushin 70a; ע\"א may mean \"[folio 70,] side a\". Kept as Krochmal gives it."
+ },
+ "22:1": {
+  "he": "(ירושלמי ברכות פ\"ח: אין דור שאין בו ליצנים)",
+  "note": "The saying is in Jerusalem Talmud Berakhot 2:1 (also Jerusalem Talmud Shekalim 2:5 and Jerusalem Talmud Moed Katan 3:7), not in ch. 8. Kept as Krochmal gives it."
+ },
+ "23:1": {
+  "he": "(פסחים פ' ז')",
+  "note": "The homily on Gomer the daughter of Diblaim is at Pesachim 87a, in ch. 8 of the tractate; פ' ז' is probably a misprint for פ\"ז (87). Translated as printed."
+ },
+ "24:1": {
+  "he": "המבוארת בהצעה ב' שנקראת גם היא אגדה ע\"ד העברה",
+  "note": "The aggadah \"called aggadah by transference\" is the subject of premise A (row 12: tractate Avot and the other baraitot); premise B (row 13) is on the secrets of Creation and the Chariot. Perhaps ב' for א'. Kept as printed."
+ },
+ "27:1": {
+  "he": "ונסתיימה ונסתקנא",
+  "note": "ונסתקנא is not a known form; read as a form of תקן, \"put in order\" (perhaps נסתקנה or ונתקנה)."
+ },
+ "28:1": {
+  "he": "מת רב אשי בשנת קע\"ז … עד שנת ר\"מ, היינו ע\"ג שנה … והוא מת בשנת רל\"ב",
+  "note": "The figures do not agree: 4240 − 4177 = 63, not 73 years. The Epistle of Rav Sherira (on disk) puts Rav Ashi's death in 738 of the Seleucid era (= 4187 [426/427 CE]), and 4187 + 73 = 4260 [499/500 CE], the year that Krochmal himself gives in row 29 for the end of the academies. Translated as printed, with the brackets computed from the printed years."
+ }
+}
