@@ -1,0 +1,22 @@
+# part 24, rows 15-28 (Gate 13). Row 15 begins in the middle of p. 190 ("הבחינה האחרונה"), in the same paragraph as row 14 (print runs on after "והמשפט ... ההוראה;"); p. 190 began in row 14, not given here.
+# The notes of the edition: the only call in part 24 is [^13], in row 13 (p. 189, other agent). Note 13 is not at the foot of pp. 190-195. No note compared.
+page	24	15	ונפרדו לישיבה ישיבה מיוחדת לעצמה	191	
+page	24	18	ביו"ט וביחוד אחר שנלוה	192	
+page	24	21	עצמן בכל שהן, ועל שאר	193	
+page	24	24	אבות מימי הבית הראשון ולפניו	194	
+page	24	27	בתחלת שער זה שאין לנו	195	
+fix	24	15	וקבעוה בן בישיבות	וקבעוה כן בישיבות	p. 190, clear כ
+fix	24	15	ככר היה זה	כבר היה זה	p. 190
+fix	24	16	מזמן ההחלת ההלכות	מזמן ההתחלת ההלכות	p. 191
+fix	24	16	עם ראשיתם הנודעים	עם ראשיהם הנודעים	p. 191
+fix	24	16	לפרקים מועמים ובאקראי	לפרקים מועטים ובאקראי	p. 191
+fix	24	17	הנה מצר השני	הנה מצד השני	p. 191
+fix	24	18	ער שהגיע הדבר	עד שהגיע הדבר	p. 191
+fix	24	18	נמנעה ההסכמה מחמה קלות	נמנעה ההסכמה מחמת קלות	p. 191
+fix	24	21	שאירעו לנדרים וכללים	שאירעו לגדרים וכללים	p. 193, clear ג
+# Printer's errors that the typed text has put right (not reported): p. 191 row 16 לההאסף (typed להתאסף), נקכעו; row 17 אפיא, מכהות, מררשו, הלכית; row 18 הרלכות, הטיב, מגיעת חבאת; p. 192 row 20 ברךך; p. 193 row 22 הנפרדוה, שבסררי; p. 194 row 24 אוהה; row 26 אהר.
+# Row 21: the typed reference (כלים פ' י"זּ) has a stray dagesh on the final ז; not a letter difference, not reported.
+# Paragraphs: rows 15-19, 21, 22, 24-28 run on in the print as typed (+); rows 20 and 23 begin a new paragraph in the print as typed.
+# Part 24 ends on p. 195, about 40% down the page, after row 28 ("ודי בזה התנצלות להשגה הזכורה ראשונה."); the next paragraph, "אמנם על דבר ההלכות המכונות", begins part 25.
+# Pages read: 190 (from row 15), 191, 192, 193, 194, 195 (to the end of part 24). All read well.
+# Counts: page 5, fix 9, join 0, doubt 0.

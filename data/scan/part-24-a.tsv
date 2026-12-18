@@ -1,0 +1,19 @@
+# part 24, rows 1-14 (Gate 13). Part 24 begins in the middle of p. 184 (after the end of part 23 and its note mark "*)"), so no page line for p. 184. Row 1 "ונחזור לעסקנו" is an indented new paragraph in the print.
+page	24	2	אחת. – והנה מלת מושבותיכם כתובה	185
+page	24	5	במשמע מלת מושבתיכם בכלל לאחר	186
+page	24	8	והרמז לזכרון שפירשו המקרא	187
+page	24	10	ודרכי החיים עדיין שוים ברוב	188
+page	24	13	עד שבררום בעיון וקבעום	189
+page	24	13	ומובנו, ועל כח מלותיו והוראתם	190
+fix	24	2	כתובה בתורה אחר עשר פעמים	כתובה בתורה אחד עשר פעמים	p. 185, line 1: the print has "אחד עשר"
+fix	24	4	בכל מקום וככל זמן	בכל מקום ובכל זמן	p. 185: the print has "ובכל זמן"
+fix	24	5	כל זה לא נעלה גם ממנו	כל זה לא נעלם גם ממנו	p. 186, lines 3-4: the print has "נעלם"
+doubt	24	4	ועל מן סמכו	ועל כן סמכו	p. 185, strip 4: the first letter is damaged and looks like מ (as typed), but the sense needs "ועל כן"; probably a printer's error or a broken כ
+# Note of the edition [^13] (row 13; pp. 188 foot - 189 foot, one note over two pages). Compared word by word; three differences (not applied by the script, correct data/he/part-24.fn.he.txt by hand):
+#   "בין מצות השתמשו בהן חכמי משנה" -> print "בין מלות השתמשו בהן חכמי משנה" (p. 189)
+#   "לבין מצות מדתי רומי" -> print "לבין מלות מדתי רומי" (p. 189; the passage is about words taken from Latin, so "מלות" is right)
+#   "יתורץ מאמר רב אשי: לא רצו" -> print "יתורץ מאמר רב אסי: לא רצו" (p. 189; Ketubot 105a has "אמר רב יהודה אמר רב אסי")
+# The rest of the note is as printed (Rashi type: "מלדיהם", "הלבי", "נלרפי" = מצדיהם, הצבי, נצרפי, as typed).
+# Printer's errors that the typed text has put right (not reported): p. 188 "עהה" (typed עתה); p. 184 "בכים עור" (typed בכיס, letter damaged); p. 185 "האכלו מצות" (typed תאכלו, letter not clear).
+# Pages read: 184 (lower part, from row 1), 185, 186, 187, 188, 189 (2 lines of text + note), 190 (to the end of row 14, near the middle of the page). All read well. No false paragraph break in rows 1-14 (rows 2-10, 12-14 are run-on rows in the print, as typed; rows 1 and 11 are new indented paragraphs).
+# Counts: page 6, fix 3, join 0, doubt 1.

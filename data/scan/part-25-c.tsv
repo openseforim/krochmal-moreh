@@ -1,0 +1,16 @@
+# part 25, rows 23-33 (Gate 13). Row 23 begins on p. 204, line 5, in the same paragraph as row 22 ("דור חמישי להלל; וכן אמרו"); p. 204 began in row 22.
+# The notes of the edition: note 15 (call in row 24) is at the foot of p. 204: "*) עיין למעלה צד 132 (הגהת המוציא לאור)." It agrees with data/he/part-25.fn.he.txt. Note 14 is in row 1 (not mine).
+page	25	25	הצורך, אולם הכל בסתם	205
+page	25	27	הקודם הוא ראב"י	206
+page	25	30	שהסותם קבע אותן בכאן	207
+page	25	33	שנשארה לנו), וגם מדבריה	208
+fix	25	28	אל שבתמיד שעיקרה	אלא שבתמיד שעיקרה	p. 206, line 4 ends "המוקד), אלא"
+fix	25	29	תחת החול יוצא	תחת החיל יוצא	p. 206, clear י (Middot 1:9 "תחת החיל")
+doubt	25	31	וכמובן תזכיר מקום	ובמובן תזכיר מקום	p. 207, line 8: the print looks like ובמובן (ב, not כ); ב/כ are near in this type
+doubt	25	24	ערלה (ב' ב')	ערלה (כ' ב')	p. 204: the small type looks like כ' ב'; the mishnah "ולמה אמרו כל המחמץ" is Orlah 2:4, so both forms are wrong
+doubt	25	26	ליסוד המשנה הכוללות	ליסוד המשנה הכוללות	p. 205: print as typed; looks like an error for הכוללת
+# Paragraphs: rows 24, 26, 28, 29, 30, 31, 32, 33 run on in the print as typed (+/c); rows 25 and 27 begin a new paragraph in the print as typed.
+# Printer's errors that the typed text has put right (not reported): p. 206 row 28 כסיתו (typed כסותו); p. 206 row 30 מסכהות (typed מסכתות); p. 207 row 31 הסיתם (typed הסותם).
+# Part 25 ends on p. 208, about one third down the page (line 9), after row 33 ("וככה נשנית לפני רבנו הקדוש וסיעתו"); then a new paragraph "ב מסכת דסדר תמיד" (part 26).
+# Pages read: 204 (from row 23), 205, 206, 207, 208 (to the end of the part). All read well.
+# Counts: page 4, fix 2, join 0, doubt 3.

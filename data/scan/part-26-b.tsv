@@ -1,0 +1,15 @@
+# part 26, rows 14-25 (Gate 13). Row 14 begins in the middle of p. 213 ("מן סביב לשנת"), in the same paragraph as row 13; p. 213 began in row 13.
+page	26	16	הפרשיות ולזה תמיד בהתחלת	214
+page	26	19	משנתם כל צרכה, נקל להם	215
+page	26	21	האחת שונה הלכה בסתם	216
+page	26	24	והשינוי והנגוד הגדול	217
+fix	26	14	לשנת פ"ח לחרבן	לשנת פ"ה לחרבן	print p. 213 has פ"ה (85)
+fix	26	19	זקנתם בשבגד בם	זקנתם כשבגד בם	print p. 215 line 2
+fix	26	21	הוא דברי הבל, לפי	הוא דברי הכל, לפי	print p. 216 line 1
+doubt	26	25	מן הומן ההוא	מן הזמן ההוא	print p. 217 also has הומן (printer's error, or a broken zayin); read הזמן
+# Note 18 (call in row 24) is at the foot of p. 217 (Rashi script); compared word by word: no difference found.
+# No other note has its call in rows 14-25.
+# Row 14 p. 213: the print has בשלהי with a damaged letter (looks like בשלפי); typed בשלהי is right. Not reported.
+# Paragraph breaks: rows 14-24 run on in the print as typed (c); row 25 is a new paragraph in the print, as typed. No join.
+# Pages read: 213, 214, 215, 216, 217 (whole page images, with close crops of single words). All read well.
+# Counts: page 4, fix 3, join 0, doubt 1.

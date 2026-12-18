@@ -1,0 +1,82 @@
+{
+ "2:1": {
+  "he": "(כלים פ' י\"ג, מ\"ו)",
+  "note": "The saying of R. Joshua is Mishnah Kelim 13:7 in Sefaria's numbering. Kept as Krochmal gives it."
+ },
+ "5:1": {
+  "he": "(כלים פרק י\"ד)",
+  "note": "The sayings \"the pomegranate that they said\", \"the pomegranates of Baddan\", \"the egg that they said\", \"the olive … the lentil that they said\" are in Mishnah Kelim 17:5–8, not chapter 14. Kept as Krochmal gives it."
+ },
+ "6:1": {
+  "he": "והפעל ממנו התיקון",
+  "note": "The print has התיקון, but the sense asks for התקנה (the noun of the verb התקין), set against תיקון in the next clause. Translated so."
+ },
+ "7:1": {
+  "he": "(ברכות ל’ג י\"א)",
+  "note": "The saying is in Berakhot 33a; the text's י\"א is read as ע\"א."
+ },
+ "9:1": {
+  "he": "אלא מחובה עלינו בחק חכמינו ראינו",
+  "note": "ראינו (\"we have seen\") does not fit the clause; read as לראות, \"to see\"."
+ },
+ "11:1": {
+  "he": "(סוטה י\"ז, א')",
+  "note": "\"In three places the halakhah circumvents Scripture\" is in Sotah 16a. Kept as the print has it."
+ },
+ "12:1": {
+  "he": "והגם שבדור שסבבו",
+  "note": "The print has this form, which gives no sense; read as והגם שהדבור סבבו, \"although the expression was extended\"."
+ },
+ "21:1": {
+  "he": "אולי בערך אל המסכיות",
+  "note": "The print has אולי (\"perhaps\"); the contrast with the single tractate asks for אולם, \"but\". Translated so."
+ },
+ "22:1": {
+  "he": "וראיתי חזקה",
+  "note": "The print has וראיתי (\"and I saw\"); read as וראיה חזקה, \"and a strong proof\"."
+ },
+ "23:1": {
+  "he": "והנה רבי עצמו … היה מסופק איך לשנות מעברין או מאברין, אכיזו או עכוזו, וצוה לשאול להשונים שביהודה",
+  "note": "In Eruvin 53a the two forms are a dispute of Rav and Samuel, and in Eruvin 53b R. Abba says that the Judeans, who were exact in language, would know whether to read מאברין or מעברין, אכוזו or עכוזו (so also Yerushalmi Eruvin 5:1). The Talmuds on disk do not name Rabbi in this."
+ },
+ "24:1": {
+  "he": "דין ערב של ציין",
+  "note": "Probably the ערבי שלציון of Yevamot 109b, a kind of guarantor (Rashi: from the name of a place where the debtor is left and the guarantor seized). The text has ציין."
+ },
+ "24:2": {
+  "he": "ערלה (ב' ב')",
+  "note": "The question \"And why did they say: whatever leavens, seasons or mixes, for stringency\" and its explanation are in Mishnah Orlah 2:6–7 (Sefaria's numbering); the print may have כ' ב'. Kept as the text gives it."
+ },
+ "26:1": {
+  "he": "ואמרו בירושלמי נדרים",
+  "note": "The story is in the Bavli, Nedarim 41a: Rabbi learned the halakhah in thirteen forms and taught seven of them to R. Ḥiyya. It was not found in the Yerushalmi on disk."
+ },
+ "26:2": {
+  "he": "ליסוד המשנה הכוללות",
+  "note": "Read as הכוללת (singular, \"the general Mishnah\"), as elsewhere in this part; the text has הכוללות."
+ },
+ "31:1": {
+  "he": "ועל כן הזכיר הסותם שם ראב\"י אומר תחת הלשון. ואני אומר ששנה אולי המיסד.",
+  "note": "Read as one sentence: the sealer put \"R. Eliezer ben Jacob says\" in place of the words \"And I say\", which the founder (R. Eliezer ben Jacob) perhaps recited. The text has a full stop after הלשון."
+ },
+ "31:2": {
+  "he": "וכמובן תזכיר",
+  "note": "The print may have ובמובן; neither reading gives a clear sense. Read as וכמו כן, \"and likewise\"."
+ },
+ "31:3": {
+  "he": "(פ\"ג ה' ב')",
+  "note": "The thirteen breaches that the kings of Greece made in the lattice fence are in Mishnah Middot 2:3. Kept as Krochmal gives it."
+ },
+ "31:4": {
+  "he": "אולם הנהוג אחד זולתי ראב\"י",
+  "note": "הנהוג (\"the customary\") gives no sense here; perhaps for השונה, \"the teacher\". Translated \"but he is one other than\"."
+ },
+ "32:1": {
+  "he": "סוף פ\"ד",
+  "note": "The saying of R. Eliezer ben R. Zadok (the golden vine, \"three hundred priests were counted for it\") is Mishnah Middot 3:8, the end of chapter 3. Kept as Krochmal gives it."
+ },
+ "33:1": {
+  "he": "(ע\"ז י')",
+  "note": "The words of R. Ishmael ben R. Yose, when he was ill, in his father's name (180 years before the destruction, and so on) are in Avodah Zarah 8b. Kept as Krochmal gives it."
+ }
+}

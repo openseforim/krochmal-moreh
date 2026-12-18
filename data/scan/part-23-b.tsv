@@ -1,0 +1,27 @@
+# part 23, rows 17-34 (Gate 13, second half). Row 17 begins in the middle of p. 178 ("ובשביל זה חוץ ממה", in the same paragraph as row 16); p. 178 began before row 17 (the other agent's rows).
+page	23	17	דברי סופרים; וכן כל גדר	179
+page	23	20	היה להלכה הגבלה בה	180
+page	23	25	דאורייתא; וכן כשאמרו בתוספתא	181
+page	23	28	בדבר התורה, וכמו שאמרו	182
+page	23	31	על הקורא המבין; ובמלת	183
+page	23	34	שיהא דבר קדוש החדש	184
+fix	23	18	שטחיית, והוא הרגיל	שטחיית, הוא הרגיל	p. 179: the line begins הוא, no ו
+fix	23	20	והגבילה ומן קריאת	והגבילה זמן קריאת	p. 179, clear ז
+fix	23	22	הינו כפי מה	היינו כפי מה	p. 180
+fix	23	23	חומר ברברי סופרים	חומר בדברי סופרים	p. 180
+fix	23	23	לזה הסיג מדברי	לזה הסוג מדברי	p. 180, clear ו (zoomed)
+fix	23	26	במה שמפרו הסופרים	במה שמסרו הסופרים	p. 181
+fix	23	28	לכי שבחרש כתוב	לכי שבחדש כתוב	p. 181: clear ד (the new grain, חדש)
+fix	23	31	והנה ביר סופר	והנה ביד סופר	p. 183
+fix	23	32	זבחים דף פ"ב	זבחים דף ס"ב	p. 183, clear ס (zoomed); Zevahim 62a is R. Eliezer b. Jacob on the prophets who came up from the exile
+doubt	23	19	כלל החייב בקריאתה	כלל החי·ב בקריאתה	p. 179: a broken letter between י and ב; it looks like ו (החיוב), and the sense ("the obligation") wants החיוב
+doubt	23	27	(יחזקאל ח')	(יחזקאל ח')	p. 181: print as typed; the verse (Rosh ha-Shanah on the tenth of the month) is Ezek. 40:1, so ח' looks like an error for מ'
+doubt	23	28	לכי שבחרש כתוב	לכי שבחדש כתוב	p. 181: print has לכי (zoomed); the sense wants לפי
+doubt	23	28	(קדושין ל"ח ד')	(קדושין ל"ח ד')	p. 181: print as typed; the discussion is Kiddushin 38b-39a, so ד' looks like an error for ב'
+# Printer's errors that the typed text has put right (not reported): p. 178 row 17 תירה (for תורה), למעון (for לטעון, broken ט), הבואות (broken ת); p. 179 row 18 סיפרים; p. 180 row 24 ראורייתא; p. 181 row 27 רשב"נ (in "אלא רשב"נ אמר ר' יונתן").
+# Paragraphs: rows 17, 19, 20, 26, 27, 29, 30, 31, 32, 33, 34 run on in the print as typed (+); rows 18, 21, 22, 23, 24, 25, 28 begin a new paragraph or line in the print as typed. No join.
+# Row 25 begins "דברי סופרים, מצות הזקנים" with no letter ב before it, in the print as typed.
+# Note 12 (call in row 34, p. 184; the note is at the foot of p. 184, in Rashi script): compared word by word, as typed. The word בהפצרה is hard to read in the Rashi type (it could look like בהפלרה); the typed reading fits the sense. No other note has its call in rows 17-34.
+# Part 23 ends on p. 184, about one third down the page, after row 34 ("הפריז בזה על מדותיו יותר מהראוי *)."); part 24 begins on the same page with a new paragraph "ונחזור לעסקנו בדוגמאות".
+# Pages read: 178 (from row 17), 179, 180, 181, 182, 183, 184 (to the end of the part and note 12). All read well.
+# Counts: page 6, fix 9, join 0, doubt 4.

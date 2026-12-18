@@ -1,0 +1,19 @@
+# part 25, rows 12-22 (Gate 13). Row 12 begins about seven lines from the foot of p. 200 ("עוד נזכר בתלמוד השם הלכות מדינה"), a new paragraph; p. 200 began in rows 1-11.
+# The notes of the edition: none has its call in rows 12-22 (note 14 is in row 1, note 15 in row 24). No note compared.
+page	25	12	מקום שזכרו מקום שנהגו לעשות	201
+page	25	17	הכל סוף ימי רבינו הקדוש	202
+page	25	20	או ע"י איזה דימוי בצורתן	203
+page	25	22	ואמרנו רובי המסכיות, לפי	204
+fix	25	12	אר"ג אמר שמואל	אר"נ אמר שמואל	p. 201: clear נ (B.B. 65a, R. Naḥman in the name of Samuel)
+fix	25	17	והאחרונים מהם ושמאי	והאחרונים מהם הלל ושמאי	p. 202: the print has הלל at the end of the line, the typed text dropped it
+fix	25	18	בשנת ר"פ לשטרות	בשנת ר"ס לשטרות	p. 202: clear ס (260 Seleucid era); fits "150 years after the beginning of the halakhot" and "170 years to Hillel" in row 19
+fix	25	19	במשנת עריות	במשנת עדיות	p. 202: clear ד (Mishnah Eduyot)
+doubt	25	12	והגם שבדור שסבבו	והגם שבדור שסבבו	p. 200: print as typed; the sense wants והגם שהדבור סבבו ("although the term covered all matters of the commandments")
+doubt	25	21	אולי בערך אל המסכיות	אולי בערך אל המסכיות	p. 203: print as typed; the sense (contrast with "one tractate") wants אולם
+doubt	25	22	וראיתי חזקה ממה	וראיתי חזקה ממה	p. 203: print as typed; the sense wants וראיה חזקה (cf. "אולם יש ראיה חזקה" later in the row)
+# Printer's errors that the typed text has put right (not reported): p. 201 row 12 המשפט חשכלי (typed השכלי); p. 203 row 21 אין אדם לומר אלא (typed לומד; A.Z. 19a לומד).
+# Row 20 "וקרא לקשורים כאלה" is as printed (one might expect וקראו); not reported as a doubt.
+# Paragraphs: rows 12-17 begin a new paragraph in the print as typed; rows 18-22 run on in the print as typed (+). No join.
+# Row 22 ends on p. 204, line 4 ("דור חמישי להלל;"); row 23 runs on in the same line.
+# Pages read: 200 (from row 12, lines at the foot), 201, 202, 203, 204 (top, to the end of row 22). All read well.
+# Counts: page 4, fix 4, join 0, doubt 3.

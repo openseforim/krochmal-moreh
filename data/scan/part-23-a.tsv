@@ -1,0 +1,26 @@
+# part 23, rows 1-16 (Gate 13, beginning). Gate 13 begins on p. 172, about one third down the page, after a rule (the end of Gate 12 = part 22). p. 172 began in part 22, so no page line for it.
+# Heading, motto (Deut. 32:7) and the two epigraphs (rows 1-4) are as typed.
+page	23	5	הכללים ההם המונחים, בזמן ובמקום	173
+page	23	8	והסכימו עליהם ראשי חכמי הדורות	174
+page	23	10	בחלוף הדרש, שהוא הנשאר	175
+page	23	12	עוד מצינו הדבור	176
+page	23	13	ישראל את כל החקים אשר	177
+page	23	15	וחקיו על ישראל; הנה נשמע	178
+fix	23	6	ולוזה הוא כמו	ולזה הוא כמו	p. 173
+fix	23	10	מה מיוסדרת על	מה מיוסדת על	p. 174
+fix	23	13	ועור יבואו הרבה	ועוד יבואו הרבה	p. 177
+fix	23	13	בעם המורים, ער כי	בעם המורים, עד כי	p. 177
+fix	23	14	הימים הרבור משפחות	הימים הדבור משפחות	p. 177
+fix	23	14	אולם היו זה השם	אולם היות זה השם	p. 177
+fix	23	15	בפסחים (ג' ע"ב)	בפסחים (נ' ע"ב)	p. 178: clear נ'; the baraita is Pesachim 50b
+doubt	23	15	(עזרא ז' ז')	(עזרא ז' ז')	p. 177: print as typed; "והוא סופר מהיר" is Ezra 7:6 (ז' ו')
+doubt	23	11	נמצאים כבר בתורה	נמצאים פכו' בתורה	p. 175: the print has a damaged word like פכו'; typed כבר fits the sense
+# Notes of the edition with a call in rows 1-16: 9 (row 8, foot of p. 174), 10 and 11 (row 11, foot of p. 175, note 11 runs on to the foot of p. 176). Note 12 (row 34) is not in my rows.
+# Note 9: as typed. Note 10: as typed.
+# Note 11, p. 175: typed "משפחת הקראים היותר גדולה" - the print has "משפחת הקרחים" (the Korahites; clear ח). Fix wanted in part-23.fn.he.txt: הקראים -> הקרחים.
+# Note 11, p. 175: typed "ויתכן שלא פסקה קטנתם" - the print has "קנאתם" (their jealousy). Fix wanted: קטנתם -> קנאתם.
+# Note 11, p. 176 (from "יתאמצו השרים" to the end "אנינותו בלבד"): as typed.
+# Printer's errors that the typed text has put right (not reported): p. 173 row 6 המרע (typed המדע); row 7 תנועיתיו (typed תנועותיו); p. 174 row 8 הרורות (typed הדורות); row 10 עור (typed עזר); p. 177 row 14 התירה (typed התורה).
+# Paragraphs: rows 6, 7, 8, 9, 10, 13, 14, 16 run on in the print as typed (+); rows 5, 11, 12, 15 begin a new paragraph in the print as typed. Row 17 runs on after row 16 on p. 178 ("כאמור. ובשביל זה").
+# Pages read: 172 (from the heading of Gate 13), 173, 174, 175, 176, 177, 178 (to the end of row 16; p. 179 begins in row 17, left to the other agent). All read well.
+# Counts: page 6, fix 7, join 0, doubt 2.

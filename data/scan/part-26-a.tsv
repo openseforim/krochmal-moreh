@@ -1,0 +1,25 @@
+# part 26, rows 1-13 (Gate 13: the old tractates Tamid, Yoma, Shekalim, Eduyot; the three ways of teaching; the forgettings after the Destruction and after Bethar; R. Akiva). Part 26 begins in the middle of p. 208 (after the end of part 25, "וככה נשנית לפני רבנו הקדוש וסיעתו"), so no page line for p. 208.
+page	26	3	ג לפי דרכנו למדנו, שיומא	209
+page	26	4	בירושלמי שם: מי שהיה	210
+page	26	7	נארגה הלכה כש"א מביאים, ששנית	211
+page	26	10	עפ"י מדות). ועד"ז יובן	212
+page	26	13	כל דברי המדע התוריי	213
+fix	26	1	בשביל קשר הנגוד	בשביל קשור הנגוד	p. 208: the print has "קשור"
+fix	26	2	בני חשמונאי, קודם הלל	בני חשמונאי, סמוך קודם הלל	p. 208: "סמוך" at the end of the line, left out in the typed text
+fix	26	2	אליעזר בן רגלאי	אליעזר בן דגלאי	p. 208: the print has "דגלאי" (so the Mishnah, Tamid 3:8)
+fix	26	4	באותו הרור מנה	באותו הדור מנה	p. 210, line 1: "הדור"
+fix	26	6	שבמשתנו, שבאו	שבמשנתנו, שבאו	p. 210: "שבמשנתנו"
+fix	26	7	(ירושלמי חגיגה א', א')	(ירושלמי חגיגה א', ח')	p. 211, lines 2-3: the print has "א', ח'" (y. Hagigah 1:8, the mishnah היתר נדרים)
+fix	26	9	קבוץ הלכות לבדד	קבוץ הלכות לבד	p. 211: "לבד"
+fix	26	9	הדרך למשנה ההלכות	הדרך למשנת ההלכות	p. 211: "למשנת"
+fix	26	11	בשגוש הנוראי ההוא	בשגוש הנורא ההוא	p. 212: "הנורא"
+fix	26	12	ונגדע או קרן	ונגדע אז קרן	p. 212: "אז"
+fix	26	13	אחלק לו כרכים	אחלק לו ברבים	p. 213, line 3: "ברבים" (Isa 53:12)
+fix	26	13	(יבמות פ"ב)	(יבמות ס"ב)	p. 213: "ס"ב" (the baraita of the 12,000 pairs is Yevamot 62b)
+fix	26	13	ער שבא	עד שבא	p. 213: "עד"
+doubt	26	13	ור' אליעזר בן שמוע	ור' אליעזר בן שמוע (as typed)	p. 213: the print has "אליעזר"; Yevamot 62b and row 10 of this part have "אלעזר בן שמוע". An error of the print? Leave, or change to אלעזר
+# Notes of the edition: [^16] (row 2) = the note "*)" at the foot of p. 208 and p. 209 ("בגמרת יומא (נ"ו ע"ב) ... מסכת צום הכפורים"); [^17] (row 9) = the foot of p. 211 ("והצעה של משנה נזכרת בחולין מ"ט, ע"ש (הגהת המוציא לאור)"). Both compared word by word: no difference found. (Note 16 is in Rashi script; its "נ"ו ע"ב" is read as typed, and is right: Yoma 56b.)
+# Printer's errors that the typed text has put right (not reported): p. 208 "בענין זה לגמרי" (typed זר), "בססכת" (typed במסכת); p. 210 "והוקף כבוד הנשיאות" (typed ותוקף), "חשמ נאי" with a broken letter (typed חשמונאי); p. 211 "לקשיר" (typed לקשור).
+# No join: rows 2 and 13 are "+" rows and the print runs on there; every other row starts a new paragraph (indent) in the print.
+# Pages read: 208 (from the middle), 209, 210, 211, 212, 213 (to the end of row 13, near the top third of the page: row 14 begins "— מן סביב"). All read well.
+# Counts: 5 page, 13 fix, 0 join, 1 doubt.

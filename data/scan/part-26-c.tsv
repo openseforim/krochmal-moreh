@@ -1,0 +1,24 @@
+# part 26, rows 26-37 (Gate 13, end). Row 26 begins on p. 217, about two thirds down the page ("ותוספתא זו של מתניתין"), in the same paragraph as row 25 (typed as + , as the print has it). p. 217 began in row 25 (other agents).
+page	26	26	החביבה עליהם), והיה הקלקול	218
+page	26	28	ויתבונן הבקי הנכון, שבהויות הקדומות	219
+page	26	31	(וגם משנה ראשונה שבפרק	220
+page	26	35	יהיה להלכה), ולא עלתה	221
+page	26	37	היותר קדמונים, ר"ל העיון	222
+fix	26	27	בלישנא קיימא וברמיזי	בלישנא קייטא וברמיזי	p. 218, clear ט (the Epistle of Rav Sherira has קייטא)
+fix	26	29	מוקמינן לה מר' יהודה	מוקמינן לה כר' יהודה	p. 219, clear כ
+fix	26	32	מזונות בל עקר	מזונות כל עקר	p. 220
+fix	26	35	וכן (שם פ"ג ע"א) פרת	וכן (שם פ"ב ע"א) פרת	p. 221, clear ב; the passage is Hullin 82a
+fix	26	37	שלא הנענו עדן	שלא הגענו עדן	p. 221
+fix	26	37	והעיון ברברים שהם	והעיון בדברים שהם	p. 221
+doubt	26	27	אך כאזהרה ושמירה	אך באזהרה ושמירה	p. 218: the first letter is broken; it looks more like ב than כ. Both give a sense
+doubt	26	32	(כתובות צ"ג) משנה	(כתובות צ"ג) משנה	p. 220: print as typed (clear צ"ג), but the mishnah "אלמנה בין מן האירוסין" is Ketubot 97a (row 34, Ketubot 93a, is right)
+# Notes of the edition with the call in rows 26-37: note 19 and note 20 (both in row 27). They are at the foot of p. 218 (p. 218 has no other notes). Note 19 ends on p. 218.
+# Note 19: compared word by word; same as the print, except the print has "בלאו הכי" where the typed note has "בלא הכי" (spelling only).
+# Note 20: the print has "וב"ק ל"ח ע"ב" (Rashi type, the first letter looks like ל); the typed note has "וב"ק צ"ח ע"ב". Doubt: a person should look; the corpus search did not find the passage ("אשכחיה ... תני מר מידי") in Bava Kamma at all, so neither page can be confirmed. "עירובין י"א ע"ב, ול"ט ע"ב" is as typed and correct (Eruvin 11b, 39b).
+# Note 18 (call in row 24, other agents) is at the foot of p. 217.
+# Printer's errors and broken letters that the typed text has right (not reported): p. 221 row 37 "החת לשוננו" (broken ת; typed תחת).
+# Hard to read: row 27 "מפום רשיה" (p. 218, letters faint; left as typed).
+# Paragraphs: rows 26 and 27 run on in the print as typed (+); rows 28-37 each begin a new paragraph in the print, as typed.
+# Part 26 (Gate 13) ends on p. 222, about one third down the page, after row 37 ("מעשה הנרצה"); a rule, then the heading שער יד / האגדה ובעלי האגדה.
+# Pages read: 217 (from row 26, and its notes), 218, 219, 220, 221, 222 (to the end of the gate). All read well.
+# Counts: page 5, fix 6, join 0, doubt 2.

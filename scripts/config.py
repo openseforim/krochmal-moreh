@@ -57,10 +57,14 @@ PARTS = {
          "Philo's reading of the Torah beside the Greek philosophers and the midrash", 429, 444),
     22: ("Gate 12: Riddles of old (3): the wisdom of the Alexandrians",
          "An abridgement of Neander on Philo, his doctrine of God, and the Gnostics", 444, 452),
-    23: ("Gate 13: The source of the tradition of interpretation and halakhah (1)", "", 452, 468),
-    24: ("Gate 13: The source of the tradition of interpretation and halakhah (2)", "", 468, 472),
-    25: ("Gate 13: The source of the tradition of interpretation and halakhah (3)", "", 472, 483),
-    26: ("Gate 13: The source of the tradition of interpretation and halakhah (4)", "", 483, 505),
+    23: ("Gate 13: The source of the tradition of interpretation and halakhah (1)",
+         "Why the Oral Torah was not to be written; the Scribes from Ezra to Simeon the Just, the words of the Scribes, and their signs in the spelling of the Torah", 452, 468),
+    24: ("Gate 13: The source of the tradition of interpretation and halakhah (2)",
+         "The teachers of the halakhot: halakhah, its midrash and the Gemara; why the disputes grew; the short form of the old halakhah", 468, 472),
+    25: ("Gate 13: The source of the tradition of interpretation and halakhah (3)",
+         "The halakhot given to Moses at Sinai; four grades of halakhah; Hillel, the six Orders and the tractates; tractate Middot as an example", 472, 483),
+    26: ("Gate 13: The source of the tradition of interpretation and halakhah (4)",
+         "The weaving of the old tractates; R. Akiva and his disciples; Rabbi's Mishnah; the baraita and the Tosefta; the first teacher of a mishnah", 483, 505),
     27: ("Gate 14: The aggadah and the masters of aggadah (1)", "", 505, 521),
     28: ("Gate 14: The aggadah and the masters of aggadah (2)", "", 521, 550),
     29: ("Gate 15: The way of the outsiders", "", 550, 567),
@@ -80,7 +84,7 @@ PARTS = {
 # the parts that are translated and built (the rest exist only as Hebrew in data/he/)
 DONE = [k for k in PARTS if __import__("pathlib").Path(__file__).resolve().parents[1].joinpath(
     "data", "en", f"part-{k:02d}.en.txt").exists()]
-REST = "Gates 13–17, the notes and the letters"
+REST = "Gates 14–17, the notes and the letters"
 
 ABOUT = """Naḥman Krochmal (1785–1840) of Żółkiew, in Galicia, the teacher of a generation of Galician maskilim, left
 <i>Moreh Nevukhei ha-Zeman</i>, "A Guide for the Perplexed of the Time", unfinished at his death. Leopold Zunz edited
@@ -122,7 +126,7 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "title": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*", "short_title": "*Moreh Nevukhei ha-Zeman*",
         "title_he": TITLE_HE,
         "author": "Naḥman Krochmal (1785–1840)",
-        "status_label": "In progress · the author's preface and Gates 1–12 of 17",
+        "status_label": "In progress · the author's preface and Gates 1–13 of 17",
         "start": "part-02.html", "start_label": "The author's preface",
         "summary": "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, "
                    "with an English translation paragraph by paragraph.",
@@ -133,4 +137,4 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # Parts whose Hebrew was compared with the scan of the base printing (data/he/pages.tsv).
-SCAN_CHECKED = set(range(2, 23))
+SCAN_CHECKED = set(range(2, 27))

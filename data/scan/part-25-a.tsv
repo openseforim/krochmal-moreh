@@ -1,0 +1,24 @@
+# part 25, rows 1-11 (Gate 13, halakhah le-Moshe mi-Sinai, tikkunim and takkanot, mikra and halakhah). Part 25 begins in the lower half of p. 195 ("אמנם על דבר ההלכות", new paragraph after "הזכורה ראשונה."), so no page line for p. 195.
+page	25	1	כספר החתום. ולפעמים הצליח	196
+page	25	2	מאד על ההלכות הישנות;	197
+page	25	3	לגמרי:	198	the page begins with the last word of row 3; row 4 follows on the same line
+page	25	6	אושא, ועל הרוב התקנה	199
+page	25	9	בטול פריה ורביה מן התלמידים;	200
+fix	25	4	מדרש תכמים אין	מדרש חכמים אין	p. 198, line 2: the print has חכמים
+fix	25	4	כמי מניעת הזוגות	כמו מניעת הזוגות	p. 198: the print has כמו
+fix	25	6	היא נגד הלכה שהיא	היא נגד ההלכה שהיא	p. 199, line 1: the print has ההלכה
+fix	25	6	תיקן ברכת חזן	תיקן ברכת הזן	p. 199: the print has "ברכת הזן" (Birkat ha-Zan)
+fix	25	7	הכתוב ביהשוע וישם	הכתוב ביהושע וישם	p. 199: the print has ביהושע
+doubt	25	5	כתב בירושלמי. הלמ"מ אף	כתב בירושלמי הלמ"מ אף	p. 198: the print has no stop after בירושלמי ("כתב בירושלמי הלמ"מ"); the typed full stop changes the sense
+doubt	25	6	והפעל ממנו **התיקון**;	והפעל ממנו התיקון	p. 199, line 3: the print has התיקון (spaced) as typed, but the sense (the verb of תקנה) asks for התקנה; an author's or printer's slip?
+doubt	25	11	(סוטה י"ז, א')	(סוטה י"ז, א')	p. 200: the print has י"ז as typed; the saying "בשלשה מקומות הלכה עוקבת מקרא" is in Sotah 16a. Not changed
+# Notes of the edition. Call [^14] (row 1) = p. 196 foot to p. 197 foot (Rashi script), note "*)". Compared in full. Differences:
+#   [^14] "כמאמרים (עדיות א')": the print has "כמאמרם" (no yod). Correct in part-25.fn.he.txt.
+#   [^14] "רבי תרניצין להלכתא": the print has "תרגילין" (or תרנילין; Rashi-script ג/נ), with ל, not צ. Doubt: read תרגילין.
+#   [^14] "וכולהון משוקעות במשנה" (in the quotation): the print has "וכלהון" (no vav after kaf), as in the later repeat. Small.
+#   [^14] "ולא היתה צריכה להמעשה, שבא מיד אחריה ובלתי מוסף בה דבר": the print has "מוסיף". Correct in part-25.fn.he.txt.
+#   [^14] "המתורצות בסדר משנתנו": the print reads so (Rashi-script צ); as typed.
+# Note [^15] ("עיין למעלה צד 132") is not called in rows 1-11.
+# No join: all paragraph breaks of rows 1-11 agree with the print (rows 3, 4, 5, 7-11 run on as "+" rows; rows 2 and 6 begin new paragraphs with an indent).
+# Pages read: 195 (lower half), 196, 197, 198, 199, 200 (to the end of row 11, near the foot). All read well; the notes in Rashi script read well with a closer look.
+# Counts: page 5, fix 5, join 0, doubt 3.

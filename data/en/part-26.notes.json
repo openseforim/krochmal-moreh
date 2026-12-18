@@ -1,0 +1,46 @@
+{
+ "6:1": {
+  "he": "ר' יוסי אומר: ששה דברים מקולי בית שמאי",
+  "note": "Mishnah Eduyot 5:1 gives this saying in the name of R. Judah (רבי יהודה אומר ששה דברים מקלי בית שמאי ומחמרי בית הלל), as does the next saying that Krochmal cites, Eduyot 5:6. The print has R. Yose; kept."
+ },
+ "9:1": {
+  "he": "רבי יונתן בן אבישלום",
+  "note": "The Bavli on disk (Berakhot 22a) has R. Nathan ben Avishalom (רבי נתן בן אבישלום), and \"he does not expound the Gemara\" where Krochmal reads \"the midrash\" with Rashi. Kept as Krochmal gives it."
+ },
+ "12:1": {
+  "he": "לפי משנת סדר עולם, חמשים ושתים שנה אחר החרבן",
+  "note": "In Seder Olam Rabbah 30 the 52 years after the destruction are the sum up to the end of the war of Ben Koziba (24 years to the polemos of Titus/Quietus, 16 more to Ben Koziba, and his war of two and a half years); Seder Olam Zutta also puts the fall of Betar in the year 52. Krochmal makes the year 52 the beginning of the revolt."
+ },
+ "13:1": {
+  "he": "(שקלים ח')",
+  "note": "The saying is in Jerusalem Talmud Shekalim 5:1, where it reads \"who arranged midrash, halakhot and aggadot\" (שהתקין מדרש הלכות והגדות); Krochmal has \"Mishnah\". The number ח' may be a misprint for ה' (chapter 5). Kept as he gives it."
+ },
+ "13:2": {
+  "he": "ר' אליעזר בן שמוע",
+  "note": "Yevamot 62b and Krochmal himself in row 10 (Menachot 18a) have R. Eleazar (אלעזר) ben Shammua. The print has אליעזר; translated as printed."
+ },
+ "16:1": {
+  "he": "וכן בקידושין (י\"ג)",
+  "note": "The passage is at Kiddushin 53a, where a baraita on Lev 7:9–10 (\"every meal offering of the stewing pan and of the griddle\") is followed by \"an anonymous Sifra: whose is it? R. Judah's\". Kiddushin 13 (י\"ג) is perhaps a misprint for נ\"ג. Krochmal's wording of the verses is not the wording of Leviticus. Kept as he gives it."
+ },
+ "17:1": {
+  "he": "תני רב משרשיא בקדושין דבי לוי, תנו בכתובות",
+  "note": "The Bavli on disk has \"Rav Hoshaia taught in the Kiddushin of the school of Levi\" (Bava Batra 52b) and \"Rav Shimon bar Zera taught in the Kiddushin of the school of Levi\" (Kiddushin 76b); no such saying of Rav Mesharshia was found, nor the words \"they taught in Ketubot\"."
+ },
+ "17:2": {
+  "he": "תנא רבא בר מרי **כדבי** ר' יוחנן בן **זכאי**",
+  "note": "These words were not found in the Bavli on disk; Rabbah bar Mari's answers to Rava with \"we learned in the Mishnah and we learned in a baraita\" are in Bava Kamma 92b. The bold words are the print's. Translated word for word."
+ },
+ "27:1": {
+  "he": "אך כאזהרה ושמירה",
+  "note": "The first letter is broken in the print; perhaps באזהרה (\"with warning\"). Either reading gives the same sense: the Amoraim used these baraitot only with caution."
+ },
+ "27:2": {
+  "he": "במציעא",
+  "note": "The Gaon's \"in Metzia\" is not right: the exchange (Rav Sheshet and Rabbah bar Samuel, \"Does the master teach anything about a hired worker?\") is at Shevuot 45b, as note 20 of the edition says, and like it at Eruvin 11b and 39b. The like saying that note 20 cites from Bava Kamma 98b is of Rav Ḥisda and Rabbah bar Samuel (\"Have you learned anything about things forbidden for benefit?\")."
+ },
+ "32:1": {
+  "he": "(כתובות צ\"ג)",
+  "note": "The mishnah (Mishnah Ketubot 11:2–3) and its Gemara (\"Whose is this? It is R. Simeon's\") are at Ketubot 97a–b, not 93. Kept as Krochmal gives it."
+ }
+}

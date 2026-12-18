@@ -1,0 +1,42 @@
+{
+ "1:1": {
+  "he": "אם למסורת",
+  "note": "The Talmudic principle יש אם למסורת, \"the received written form (the *masoret*) has authority\" (against יש אם למקרא, \"the reading has authority\"; Sanhedrin 4a, Sukkah 6b, Kiddushin 18b). Krochmal turns it to the tradition of interpretation and halakhah; the gate argues that the Scribes set their interpretations down in the written forms (rows 29–34)."
+ },
+ "11:1": {
+  "he": "נמצאים כבר בתורה",
+  "note": "The word in the print is damaged; the file reads נמצאים (\"which are found\"), which fits the sense: the particular cases listed above (the goat, the wood-gatherer, the daughters of Zelophehad) stand in the Written Torah itself. Translated so."
+ },
+ "14:1": {
+  "he": "(מלשון משנה ביושבים על הספר)",
+  "note": "The words היושבים על הספר are not found in the texts on disk. Read as the rabbinic ספר, \"border\" (עיר הסמוכה לספר, \"a town near the border\": Eruvin 45a, Bava Batra 7b), which fits Krochmal's sense \"delimiting\"."
+ },
+ "15:1": {
+  "he": "(עזרא ז' ז')",
+  "note": "The verse והוא סופר מהיר בתורת משה is Ezra 7:6, not 7:7. The print has ז'; kept as Krochmal gives it."
+ },
+ "27:1": {
+  "he": "רשב\"ג אומר",
+  "note": "Sefaria's text of the Sifrei (Sifrei Bamidbar 73) has here R. Samuel bar Naḥmani (ר' שמואל בר נחמני אומר), not Rabban Simeon ben Gamaliel. Krochmal's רשב\"ג is perhaps a misreading of the abbreviation רשב\"נ. Kept as he gives it."
+ },
+ "27:2": {
+  "he": "(יחזקאל ח')",
+  "note": "The verse on the new year (ראש השנה) on the tenth of the month is Ezekiel 40:1 (בראש השנה בעשור לחדש), read of the Jubilee year in Arakhin 12a; Ezekiel 8 does not speak of it. Probably a misprint of מ' (40) as ח' (8). Kept as Krochmal gives it."
+ },
+ "27:3": {
+  "he": "רשב\"ג אמר ר' יונתן",
+  "note": "Rosh Hashanah 34a reads רבי שמואל בר נחמני אמר רבי יונתן, \"R. Samuel bar Naḥmani said in the name of R. Jonathan\"; see the note on ⚠1 of this row. Kept as Krochmal gives it."
+ },
+ "28:1": {
+  "he": "(קדושין ל\"ח ד')",
+  "note": "The Mishnah of Orlah and the dispute \"what halakhah?\" (מאי הלכה) are on Kiddushin 38b (38b:7), and the discussion goes on to 39a (\"one is flogged for mixed kinds\"). The ד' of the print is probably a misprint for ב' (side b). Kept as Krochmal gives it."
+ },
+ "29:1": {
+  "he": "מצוה תמה",
+  "note": "The two words are unclear in context; translated literally (\"a complete commandment\"). The sense is that the reading לו founds the commandment of designation (יעוד) of the Hebrew maidservant (Exod 21:8; on designation, Kiddushin 19b)."
+ },
+ "29:2": {
+  "he": "(שלח ט\"ז, כ\"ד)",
+  "note": "The verse with לחטת is Numbers 15:24, in the portion Shelach; chapter 16 is the portion Korah. Kept as Krochmal gives it."
+ }
+}
