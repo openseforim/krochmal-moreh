@@ -54,6 +54,10 @@ Total about 183,500 Hebrew words, and 37 notes of the edition (about 7,800 words
   Warsaw 1894 has הה' (row 22), and "אברהם אבינו", as the print of Krochmal has. Modern editions (in copyright): S. Muntner, Jerusalem 1959 (Hebrew);
   G. Bos, *Medical Aphorisms: Treatises 22–25*, Provo 2017 (Arabic and English), and Leiden 2020 (Nathan's Hebrew).
   The quotation was not compared with the modern editions.
+  An outside reviewer (GPT, 18-Dec-2026) reports that in the numbering of Bos the quotation is aphorisms 25.62–66
+  (Bos 2017, p. 250 n. 200; not read by us). The passage of Galen that Maimonides answers there, on the eyebrows
+  and eyelids with the comparison of Moses and Epicurus, is *De usu partium* 11.14 (Kühn III 905–907; read in the
+  Latin on 18-Dec-2026).
 - **Translations that exist:** German by A. Lehnardt (Hamburg: Meiner, 2012, in copyright). English: none
   published; one by Elias Sacks and Lawrence Kaplan is under contract with Yale University Press
   ([University of Colorado, 5 Feb 2025](https://www.colorado.edu/jewishstudies/2025/02/05/elias-sacks-produce-first-english-translation-hebrew-philosophical-classic), no date given).
