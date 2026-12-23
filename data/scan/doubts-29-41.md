@@ -92,6 +92,77 @@ scan decides.
 | fn 31 | נוצרה לארבעים יום | Menachot 99b? Niddah 30a? | not given |
 | fn 31 | רוחו של אדם הראשון | cf. Bereishit Rabbah 7:5 (given) | |
 
+## Part 30
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 3 | שזכחנו | שזכרנו |  |
+| 3 | מושגי מחשביות חדשים | מושגים מחשביים חדשים |  |
+| 4 | ממלאכה הדקדוק; לחכמת אמונה צרופה | ממלאכת הדקדוק |  |
+| 5 | האמונה בתוריות | התוריית |  |
+| 5 | הפולוסופיים | הפילוסופיים |  |
+| 9 | בקרב רוחני | הרוחני | ⚠9:1 |
+| 9 | שכמו זה | שבמורה | ⚠9:2; note 35 has שבמורה |
+| 9 | האלה הם…. | words missing | ⚠9:3 |
+| 9 | בזה, אנו עתידים | בזה, ואנו עתידים | new sentence |
+| 12 | הגבלות תאר מיוחד | הגבלת |  |
+| 12 | והחיות מופשטת מכלם | וההיות | certain by the sense |
+| 13 | כפי שדימו |  | ⚠13:1 |
+| 15 | שבמחשבות התחליותיהם | התחליות ההם |  |
+| 15 | ונקרא החלקים | ונקראו |  |
+| 16 | שבבר; כלן תשובות | שכבר; כלן (all of them) |  |
+| 16 | אם נתבונן אף היש | אל היש |  |
+| 16 | למחשבת, ההיות | comma misplaced |  |
+| 19 | עובר עליו בסור זה אחר זה | בסדר | ⚠19:1 |
+| 19 | ואין היוצא בלתי־תכלית |  | understood: what comes out is not infinite |
+| 20 | אצל ההיות, בבלתי שינויו |  | "alone" supplied from רק |
+| 20 | הַמָּה (הוא) היות עם גבול |  | the parenthesis read as a gloss: "the what is" |
+| 20 | הגענו הענין | לענין |  |
+| 20 | במצער | במיצוע | ⚠20:1 |
+| 21 | ענין רק בפני עצמו היא מתמצעת | in apposition; or עם שענינה רק בפני עצמו | ⚠21:1 |
+| 21 | והיותן עם זה בפני עצמו | והיותו | ⚠21:2 |
+| 21 | רגיעי | רגעי |  |
+| 21 | מדומת השכל | מדומה / דמיון השכל |  |
+| 22 | הנענו; במתשבתנו | הגענו; במחשבתנו |  |
+| 23 | ויוצא ולהיות אחר | ויוצא להיות אחר |  |
+| 23 | דומים. לו | דומים לו | false stop |
+| 23 | ולא למחשבה תפיסה | ואין | ⚠23:1 |
+| 24 | במציעות | במציאות | also 27 שמציעות |
+| 24 | שאין לאחר מהם כמות | לאחד |  |
+| 24 | כבר הנהנו החבור | הנחנו |  |
+| 24 | וההתפשט | וההתפשטות |  |
+| 26 | ושלילת כל אחד | ושלילת כל אחר | ⚠26:1; perhaps also עם האחד > עם האחר just after |
+| 25 | להתיחדות שלמה |  | ⚠25:1; no fault, two senses: unity / determinacy |
+| 26 | והם אם כן אחדיו | אחדים |  |
+| 27 | גבול הקבוץ… | words missing? | dots kept |
+| 27 | משלשה טפחים (אמה) |  | ⚠27:1; a cubit is 6 (5) handbreadths |
+| 30 | בהשיעור הפנימיי הנוכר | הנזכר |  |
+| 30 | שהמספר המתהווה ע"י האחד, והמנין שב אחד | ע"י האחד והמנין, שב אחד? | comma misplaced in the file; translated by the reading |
+| note 33 | מתמעצת | מתמצעת |  |
+| note 34 | או שיהא תלך | או שהיא תלך |  |
+| note 34 | ולא לכל (שום) כמות | ואין להם שום כמות | as Guide I, 73, first premise |
+| note 34 | שלא נוכל להבין בשעורים חלקים, השיעור שכמותו דבוק, והשיעור שכמותו פירוד | להבחין | read "distinguish [between] X and Y"; hard syntax, no ⚠ possible in a note |
+| note 34 | ראשית חכמה המתדבק; באלו היה | חכמת; כאלו היו |  |
+| note 35 | נשללה נשללה השלילה | one word doubled |  |
+| note 35 | (באופן זה והנה שב הסוף לאפס) |  | elliptical; read: for in that manner the finite would become nothing |
+| note 35 | עוצם העיון הזה…. | text breaks off | dots kept |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 3 | motto (row 2) קנני | Prov 8:22 | as in the file; "acquired" chosen, "made" is also possible |
+| 4 | ענין המאמר הזה כלו … חכמת התורה על האמת | Guide I, introduction | given |
+| 9 | לשון למודים; אבן בחן ופנת יקרת | Isa 50:4; Isa 28:16 | given |
+| 9 | החונו דעת | fourth blessing of the Amidah | not given |
+| 13 | לזרא | Num 11:20 | given with cf. |
+| 9 | מלאכת מחשבת | Exod 35:33 | given with cf.; translated "work of art" |
+| 15 | עשה אינו ישנו | Sefer Yetzirah 2:6 | given; the numbering differs between editions |
+| 15 | טוב לו לאדם שלא נברא | Eruvin 13b | given with cf.; wording there: נוח לו |
+| 20 | אחדות השוה … שוה לדבר ולתמורתו | R. Azriel of Gerona? | not given; to be identified |
+| 24 | דעת המדברים | Guide I, 73, first premise | given as I, 73 |
+| 27 | הקדמה א' תחלת ח"ב | Guide II, introduction, premise 1 | given |
+| note 34 | בטעון על אלה ההקדמות יכלו הימים | Guide I, 73, end of the third premise | Krochmal's reference; the wording not checked |
+| note 35 | כיד ה' הטובה עלינו; הבל נדף | Neh 2:8; Prov 21:6 | given with cf. |
+
 ## Part 31
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
