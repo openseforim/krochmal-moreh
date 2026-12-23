@@ -1,0 +1,40 @@
+# part 38 (Gate 17, extracts from Ibn Ezra on Psalms), rows 1-40, against the print (Warsaw 1894)
+# part 38 begins in the lower half of p. 341 (new paragraph "(יא) כי צדיק ה'"). Row 40 ends on p. 347 ("ורבי עושר"); row 41 runs on in the same line.
+page	38	4	מתנותיו. והנה שכר הצדיק מפורש	342	
+page	38	7	כפי מערכת המשרתים בערכם אל	343	
+page	38	15	(לג) כי ישר דבר ה'	344	
+page	38	25	ממעלה אל מעלה וממזל אל	345	
+page	38	33	צבאות מטה, שהם ישראל. עזו	346	
+page	38	39	אלהים ושדי, על כתוב, זה	347	
+fix	38	5	היה העולם עומר אלפי	היה העולם עומד אלפי	ד/ר; clear when enlarged
+fix	38	6	עין הנשמה הפנימיה החכמה	עין הנשמה הפנימית החכמה	ת/ה; clear when enlarged
+fix	38	28	והרוח שם אחר לנשמת	והרוח שם אחד לנשמת	ד/ר; clear when enlarged
+doubt	38	4	כי אחר שהוא דבק	כי אחר שהיא דבק	p. 342, line 1: a clear, full yod when enlarged; but דבק is masculine, so perhaps a printer's error that the typed text has put right
+doubt	38	14	ודע כי הכתיב לא	הכתיב or הכתוב	p. 343, line 4 from the foot: only the thin head of the letter is printed, with an ink dot below the line; the same short head stands for ו in ממות (row 8). Probably a worn ו: הכתוב
+doubt	38	15	גם חכמי הלב בדבר ה'	גם חכמי הלב. בדבר ה'	a clear full stop in the print after הלב: the new lemma (Ps 33:6) begins at בדבר. The English already divides so
+# english: no change is needed for the fixes; the English already follows the print's words (row 5 "even if the world stood", row 6 "inner, wise soul", row 28 "are one name").
+# The marker of row 28 (⚠28:1) can go: the print has אחד.
+# Words of doubts-29-41.md, rows 1-40, that the print has as typed:
+# as typed: 2 יג
+# as typed: 4 תאמץ הנשמה מעסקי העולם
+# as typed: 5 מלכת השמים (enlarged: no א)
+# as typed: 5, 6 the print runs on without a break: ליום הבא. זה לזה (with a full stop)
+# as typed: 6 והשינה (enlarged: a yod)
+# as typed: 7 מחכימים (enlarged: ח)
+# as typed: 19 גבר בלשונו; 19 שם נפלו פועלי און
+# as typed: 20 בעיני. כי האדם (the full stop too)
+# as typed: 21 בעל הכח לעזרי; 21 להדבק בשמו
+# as typed: 23 לא ירונו
+# as typed: 28 ממתכונת העפר; 28 שהוא יודע; 28 באור אדוניה, שנתנה והוא לקחה
+# as typed: 29 שוכן עד בלי שינוי (no comma)
+# as typed: 30 מזמה; 30 מכיני הלב; 30 לא יחצו ימיהם (no number before it)
+# as typed: 33 עזו
+# as typed: 34 וישרת בטוב גם אחר עמו; 34 ולפי דעת
+# as typed: 35 בראותו (enlarged)
+# as typed: 36 בשמי שמי קדם, … הדור; 36 והודות לשם; 36 קדושת אל (enlarged: אל, no gershayim)
+# as typed: 39 על כתוב
+# as typed: 40 קשורים בעולם; 40 ואולם
+# Worn type that the typed text has put right, no finding: 6 נסתר (p. 342, the ת looks like ה); 8 ממות (p. 343, the ו looks like י); 9 התולדה (p. 343, the ד looks like ר).
+# Notes of the edition: none is called in rows 1-40 and none stands at the foot of pp. 341-346.
+# Read: p. 341 from the beginning of the part, pp. 342-346 whole, p. 347 to the end of row 40. No place was unreadable.
+# Count: page 6, fix 3, join 0, doubt 3.

@@ -1,0 +1,40 @@
+# part 32, rows 1-14 (Gate 17). Part 32 begins on p. 276, a little above the middle, as a new paragraph: "הננו רואים אפוא גם מפאת הכמות". The upper part of p. 276 and p. 275 are still part 31.
+# The last words of the piece, "שהעתקנו ובארנו למעלה בהצעה" (row 14), are on p. 281, about the middle; row 15 ("ואם היתה בך יכולת") goes on in the same line.
+page	32	2	קצתן סגולות ראשונות מיוסדות	277	
+page	32	4	וכמו שיזכר. עוד לפנינו	278	
+page	32	7	אותו השכל, ויכלול אותן	279	
+page	32	10	הנעלם, ניתנה הצורה, היינו	280	
+page	32	13	הוא העצמות שבהם, והעצם	281	
+fix	32	1	והפעם כמספר	והפעם במספר	p. 276, clear ב
+fix	32	3	היותם בכח הפעל	היותם בכח ופעל	p. 277, clear: "בכח" ends the line, "ופעל" begins the next
+fix	32	8	ולהחזיק בם בעיקר	ולהחזיק בם כעיקר	p. 279, clear כ (compare the ב of בם beside it)
+fix	32	10	כמו בפרשה שמות	כמו בפרשת שמות	p. 279, clear ת
+fix	32	11	האפשריות ער לאין סוף	האפשריות עד לאין סוף	p. 280, clear ד
+fix	32	12	ולא תובל לעשות	ולא תוכל לעשות	p. 280, כ, the same form as in "לא תוכל לחלק" in the same line
+fix	32	14	בתחמשה דברים	בחמשה דברים	p. 281, clear
+doubt	32	10	לכלול כדבור קצר	כדבור (or בדבור)	p. 280: worn type; the first letter is round and looks like כ, as typed; the sense asks for בדבור (so the English)
+# as typed: 1 שהנקודה אינה כ"א ... יצאו (p. 276: the quotation marks stand in the print as in the file: they open before שהנקודה and close after יצאו)
+# as typed: 1 וגם בשער שיחדנו ... שגם למקובלים (p. 276, clear)
+# as typed: 2 במרחק ובטבע, פעולת המספר (p. 277: the comma after ובטבע is in the print)
+# as typed: 2 תשעיות / תשיעות (p. 277: the print has תשעיות two times and then תשיעות)
+# as typed: 3 וקטב פנימי (p. 277, clear ט)
+# as typed: 3 בכח ציורית הרוחנית הכוללים (p. 277, clear)
+# as typed: 4 כמה ששמשו (p. 277, clear כ)
+# as typed: 4 ובקדמות לשוננו ההברות ההן הדומות לצורה (p. 277, clear)
+# as typed: 8 על העצמית המונח (p. 279, spaced type, clear י)
+# as typed: 8 ויש דבר סמוך ... ולחות המים (p. 279: the quotation runs through in the print also)
+# as typed: 10 וזה היחיד (p. 280, clear); in the print an opening mark stands before וזה
+# as typed: 11 תהיה יותר פרטית או כוללת (p. 280, clear)
+# as typed: 12 ואתן לך משל אחר (p. 280, clear; the closing quotation mark stands before these words in the print also)
+# as typed: 13 ואתן לך משל אחר ... משרתים לו (p. 280: no quotation marks in the print)
+# as typed: 13 קבל בכל כח הנשמה (p. 280, clear)
+# as typed: 14 והיא חיה (p. 281, clear)
+# as typed: 14 ובכח השם הנכבד (p. 281, clear)
+# row 4 "וכמו שיזכר. עוד לפנינו": the print (p. 278) has no full stop after שיזכר; the stop is only in the file.
+# row 4 כמוזכר: the print (p. 277) looks like כמיזכר, a short ו; the typed word is right, no finding.
+# english: 3: "that they are in the power of activity" follows the wrong word; it should say "that they are in potentiality and actuality" (בכח ופעל).
+# english: 8: "to hold to, above all for the understanding of his system" follows בעיקר; it should say "to hold to as a principle for the understanding of his system" (כעיקר).
+# english: rows 1, 10, 11, 12 and 14 already follow the right words.
+# Notes of the edition: no note is called in rows 1-14.
+# Read: p. 275 (only to find the start), p. 276 from the start of row 1, pp. 277, 278, 279, 280 whole, p. 281 to the end of row 14. Hard to read: only the word in the doubt line.
+# Count: page 5, fix 7, join 0, doubt 1.

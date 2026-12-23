@@ -1,0 +1,48 @@
+# part 39 b: rows 30–63, compared with the print, 23-Dec-2026
+# the first words of row 30 "(ה) תושיה" are in the middle of p. 358 (p. 358 itself begins in row 28, piece a: "בעבור היות הארץ באמצע")
+# the last words of row 63 "שהם כמקרה המקרה" are on p. 364, line 6
+page	39	40	(כג) קדם אהלוך ואיננו, מזרח	359
+page	39	47	שהם כנאדות וזהו נכון	360
+page	39	52	הפירוד, שהם המעדנות, וכסיל	361
+page	39	57	מה שהיה בדעתו לדבר	362
+page	39	61	שוכני בתי חומר; כי הגויות	363
+page	39	63	(ובגדלם), והשמש גדול מכלם	364
+fix	39	31	במו בית	כמו בית	clear, seen enlarged
+fix	39	41	מדוע משרי לא	מדוע משדי לא	Job 24:1
+fix	39	43	שהי מלות	שתי מלות
+fix	39	43	שהוא כמו מעוות	שהיא כמו מעוות	print has a clear yod, seen enlarged
+fix	39	47	באובות, ורובי	כאובות, ורובי	Job 32:19; clear kaf, seen enlarged
+fix	39	49	בענין וכי תשית	כענין וכי תשית
+fix	39	50	עענין מפלאות	כענין מפלאות
+fix	39	51	ועל ימצאו	ועל כן ימצאו	the print has כן at the end of the line
+fix	39	52	לב מול עקרב	לב מזל עקרב	seen enlarged
+fix	39	52	כמו עכרו משכיות	כמו עברו משכיות	Ps 73:7; seen enlarged
+fix	39	59	די לית הוא	די ליה הוא	Dan 2:20; the right leg of the he is broken, but the left leg hangs free with no foot: he, not tav
+fix	39	61	הקדמת אורח חיים	הקדמה אורח חיים	large type, as הקדמה in rows 26 and 56
+fix	39	61	עם משפחחו	עם משפחתו	seen enlarged
+fix	39	63	נמשלה למתכונת	נמשלת למתכונת	seen enlarged: tav with its foot
+# english: the English agrees already with every fix (it was translated by the likely reading); no row to change
+# english: 52: note ⚠52:3 can go (the print has מזל)
+# as typed: 34 עבדו (seen enlarged)
+# as typed: 39 עם האומרים
+# as typed: 40 ולא יוכל לחזותו
+# as typed: 40 ולמה הייתי מפלט נפשי, משופטי
+# as typed: 43 (חסר); (מהגדול ההוא)
+# as typed: 43 התלוי (spaced type)
+# as typed: 44 הם המתים הקדמונים אמרו לנו
+# as typed: 47 ובתוך (seen enlarged)
+# as typed: 52 הפירוד
+# as typed: 52 והנראים (מהם)
+# as typed: 58 עשונים
+# as typed: 58 בעלי הקוסמים
+# as typed: 58 במי השתנת הגוף
+# as typed: 61 מעלת בני אלהים
+# as typed: 63 לירח בבהמות
+# as typed: 63 כזכות שנים
+# as typed: 63 אל מקום כשהיו
+# printer's errors that the typed text has put right (left as typed): row 32 print שהשבו for שחשבו; row 54 print העיתם for תעיתם
+# for piece a, seen on p. 358: row 28 the print has "גם קדרות הלבנה" (קדרות is missing in the typed row)
+# paragraph breaks: the same in the print as in the typed rows 30–63
+# no notes of the edition are called in these rows
+# pages read: 358 (from row 30) to 364 (to the end of row 63); no page or row that could not be read
+# count: page 6, fix 14, join 0, doubt 0

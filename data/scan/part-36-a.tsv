@@ -1,0 +1,48 @@
+# part 36, rows 1-18 (Gate 17, excerpts from Leviticus). P. 318 is all part 35 (it ends האלהים); part 36 begins at the top of p. 319.
+# First words of the piece: p. 319, top, העתקות מן ספר ויקרא. Row 1 (שער יז: חכמת המסכן) stands on that page only as the running head.
+# Last words (row 18, נודע שהוא לשם): p. 324, a little below the middle; the heading of row 19 (העתקות לספר במדבר) follows on the same page.
+page	36	2	העתקות מן ספר ויקרא	319	
+page	36	5	לכפר על אחר, עד היותו	320	
+page	36	8	(ל"ג פסוקים אחר פ' ט"ז	321	
+page	36	11	השוכב עם בת בנו ועם	322	
+page	36	14	גם כן דרך הכשוף	323	
+page	36	16	ג"כ (כצ"ל) מרובע	324	
+fix	36	3	כן הקרבן בעבור חטאת	כן הקרב בעבור חטאת	print clear, enlarged: הקרב (as הגוף הקרב just before)
+fix	36	3	פעמים המצאנו בפרשה בלק	פעמים תמצאנו בפרשת בלק	print clear, enlarged: תמצאנו בפרשת
+fix	36	6	נגע צרעה בגד	נגע צרעת בגד	print: צרעת
+fix	36	10	ידוע שהגירים היוצאים	ידוע שהגידים היוצאים	print: שהגידים
+fix	36	11	שהכתיב אמר	שהכתוב אמר	enlarged: a vav with its foot broken off (only the head is left, shorter than the yod of אעפ"י beside it)
+fix	36	12	לטמאה בה, בי לא ינקה	לטמאה בה, כי לא ינקה	print: כי
+fix	36	14	ומה היא,	זמה היא,	print clear, enlarged: זמה
+fix	36	14	והפך הארץ תדבק בעתות	והפך הארץ הדבק בעתות	enlarged: הדבק; the next word is בעתות in the print too (not בעריות)
+fix	36	15	כתוב וספרת לה	כתוב וספרה לה	print: וספרה (the first time, of the jubilee, וספרת is right)
+fix	36	16	בעביר המרובע	בעבור המרובע	print: בעבור (thin vav)
+fix	36	16	הכתוב בעשרת מלאכה	הכתוב בעשיית מלאכה	print: בעשיית
+fix	36	8	(בהויות)	(בהזיות)	editor: seen enlarged beside a sure zayin on the same page; Lev 16:14-16
+# english: 3: "so too the offering on account of sin and of guilt" follows הקרבן; print הקרב: "so too what is offered on account of sin and of guilt"
+# english: 8: only if the doubt is accepted: "(in being)" should be "(by the sprinklings)", and note 8:1 goes
+# english: 14: text already right (הדבק); note 14:2 should say that the text has הדבק בעתות, "that cleaves at times", and that only בעתות is read as בעריות
+# The English already follows the print in the other fixes (rows 3 תמצאנו, 6, 10, 11, 12, 14 זמה, 15, 16).
+# as typed: 3 ברית יחיד
+# as typed: 3 ועד מתחלת
+# as typed: 3 תורות העולם; להצטרך לעולם
+# as typed: 3 על כן פירש
+# as typed: 5 שיצא, כי לא יוכל (a comma in the print too)
+# as typed: 6 דעת חכם יון; כזרע הזכר
+# as typed: 6 ולפי דעתו
+# as typed: 7 מדבר
+# as typed: 8 אשר יסורו
+# as typed: 10 אז (את משפטי וגו')
+# as typed: 10 שז"ל, with four dots after it
+# as typed: 11 השם המקובל
+# as typed: 13 אחד היותך (enlarged: a clear dalet)
+# as typed: 14 בעתות
+# as typed: 14 אחי האב
+# as typed: 15 מצויה
+# as typed: 15 יקרא פר
+# as typed: 15 וקרבן הוא. פרים (a stop in the print too)
+# Printer's errors that the typed text has put right (left alone): row 7 הצר הימין for הצד; row 9 המעם על המצוה for הטעם; row 14 בתיכנו for בתוכנו; row 16 ר ח without its marks.
+# Paragraphs: the breaks of the print are those of the typed rows (one paragraph for each portion); rows 9-12, 14 and 16 run on, as typed (+). No join, no break.
+# No notes of the edition in these rows.
+# Pages read: 318 (to find the start), 319-324 (324 to the end of row 18). No page or row that could not be read; some broken letters on p. 323.
+# Count: 6 page, 11 fix, 0 join, 1 doubt.

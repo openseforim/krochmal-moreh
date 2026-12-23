@@ -1,0 +1,30 @@
+{
+ "7:1": {
+  "he": "שלא ירדפנו הקורא בזמניו",
+  "note": "The text has בזמניו (\"in his times\"), which gives no sense; read as בזממיו, \"with his evil thoughts\". The request is from the introduction to the Guide, where Ibn Tibbon's translation (Sefaria) has: ולא תרדפהו בזממיך, שתזיקני ולא תועיל עצמך."
+ },
+ "8:1": {
+  "he": "נדרו מקרבם",
+  "note": "The text has נדרו (\"vowed\"), which gives no sense; read as נדחו, \"were thrust out\". נגדרו, \"were fenced off\", is also possible; the sense is the same."
+ },
+ "17:1": {
+  "he": "בגבולים מיוחדים לכל אחד ואחד",
+  "note": "The text opens the quotation from Ephrem and has no clear closing mark. It is closed here at the end of the sentence; what follows is read as Krochmal's own account of the system."
+ },
+ "19:1": {
+  "he": "לפי שאמתת הערך שבין הדבר המואר אל הדבר ההוא בעצמו בהיותו חשוך",
+  "note": "The clause has no predicate in the text. Read: for this is the true relation between the two."
+ },
+ "19:2": {
+  "he": "טיליטוס או פיליטוס",
+  "note": "The Greek name in the sources of this system is Theletos (\"the willed one\"). Krochmal explains the name as \"purpose\" and \"that to which all turn\", from telos; so telētos here. The second form is read as philētos, \"the beloved\"."
+ },
+ "29:1": {
+  "he": "טופוס מיזיטוטיס",
+  "note": "Read as topos mesotētos, \"place of the middle\", the term of the Greek sources; the vowels of the Hebrew letters differ slightly."
+ },
+ "33:1": {
+  "he": "ביוני דיוקנא, דיוגראממא",
+  "note": "The Greek word behind דיוקנא is eikōn, \"image\". Krochmal's \"double\" (כפולה, כפול) seems to rest on the first syllable, taken as dyo, \"two\", in both words."
+ }
+}

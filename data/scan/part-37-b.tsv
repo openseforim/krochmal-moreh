@@ -1,0 +1,45 @@
+# part 37 (Gate 17, excerpts from Ibn Ezra), rows 34-74, against the print (Warsaw 1894)
+# row 34 "(מב) בורא שמים" begins in the lower half of p. 335 (p. 335 began in the rows of 37-a); row 74 ends on p. 341 ("על כן לא תמות"); the next line, "(יא) כי צדיק ה'", begins part 38.
+page	37	35	פעמים, שלא אשתנה כהשתנות	336
+page	37	41	תחת וי"ו, כאשר פירש	337
+page	37	47	ועצבו את רוח קדשו, דרך	338
+page	37	52	השם דרך משל, רק באדם	339
+page	37	57	הוא מצא האון, וישר	340
+page	37	70	להכיר בוראה ומעשיו העומדים	341
+fix	37	37	ומעם בי	וטעם בי	enlarged: a clear ט
+fix	37	39	אינו דבק עם מלת	איננו דבק עם מלת	enlarged: two נ
+fix	37	52	גם שבב על צדך	גם שכב על צדך	enlarged
+fix	37	52	והנח כתוב באברהם	והנה כתוב באברהם	enlarged
+fix	37	53	בעל הביה הצומח	בעל הבית הצומח	enlarged; note 53:1 can go
+fix	37	56	כמי השחר בצאתו	כמו השחר בצאתו	enlarged: a ו with a broken stem (its head, a gap, its foot); the same breaks are in other ו of these pages
+fix	37	62	ולכולם הם אותות	ולעולם הם אותות	enlarged: ע and ו
+fix	37	70	בררך כלל	בדרך כלל	enlarged: ד, then ר
+fix	37	74	ממורח למערב	ממזרח למערב	enlarged: ז
+join	37	69				the print has הקדמה in larger type at the head of the same line: "הקדמה כי אין ספק", one paragraph
+doubt	37	53	ובספרד חיה חכם	חיה	the print has חיה as typed (enlarged: a closed ח); the sense wants היה, probably a printer's error
+# english: 62: now "And all of them are signs of war"; should say "and they are always signs of war" (ולעולם הם).
+# The other fixes do not change the English: rows 37, 39, 52, 53, 56, 70, 74 are translated by the right word already.
+# Note 53:1 (the text has הביה) can go. Note 39:1 stays, but its Hebrew words must become איננו דבק עם מלת.
+# as typed: 36 ותאר לכם הגבול
+# as typed: 37 כי עוד לא ידבר לנברא
+# as typed: 39 מגזרות ברור
+# as typed: 39 והטעם יש לך להאמין (the words that seem dropped are not in the print)
+# as typed: 40 כי יקרא השם לאשר איננו
+# as typed: 45 תנועה כנשמה
+# as typed: 47 מלאך הכבוד: איה השם בקרבו (the colon is in the print)
+# as typed: 49 כבוד השם הלא השמים (enlarged)
+# as typed: 49 וראיתם, שאמר דניאל (the comma is in the print)
+# as typed: 49 ועקרתי (enlarged)
+# as typed: 52 וככה אל ישעיהו (enlarged)
+# as typed: 52 זנית
+# as typed: 54 אין זכר לשם (enlarged)
+# as typed: 54 ואין אפוד לעם (enlarged)
+# as typed: 54 שקראם להן אלהיו
+# as typed: 55 כל השומעים הברואים (?)
+# as typed: 57 כמו דוד (?) נבעת
+# as typed: 60 שוקים, with a dot over the ק in the print too (enlarged)
+# as typed: 70 ידענו (enlarged)
+# as typed: 70 ידע אומנות (?)
+# No notes of the edition in these rows. No missing paragraph break.
+# Pages read: 335 (from row 34), 336, 337, 338, 339, 340, 341 (to the end of row 74). No line was unreadable.
+# Count: page 6, join 1, fix 9, doubt 1

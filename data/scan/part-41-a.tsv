@@ -1,0 +1,41 @@
+# part 41, rows 1-18 (Letter 3). Part 41 begins in the lower half of p. 381 (heading מכתב ג, then the line לכבוד המשכיל); p. 381 begins in part 40.
+# First words of the piece: p. 381, מכתב ג. Last words (row 18, דור דור וסגולות חכמיו): p. 386, near the foot; row 19 (אולם הט אזנך) begins on the next line of p. 386, and p. 387 begins inside row 19 (שיסמך על הבורא): it belongs to part-41-b.
+page	41	2	והבאושים יכלו מאליהם	382	
+page	41	5	שהם נעלים משכלי המין	383	
+page	41	8	החסידים בעברם לפני התיבה	384	
+page	41	12	בהם התם והנלבב, המשכיל	385	
+page	41	15	שהראשונה חושדת תמיד את	386	
+fix	41	2	איוה דבר שאין	איזה דבר שאין	print: איזה
+fix	41	4	ובערכים ורמזים אין להם	ובערכים ודמוים אין להם	print, at 3x: ודמוים (the second yod is worn)
+fix	41	5	נכונים מאר להעומדים	נכונים מאד להעומדים	print: מאד
+fix	41	7	לבלתי ירח ממנו	לבלתי ידח ממנו	print, at 3x: ידח
+fix	41	8	שכל ואת היתה	שכל זאת היתה	print: זאת
+fix	41	9	אולם מצר השני	אולם מצד השני	print: מצד
+fix	41	10	חומת ברגל הנזכרת	חומת ברזל הנזכרת	print: ברזל
+fix	41	16	לזה, הרשני עוד	לזה, תרשני עוד	print, at 3x: a clear tav, תרשני; same sense
+fix	41	16	דבור אחר מחבורי	דבור אחד מחבורי	print, at 3x: אחד
+fix	41	16	ווה עומק סוד	וזה עומק סוד	print: וזה
+# english: the English needs no change for these fixes: rows 2, 4, 5, 7, 8, 9, 10, 16 follow the right reading already (row 16 "allow me to copy one more passage" agrees with תרשני and אחד).
+# english: notes 4:1, 7:1, 10:1 can go (the print has ודמוים, ידח, ברזל); note 16:1: the print has אחד, so its first sentence goes (the place in part 8 can stay).
+doubt	41	12	כי היצורים הנעלים	היצורים	at 3x clear, yod before the tsadi; as typed, but probably a printer's error for הציורים (note 12:1 stays)
+doubt	41	15	בהרגש הלב, כמחשבה	כמחשבה	at 3x a clear kaf, no foot to the right as in the bet of the same word; as typed, but the sense asks for במחשבה (so the English)
+doubt	41	16	לא שיחיה מסכלותי	שיחיה	at 3x the third letter is a closed-top het, unlike the final he; as typed, but probably a printer's error for שיהיה
+doubt	41	4	החכימנו ולהיותנו כיום	ולהיותנו	at 3x a clear he; as typed, but probably a printer's error for ולחיותנו (note 4:2 stays)
+# as typed: 2 להשמעות אזני
+# as typed: 4 ולהיותנו (see doubt)
+# as typed: 5 האנשים (המין)
+# as typed: 12 דמצות
+# as typed: 12 היצורים (see doubt)
+# as typed: 15 כמחשבה (see doubt)
+# as typed: 15 מורה נבוכים ומאמרו הנכבד: the print letter-spaces all four words and closes the quotation after הנכבד (note 15:1 stays)
+# as typed: 16 שיחיה (see doubt)
+# as typed: 16 למיניהם; האנושי
+# as typed: 16 בקשור ועם
+# as typed: 17 להבא מפאת (at 3x: להבא, no trace of more letters; note 17:1 stays, without the guess of a misreading by the typist)
+# Printer's error that the typed text has put right (no fix): 8 ובתחלה המחשבה (typed ובתחלת).
+# Worn letters, read as typed: 3 בבאורו, לקוצר, ומעוט; 6 כוזיבא; 15 אומן, העוה"ב.
+# Row 9 אמוּנה: the typed point in the vav is not needed (plain אמונה in the sense of the print).
+# Paragraphs: the print begins new ones at rows 2-7, 9-18, as typed; row 8 (+) runs on in the print. No join, no break.
+# No notes of the edition are called in these rows.
+# Pages read: 381 (from the heading), 382, 383, 384, 385, 386 (to the end of row 18). No page or row was unreadable.
+# Counts: page 5, fix 10, join 0, doubt 4.

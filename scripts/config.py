@@ -69,24 +69,37 @@ PARTS = {
          "Halakhah, aggadah and midrash; the free midrash as a figure of poetry; the kinds of aggadah: fable, parable, invented story, exaggeration", 505, 521),
     28: ("Gate 14: The aggadah and the masters of aggadah (2)",
          "The aggadot that cannot be defended; the public aggadah of the sages and the popular books of aggadah; how strange aggadot came into the Talmud", 521, 550),
-    29: ("Gate 15: The way of the outsiders", "", 550, 567),
-    30: ("Gate 16: Definitions and premises for the science of faith, from philosophy and logic", "", 567, 592),
-    31: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (1)", "", 592, 614),
-    32: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (2)", "", 614, 642),
-    33: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (3)", "", 642, 653),
-    34: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (4)", "", 653, 662),
-    35: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (5)", "", 662, 679),
-    36: ("Gate 17, second part: excerpts from Ibn Ezra (1)", "", 679, 700),
-    37: ("Gate 17, second part: excerpts from Ibn Ezra (2)", "", 700, 773),
-    38: ("Gate 17, second part: excerpts from Ibn Ezra (3)", "", 773, 834),
-    39: ("Gate 17, second part: excerpts from Ibn Ezra (4)", "", 834, 908),
-    40: ("Notes to various essays", "", 908, 947),
-    41: ("Letters of the author", "", 947, 986),
+    29: ("Gate 15: The way of the outsiders",
+        "Is the Kabbalah old or late; the Gnostic sects in the Christian writers beside the teachings of the kabbalists", 550, 567),
+    30: ("Gate 16: Definitions and premises for the science of faith, from philosophy and logic",
+        "Being, nothing and becoming; determinate being, the finite and the infinite, being for itself; quantity (after Hegel)", 567, 592),
+    31: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (1)",
+        "The plan of the gate; the general and the particular; the roots of the system in number and in the point", 592, 614),
+    32: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (2)",
+        "The one, the point and the hidden substance; the proper name of God; an outline of the three worlds", 614, 642),
+    33: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (3)",
+        "Substance and form; creation as the setting of a limit; the three worlds; the secret of the divinity", 642, 653),
+    34: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (4)",
+        "The knowledge of God; Wisdom and the upper world; the names of God; the middle world", 653, 662),
+    35: ("Gate 17: The wisdom of the poor man, the system of Ibn Ezra (5)",
+        "The spheres; the lower world; the hints at the secrets of the Torah; abridgements from Ibn Ezra on Genesis and Exodus", 662, 679),
+    36: ("Gate 17, second part: excerpts from Ibn Ezra (1)",
+        "Ibn Ezra on Leviticus and Numbers", 679, 700),
+    37: ("Gate 17, second part: excerpts from Ibn Ezra (2)",
+        "Ibn Ezra on the end of Numbers, Isaiah and the Twelve, and the first Psalms", 700, 773),
+    38: ("Gate 17, second part: excerpts from Ibn Ezra (3)",
+        "Ibn Ezra on the Psalms, 11–102", 773, 834),
+    39: ("Gate 17, second part: excerpts from Ibn Ezra (4)",
+        "Ibn Ezra on the Psalms from 103, Job, Daniel, Ecclesiastes and the other Scrolls", 834, 908),
+    40: ("Notes to various essays",
+        "The calendar, prayers and aggadot; the parable of Abraham and the stranger; a letter of defence; a letter on Kant", 908, 947),
+    41: ("Letters of the author",
+        "To S. L. Goldberg on Kerem Ḥemed: in defence of Maimonides and Ibn Ezra; the principles of faith", 947, 986),
 }
 # the parts that are translated and built (the rest exist only as Hebrew in data/he/)
 DONE = [k for k in PARTS if __import__("pathlib").Path(__file__).resolve().parents[1].joinpath(
     "data", "en", f"part-{k:02d}.en.txt").exists()]
-REST = "Gates 15–17, the notes and the letters"
+REST = "the title page and the publisher's preface"
 
 ABOUT = """Naḥman Krochmal (1785–1840) of Żółkiew, in Galicia, the teacher of a generation of Galician maskilim, left
 <i>Moreh Nevukhei ha-Zeman</i>, "A Guide for the Perplexed of the Time", unfinished at his death. Leopold Zunz edited
@@ -128,7 +141,7 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "title": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*", "short_title": "*Moreh Nevukhei ha-Zeman*",
         "title_he": TITLE_HE,
         "author": "Naḥman Krochmal (1785–1840)",
-        "status_label": "In progress · the author's preface and Gates 1–14 of 17",
+        "status_label": "Complete · all 17 gates, notes and letters",
         "start": "part-02.html", "start_label": "The author's preface",
         "summary": "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, "
                    "with an English translation paragraph by paragraph.",
@@ -139,4 +152,4 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # Parts whose Hebrew was compared with the scan of the base printing (data/he/pages.tsv).
-SCAN_CHECKED = set(range(2, 29))
+SCAN_CHECKED = set(range(2, 42))

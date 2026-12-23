@@ -1,0 +1,37 @@
+# part 30 (Gate 16), rows 1-16, against the print (Warsaw 1894)
+# part 30 begins in the middle of p. 256 (heading "שער טז", after the end of Gate 15), not on p. 255. Row 16 ends on p. 260 ("שכל יש הנתפס במחשבה הוא:"); row 17 follows on the same page.
+page	30	3	עקר נושאה יחוד והבדלת	257	
+page	30	7	ומהותם שלכל אלו, במה	258	
+page	30	12	כמו החשך והעורון והסכלות	259	
+page	30	15	יחד, ובאה למחשבת	260	
+fix	30	3	שהיא נשכלה בשכל	שהיא נשכלת בשכל	ה/ת; so also in row 10
+fix	30	3	והשמות שזכחנו	והשמות שזכרנו	the ר is a little broken, but it is not ח
+fix	30	4	ממלאכה הדקדוק	ממלאכת הדקדוק	ה/ת
+fix	30	5	והגדרים הפולוסופיים	והגדרים הפילוסופיים	
+fix	30	9	בעזר החונו דעת	בעזר החונן דעת	final nun
+fix	30	13	שדבר אחר נעשה	שדבר אחד נעשה	ד/ר; clear in the print
+fix	30	16	שבבר רמזנו	שכבר רמזנו	ב/כ
+doubt	30	12	והחיות מופשטת	והחיות מופשטת	the print has a clear ח, as typed (spaced letters); the sense needs וההיות (a printer's error). The English already has "being"
+# english: no change is needed for the seven fixes; the English already follows the print's words (row 13: "one thing's becoming another thing").
+# Words of doubts-29-41.md, rows 1-16, that the print has as typed:
+# as typed: 3 מושגי מחשביות חדשים
+# as typed: 4 לחכמת אמונה צרופה
+# as typed: 5 האמונה בתוריות
+# as typed: 9 בקרב רוחני
+# as typed: 9 שכמו זה
+# as typed: 9 האלה הם.... (the print has five dots; no words after them)
+# as typed: 9 בזה, אנו עתידים
+# as typed: 12 הגבלות תאר מיוחד
+# as typed: 12 והחיות (see the doubt line)
+# as typed: 13 כפי שדימו
+# as typed: 15 התחליותיהם
+# as typed: 15 ונקרא החלקים
+# as typed: 16 כלן תשובות
+# as typed: 16 אף היש
+# as typed: 16 למחשבת, ההיות (the comma is in the print)
+# Punctuation: row 13, "נגלה. לעין": the print has no stop after נגלה.
+# Printer's errors and broken letters that the typed text has right (not reported): p. 256 row 3 "יהוכרחו" (typed והוכרחו); p. 257 row 3 "שניהן בהרחבה" (typed שניתן); p. 257 row 5 "הרעית" (typed הרעות).
+# Paragraphs: rows 13, 14 and 15 run on in the print as typed (+); all other rows begin a new paragraph in the print. No join.
+# Notes of the edition: none is called in rows 1-16, and none stands on pp. 256-260.
+# Pages read: 255 (to find the start), 256 (from the heading), 257, 258, 259, 260 (to the end of row 16). All read well.
+# Counts: page 4, fix 7, join 0, doubt 1.

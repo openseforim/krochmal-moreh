@@ -1,0 +1,35 @@
+# part 31, rows 24-36 (Gate 17). Row 24 begins on p. 271, a little below the middle ("ודע עוד, שזהו כמו כן"), as a new paragraph.
+# The last words of the piece, "(וכל זה נודע למבינים בהנדסה)" (row 36), are on p. 276, line 13; part 32 follows there as a new paragraph ("הננו רואים אפוא").
+page	31	25	ואין אתנו כ"א הפרק הראשון	272
+page	31	28	המדות” ועוד “מדרך הלשון	273
+page	31	30	וספירתו	274	only this one word of row 30 stands on p. 274; row 31 follows it in the same line
+page	31	33	אחד בפעל, נמצא כי בהנחת	275
+page	31	36	שנעמוד אצלו יעשו הקוים	276
+fix	31	30	לנו לאחרי ראשון	לנו לאחדי ראשון	p. 273, clear ד
+fix	31	31	אין לשכל פעולה הפעם	אין לשכל פעולת הפעם	p. 274, clear ת
+fix	31	31	וחוזר לאחר הסתמיי	וחוזר לאחד הסתמיי	p. 274, clear ד
+fix	31	31	סבת כל הוספה וחסרון	סבת כל תוספת וחסרון	p. 274, clear; the same word as in the quotation in row 29
+fix	31	31	ודע כי האחר סוד	ודע כי האחד סוד	p. 274, clear ד
+fix	31	33	פאות ופעולה הכאתן	פאות ופעולת הכאתן	p. 274, clear ת
+doubt	31	28	שממצטייר יוכר	שממצטייר יוכר	p. 273: the print has the same letters, clear; the form looks like a printer's error
+doubt	31	34	ולהיות מינח ומדה	ולהיות מינח ומדה	p. 275: the print has the same letters, clear י; the sense may ask for מונח
+doubt	31	35	הוא יסוד כל המספר ויסודו	הוא יסוד כל המספר ויסודו	p. 275: the print has יסוד, clear; the sense asks for סוד (so row 31 and the English)
+# as typed: 24 גוף ונשמה שנמצא בפי הכל (p. 271)
+# as typed: 25 תורה המלה נעלה (p. 272, clear)
+# as typed: 28 שממצטייר יוכר (p. 273; see the doubt line)
+# as typed: 29 והוא סבת שניהם. פלוסופיאה (p. 273: no closing quotation mark in the print either)
+# as typed: 30 ולא במחשב חשבון (p. 273, clear)
+# as typed: 31 the words האחד הראשון הסתמיי stand in quotation marks in the print too (p. 274)
+# as typed: 32 הפעולה השכלית הנזכר – מקביל (p. 274, with the dash)
+# as typed: 32 פליאות האחדות (p. 274, clear)
+# as typed: 34 מינח ומדה (p. 275; see the doubt line)
+# as typed: 35 הוא יסוד כל המספר ויסודו (p. 275; see the doubt line)
+# as typed: 35 פעולת המחשבות השכלית (p. 275)
+# as typed: 36 במחשבה בנקודה ובעגולה, שהיא כמו כן (p. 276, the same punctuation)
+# as typed: 36 היא המשולש, והיא הכלול (p. 276, clear)
+# row 31: the print begins a new paragraph at "(פרשות שמות) ודע כי האחד" (p. 274, after "האחדי והמנין."); the typed row runs on. The report has no kind of line for this.
+# row 32, start: typed as a row that goes on; the print runs on there too, as at all the other "+" rows.
+# english: no row needs a change after the six fixes: rows 30, 31 and 33 already follow the right words. The mark ⚠1 in row 31 ("the unspecified one") can go: the print has לאחד.
+# Note of the edition 36 (p. 272, marked *) in the print): compared word by word, no difference.
+# Read: p. 271 from row 24 to the foot, pp. 272, 273, 274, 275 whole, p. 276 to the end of row 36. Worn type at the foot of p. 275 (rows 35-36), but every word could be read.
+# Count: page 5, fix 6, join 0, doubt 3.

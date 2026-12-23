@@ -1,0 +1,61 @@
+# part 35, rows 21-45 (Gate 17: section 7, the hints of the Torah; section 8, abridgements from Ibn Ezra on Genesis and Exodus).
+# First words of the piece: p. 311, below the middle, the heading ז רמזי סתרי התורה (row 21). P. 311 itself begins in row 18 (תולדת והנה אמר), so its page line belongs to 35-a.
+# Last words (row 45, מי ה' שהוא האלהים): p. 318, at the foot, with a rule under them. Part 36 begins at the top of p. 319.
+page	35	22	את דרכו, שכל חי לא שמר	312
+page	35	25	כונתם רעה בבנין העיר	313	first word after the fix below
+page	35	27	כתבי שם המפורש, ואילו ראה	314
+page	35	30	שהיתה תשובה זו בעיקרה	315
+page	35	36	וזאת היא היבשה	316
+page	35	38	ולא תגעו בו, וגלתה	317
+page	35	43	קדרים (ערבי), גם ככה	318
+fix	35	22	החסירו כח התולדה,	החסירו כח התולדת,	enlarged: the last letter is a clear tav (the dalet looks like a resh)
+fix	35	25	לא היתה כוונתם רעה	לא היתה כונתם רעה	print clear, enlarged: one vav
+fix	35	27	וכל המונה וציור	וכל תמונה וציור	print clear, enlarged: תמונה
+fix	35	27	בלי שום יסוג,	בלי שום יסוד,	print clear, enlarged: יסוד
+fix	35	36	אלהים כח הולדתה	אלהים כח תולדתה	print clear, enlarged: תולדתה
+fix	35	37	וגוף האדם בעולם קטן	וגוף האדם כעולם קטן	enlarged: a round kaf
+fix	35	41	שם ההואר	שם התואר	print clear, enlarged: התואר
+fix	35	44	ואין בכח	ואין ככה	print clear, enlarged: ככה
+fix	35	45	וארר בעבור	וארד בעבור	print clear, enlarged: וארד
+# english: 27: "abridged what he copied, but without any adulteration" follows the guess סיג for יסוג; the print has יסוד, "but without any foundation" (or "basis"). לקצת is so in the print ("copied in part", or read לקצר). The sentence stays hard beside the next clause (all his copyings are genuine): the editor decides the wording.
+# notes: 27:1 goes (the print has תמונה). 27:3 changes: only לקצת is doubtful; its Hebrew words become העתיק לקצת בהעתקותיו, אך בלי שום יסוד, and the readings סיג / זיוף for יסוג go. 44:4 goes (the print has ואין ככה).
+# The English already follows the print in the other fixes (rows 22, 25, 27 תמונה, 36, 37, 41, 44, 45).
+# as typed: 23 החלונות האצורות
+# as typed: 23 שהניח הרוח ... שינוח
+# as typed: 24 שהניעו
+# as typed: 25 היושבי בשמים
+# as typed: 25 טרם וירד (enlarged, spaced letters, clear)
+# as typed: 26 ובמלאכת (באסטרולוגיאה)
+# as typed: 27 ושמאלו (enlarged: a vav at the end)
+# as typed: 27 לקצת (enlarged: a clear tav)
+# as typed: 28 מערבי
+# as typed: 29 בי זה (enlarged: a bet)
+# as typed: 29 להצורה
+# as typed: 29 וכשם שיש מקומות
+# as typed: 29 כפי העליון
+# as typed: 31 מתשובת הנ"ל
+# as typed: 31 מחשבה אחרת להנגיד
+# as typed: 31 והשמימו
+# as typed: 31 לאנוסים
+# as typed: 37 תוציא
+# as typed: 37 נמשלת בחיותה
+# as typed: 39 יפה אמר
+# as typed: 39 כי אמר השכל
+# as typed: 39 ונקראה שלישי בשם הבחינה
+# as typed: 39 סור הקרבן (enlarged: a clear resh)
+# as typed: 39 כי הכל האדם
+# as typed: 43 מאתה
+# as typed: 43 הנעתק מלשון (קאפטיש)
+# as typed: 43 לשונו
+# as typed: 44 כי כפר (enlarged: a kaf)
+# as typed: 44 ישוב דברים
+# as typed: 44 ולא בגוף
+# as typed: 45 ולא יעקב דברו (?)
+# Stray points that the print does not have, to take out by hand: row 22 שהוא הַכח (patah), row 28 רעפלעקְסיאן (sheva).
+# Printer's errors and broken letters that the typed text has put right (left alone): row 22 עומק כונתי (print; typed כונתו); row 23 הסדר יהותך (typed והותך);
+#   row 24 לנקותי (typed לנקותו), ובדקדוקו אימר (typed אומר); row 26 עצת ההכמה (typed החכמה); row 35 הכתיב (typed הכתוב); row 45 בעביר (typed בעבור), ואל תהמה (typed תתמה).
+# Row 43 מוניוס: samekh and final mem are nearly alike in this type (compared enlarged with מענעס and חמס beside it); left as typed.
+# Paragraphs: the breaks of the print are those of the typed rows; the + rows run on in the print. No join, no break.
+# No notes of the edition in these rows.
+# Pages read: 311 (from the heading of row 21), 312-318, every line. No page or row that could not be read; one broken word on p. 315 (row 31 המועתקת, its mem is gone).
+# Count: 7 page, 9 fix, 0 join, 0 doubt.

@@ -1,0 +1,60 @@
+# part 40 (letters 1 and 2), rows 34-56, against the print (Warsaw 1894)
+# row 34 "מכתב א אגרת התנצלות" is the head of p. 375; row 56 ends in the middle of p. 381 ("לתשובת שאלתך וכו'"), above "מכתב ג".
+page	40	34	מכתב א: אגרת התנצלות לחכם	375
+page	40	37	הגוזמא וההפלגה, והמליצה תשים שפלים	376
+page	40	40	ובחבורים המעטים שחבר מפליאים	377
+page	40	43	החריפים מבלבלים את מוחם	378
+page	40	49	שאלני אדם בצורות השכל	379
+page	40	52	ובמורכב משתי הצורות, היא	380
+page	40	55	בלעדה להשגה שכליית. –	381
+fix	40	35	כליותי בי אשא	כליותי כי אשא	enlarged: a clear כ
+fix	40	36	הענין באשר הוא	הענין כאשר הוא	enlarged: a clear כ
+fix	40	36	ב"א על העסקים	כ"א על העסקים	enlarged
+fix	40	36	עמל בהורה ובמצות	עמל בתורה ובמצות	enlarged
+fix	40	38	עשה ואת אפוא	עשה זאת אפוא	enlarged
+fix	40	38	אומר לההנצלותי	אומר להתנצלותי	enlarged
+fix	40	39	עוזנו גר ישראל	עוזנו נר ישראל	enlarged: a clear נ; note 39:1 can go
+fix	40	47	לפי חכמה ההנדסה	לפי חכמת ההנדסה	enlarged
+fix	40	47	געגענשטאָנדע	געגענשטאֶנדע	enlarged: three dots under the א (Gegenstände); the English has it right
+fix	40	56	קויזאַלִיטאֶט	קויזאַליטאֶט	enlarged: no point under the ל
+fix	40	56	גבעה המורה	גבעת המורה	enlarged
+fix	40	56	שרק אחרות כזו	שרק אחדות כזו	enlarged: ד; note 56:1 can go
+# english: no change of the English text: every fix has the word that the translation already follows.
+# Notes 39:1 and 56:1 say "the text has גר / אחרות": the print has נר and אחדות, so both notes and their ⚠ marks can go.
+# Printer's errors or damaged letters that the typed text has put right (left as typed), all seen enlarged:
+#   35 נתן: the print looks like נהן; 37 "כי שכר לא יהיה": the print has בי; 40 "בשבח חכמינו": the print has בשבת;
+#   40 וביחוד: the print has וכיחוד; 47 "ציור הזמן": the print has ציוד. 40 הנאמנה: letters fell out in the print (דנ מנה).
+# Stops: 35 the print has no full stop after מתחסדים ("מתחסדים בק"ק ל.."), so the stop goes, by hand;
+#   49 the print has a stop inside "דבקות כדברים. האלה אומר"; it belongs before כדברים, and the typed row has no stop there.
+# as typed: 36 מהמלינים
+# as typed: 36 בשתי מהם (enlarged; note 36:1 stays)
+# as typed: 36 מצאוני עוני
+# as typed: 36 דלים ורזים
+# as typed: 38 עם שונים (enlarged; note 38:1 stays)
+# as typed: 39 שרש השכל והמדע; העיקר (the semicolon is in the print)
+# quotation marks, rows 35, 39, 40: in the print 35 opens before הנה אתנו and closes after אל ידך; 39 opens before אמנם אחי and closes after להו יקרא;
+#   40 only a closing mark, after לנו אבותינו, with no opening mark.
+# as typed: 40 התרתרים (enlarged; note 40:1 stays)
+# as typed: 40 דווים
+# as typed: 40 שחבר
+# as typed: 41 דפקרי בעיקר (enlarged; note 41:1 stays)
+# as typed: 47 רעדוקציאָן (enlarged: a clear ר; note 47:1 stays)
+# as typed: 47 ובמקום ציור, no בלי before it (note 47:2 stays; the print has ציוד, see above)
+# as typed: 49 לאבן רש"ד
+# as typed: 49 אחי אחרת לבוא (enlarged)
+# as typed: 50 ולכה איפוא מה אעשה בני
+# as typed: 50 מחיתו
+# as typed: 50 ולגוי (enlarged; note 50:1 stays)
+# as typed: 51 אשר לא כדת המוסר, אלא שבזה
+# as typed: 52 מעיר ע"ז (enlarged: ר; note 52:1 stays)
+# as typed: 52 ולו פעולת ההשכלה
+# as typed: 52 ההרגלות, ההרגלה (enlarged: ל; also row 55; note 52:2 stays)
+# as typed: 52 יקח השכל נשואיו (enlarged)
+# as typed: 54 קטן עם העדר (enlarged; note 54:1 stays)
+# as typed: 54 הרגשותיהם
+# as typed: 54 בצורנו (enlarged; note 54:2 stays)
+# as typed: 55 ותאר משיג אותו (enlarged)
+# as typed: 56 לאותו ענין (note 56:2 stays)
+# The rows call no notes of the edition. Paragraphs agree with the print: no join and no break.
+# Pages read: 375-381 (381 to the end of row 56). No row or page was unreadable.
+# Count: page 7, fix 12, join 0, doubt 0

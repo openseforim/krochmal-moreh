@@ -1,0 +1,42 @@
+# part 34, rows 1-13 (Gate 17, section 4). Part 34 begins on p. 295, below the middle, as a new paragraph: "מתנגד לזה במוחלט, הוא המוסכם".
+# The last words of the piece, "והשפל נבראו באמצעותן" (row 13), are on p. 300, a little above the middle; row 14 ("וכונת החכם על הויות השכליות") runs on in the same line.
+page	34	1	משנת חסידים כלל. גם נקל	296
+page	34	4	ותכלית. וכבר שב **גם** זה	297
+page	34	7	מיוחדים, נתהוה הכל, והנה	298
+page	34	9	הנזכרים בזה. – ופירש ואהיה	299
+page	34	12	לדבריו, שאם נאמר, שהרבה	300
+fix	34	2	ובדבר עבדיו הנביאים	ובדברי עבדיו הנביאים	p. 296, end of the line, clear י after the ר (enlarged)
+fix	34	2	כי אם מוכן וידוע	כי אם מובן וידוע	p. 296, clear ב (enlarged)
+fix	34	5	וכל שמותיהם באלהות	וכל שטותיהם באלהות	p. 297, clear ט (enlarged)
+fix	34	6	ראשית **כוונתו** בבריאה	ראשית **כונתו** בבריאה	p. 297, spaced type, one ו only (enlarged); spelling
+fix	34	7	היא השנת מציאות	היא השגת מציאות	p. 298, clear ג (enlarged)
+fix	34	8	השכלי הבכ"ת ובלתי	השכלי הבב"ת ובלתי	p. 298, two ב (enlarged)
+doubt	34	4	ובו תדבק, הדבק	ובו הדבק, הדבק	p. 297: the print clearly has הדבק twice (enlarged: the first letter is ה, not ת). Perhaps a printer's error that the typed text has put right (the verse has ובו תדבקון), so not given as a fix
+doubt	34	2	ולעיון במה. שגילו	ולעיון במה שגילו	p. 296: there is no full stop in the print; only punctuation, but it cuts the sentence
+doubt	34	3	“על. שלשה דברים”	“על שלשה דברים”	p. 296: there is no full stop in the print
+# english: 2: "and in the word of His servants the prophets" should be "and in the words of His servants the prophets"
+# english: 2: "but something prepared and known in the heart" should be "but something understood and known in the heart"
+# english: 5: the English ("their systems") is right already; the note 5:1 in data/en/part-34.notes.json (and its mark) is no longer needed, because the print has שטותיהם
+# english: 7 and 8: the English ("the apprehension of the existence", "infinite") is right already
+# as typed: 4 אלהים הכין דרכה (p. 297, clear כ, enlarged)
+# as typed: 4 אם תדרשהו (p. 297, clear)
+# as typed: 4 המתנגדים הנזכר ונודע (p. 297, clear)
+# as typed: 4 כפי מה שהרמזנו בקודם (p. 296, clear)
+# as typed: 5 (ג' ב') (p. 297)
+# as typed: 6 וכן הוא גבולות ההויות (p. 297, clear)
+# as typed: 8 the quotation ולפי שהדעת ... אמצא has no closing mark in the print either (p. 298)
+# as typed: 9 זינגליכע (p. 298, clear)
+# as typed: 10 כח יש מבלי מה (p. 299, clear, words divided so)
+# as typed: 10 the parenthesis (וכבר יצאנו ... ותאר), והוא השכלת עצמותו הבב"ת, נהיה המוגבל (p. 299, in this order)
+# as typed: 11 מאחרים הזכורים לו (p. 299, clear)
+# as typed: 11 מזה הסוד (p. 299, spaced type, clear, no י)
+# as typed: 11 להוציאם ומפשוטן (p. 299, clear)
+# as typed: 11 ההויות השכלית (p. 299, clear)
+# as typed: 11 שכלי תוריי (p. 299, clear)
+# as typed: 12 קודמים במעלות המציאות העולם (p. 300, clear)
+# as typed: 13 בדעת האלהות אלהים ואמתתו (p. 300, clear)
+# Printer's errors or worn type that the typed text has put right, no finding: 13 והורם for והורס (p. 300, clear ם); 13 סור אחר for סוד אחר (p. 300);
+#   5 הקישי for הקושי (p. 297), 11 והחדיש for והחדוש (p. 299), 13 מביאר for מבואר (p. 300): a short ו that looks like י.
+# Notes of the edition: no note is called in rows 1-13, and there is none at the foot of pp. 295-299 (p. 300: only the upper part was read).
+# Read: p. 295 (from the beginning of the part), 296, 297, 298, 299 whole, p. 300 to the end of row 13. No place was unreadable.
+# Count: page 5, fix 6, join 0, doubt 3.

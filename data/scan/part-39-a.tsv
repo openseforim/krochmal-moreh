@@ -1,0 +1,50 @@
+# part 39, rows 1-29 (Gate 17). Row 1 ("(קג) ברכי נפשי") begins in the middle of p. 352 (a new paragraph, strip 4). Row 29 ends on p. 358, line 11 ("כי יצר לב האדם רע").
+page	39	2	לשומרי מצותיו, מיראה, וככה	353	
+page	39	7	(קיג) ממזרח, ככה אורך הישוב	354	
+page	39	13	זהו הרקיע, שהוא שמי הארץ	355	
+page	39	16	קטנה, והוא מגזרת יגלום	356	
+page	39	24	קרובים אל הארץ, ואח"כ הזכיר	357	
+page	39	28	בעבור היות הארץ באמצע	358	
+fix	39	9	זאת המלה בדרך	זאת המלה כדרך	p. 354, clear כ, seen enlarged
+fix	39	24	וכן לכל אחר חק	וכן לכל אחד חק	p. 357, clear ד, seen enlarged
+fix	39	26	אותו, בענין והוכח	אותו, כענין והוכח	p. 357, clear כ, seen enlarged
+fix	39	26	מעשה, באב החומל	מעשה, כאב החומל	p. 357, clear כ, seen enlarged
+fix	39	27	למען הצדק	למען תצדק	p. 357, clear ת, seen enlarged; Job 40:8
+fix	39	27	רב סעריה	רב סעדיה	p. 357, clear ד, seen enlarged
+fix	39	28	גם הלבנה מפאת	גם קדרות הלבנה מפאת	p. 358, end of line 1: the word קדרות is missing in the typed text; so also Ibn Ezra
+fix	39	29	ואון, בענין הן	ואון, כענין הן	p. 358, clear כ, seen enlarged
+# english: 24: "and so each other one has an eternal statute" follows לכל אחר; the print has לכל אחד: "and so each one has an eternal statute".
+# english: 28: "[the darkening of] the moon too": the print has קדרות, so the square brackets go ("the darkening of the moon too"), and note 28:1 can go.
+# The English follows the print already in rows 9 ("in the manner of"), 26 ("as in", "like the father"), 27 ("that you may be justified", "Saadia") and 29 ("as in").
+# Words of the list doubts-29-41.md that the print has as typed:
+# as typed: 2 ובעבור שהזכיר הדרים בו
+# as typed: 2 האהובים (clear, seen enlarged; no ו after the א)
+# as typed: 8 (קטז) (the last letter has the same form as the ז of קמז and קז, seen enlarged; the verses are Ps 115)
+# as typed: 9 עד לבבי (clear ד, seen enlarged)
+# as typed: 9 על כן לא אבוש
+# as typed: 9 הם מהעין על כל נפש
+# as typed: 12 המחל, הסמך הדבר אליו
+# as typed: 12 ושמע ורוח (clear ו, seen enlarged)
+# as typed: 13 לעושה נפלאות, מעין
+# as typed: 14 וזה הוא ואודה את שמך
+# as typed: 15 ועל הגוף להמיש (clear ע, seen enlarged)
+# as typed: 16 תיסרני (seen enlarged)
+# as typed: 16 והיא ידעה (seen enlarged)
+# as typed: 16 הזוקן
+# as typed: 20 הוא תהלתך אלהי צורי (no mark between the words)
+# as typed: 23 ואנה (seen enlarged)
+# as typed: 24 האחר העולם העליון (the ר is worn, but its right corner is that of a ר; seen enlarged. The sense needs האחד)
+# as typed: 24 כדור הלבנה, כדור האש
+# as typed: 24 החזוק אחד מהם (clear ז and ו, seen enlarged)
+# as typed: 26 הרופה (clear ה, seen enlarged)
+# as typed: 26 תגרת מעשה (both times)
+# as typed: 29 לא יכלה אזי (no נ, seen enlarged)
+# Printer's errors and worn letters that the typed text has right (no fix):
+# row 5, p. 353: typed פקודי הלב; the print has פקורי (round ר, seen enlarged).
+# row 8, p. 354: typed כמו ביום; the print has כמי (short last letter, seen enlarged).
+# row 15, p. 355: typed אל תצורם; the print has תצירם (short י, seen enlarged; Deut 2:19).
+# row 24, p. 356: typed "לאמר:"; the print has two points side by side on the line (a fallen colon).
+# Paragraphs: rows 2, 16, 17 and 27 run on in the print as typed (+). All other rows begin a new paragraph in the print; row 25 is a heading. No join, no break missing.
+# No note of the edition is called in rows 1-29.
+# Read: pp. 352 (from the middle) to 358 (line 11), every line. p. 351 was looked at to find the beginning. No row or page that could not be read.
+# Count: page 6, fix 8, join 0, doubt 0.

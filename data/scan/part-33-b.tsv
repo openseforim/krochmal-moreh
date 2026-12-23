@@ -1,0 +1,62 @@
+# part 33 (Gate 17), rows 15-26, against the print (Warsaw 1894)
+# Row 15 begins in the middle of p. 291 ("ועל הפסוק (ישעיה נ"ז י"ט)"); p. 291 itself begins inside row 13 (piece 33-a). Row 26 ends on p. 295 ("וראוי להגיע עדיה."); part 34 follows there ("מתנגד לזה במוחלט").
+page	33	16	מעלותיו, שהוא יתעלה בהן להגיע	292
+page	33	18	המעלה והמטה**, והוא הסוגר את	293
+page	33	21	יכלל מדענו ההוויות בלתי בעלות	294
+page	33	24	השרשים או המוסדים. הארץ בנקודה	295
+fix	33	15	וכלל הכל כל זולתו	וכלל הכל וכל זולתו	p. 291, the ו begins the line, clear
+fix	33	15	“וסמוך שם”	“וסמוך לשם”	p. 291
+fix	33	16	כי אם החל ממעל	כי אם תחל ממעל	p. 291, clear ת
+fix	33	16	ואם ממטה הנה **עשירי**	ואם ממטה הנה **העשירי**	p. 291, spaced type
+fix	33	16	כי אחד איננו חשבון	כי אחד איננו בחשבון	p. 291
+fix	33	16	ראש למחברת שנית	ראש למחברת השנית	p. 291
+fix	33	16	בקדש הרוחני פשוט	בקדש הרוחני הפשוט	p. 291
+fix	33	16	הוצרכו לשים עשרה	הוצרכו לשום עשרה	p. 292, end of the line at the gutter; the ו is clear when enlarged
+fix	33	17	והנה, האורך הטופס	והנה יהי האורך הטופס	p. 292, end of the line at the gutter: והנה יה is clear, the last letter is lost in the gutter; יהי as in row 18, הנה יהי האורך
+fix	33	17	המושך כחו וכח הגבלתו	המושך כחו וצורת הגבלתו	p. 292, end of the line at the gutter: וצור is clear, the left edge of the ת is cut
+fix	33	17	ונקודתו השניה הוא	ונקודתו השנית הוא	p. 292, ת when enlarged
+fix	33	19	ולשטח ולנוף	ולשטח ולגוף	p. 293
+fix	33	19	“הנה האחד אין לו	“והנה האחד אין לו	p. 293
+fix	33	20	גלגל המולות	גלגל המזלות	p. 293
+fix	33	21	לאין קץ, ולא יכללו	לאין קץ, ולא יוכללו	p. 294, end of the line; the ו is clear, the final ו is faint
+fix	33	21	הדבור קרוש קדוש	הדבור קדוש קדוש	p. 294
+fix	33	21	על ארעא עובר גבורתה	על ארעא עובד גבורתה	p. 294, clear ד
+fix	33	22	הקצר לפ' שמות	הקצר לס' שמות	p. 294, clear ס (= לספר)
+fix	33	22	השכלי והארח בעצמו	השכלי והארת בעצמו	p. 294, clear ת
+fix	33	23	ולפי המחוה המורגש	ולפי המחזה המורגש	p. 294, clear ז
+fix	33	23	יתחיל עולם השינוי	יתחיל סולם השינוי	p. 294, end of the line; a closed ס when enlarged, not ע (compare עולם in the same column)
+fix	33	24	אצלו ארבעת השרשים	אצלו ארבעה השרשים	p. 294, last word of the page; the left leg of the ה stands free when enlarged
+fix	33	26	על איזה הכנה והבטה	על איזה הבנה והבטה	p. 295, clear ב
+fix	33	17	היינו ככח מילוי	היינו בכח מילוי	editor: the base goes out to the right of the stem (agent, 10 times enlarged); the sense needs it
+doubt	33	19	כמו שנברא להלן	כמו שנברא להלן	p. 293: the print has שנברא, as typed, clear; the sense needs שנבאר (a printer's error). The English has "as we shall explain" already
+# english: 15: now "and the totality of the all, everything other than Him, will be called His portion"; the print has וכלל הכל וכל זולתו: "and the totality of the all, and everything other than it, will be called its portion" (or, with a full stop before: "is called tenth and holy and the totality of the all; and everything other than it ...").
+# english: 16: now "one is not a number"; the print has בחשבון: "one is not in the count (is not counted)".
+# english: 16: now "if one begins from above"; the print has תחל: "if you begin from above" (small).
+# english: 17: now "draws its power and the power of its determination"; the print has וצורת הגבלתו: "draws its power and the form of its determination".
+# english: 17: only if the doubt is accepted: now "that is, a power of filling only"; בכח מילוי בלבד would be "that is, a filling in potentiality only".
+# english: 22: now "(the short commentary, on the portion Shemot)"; the print has לס' שמות: "(the short commentary, on the book of Exodus)". So Krochmal's reference to Exod 23:20 is right; look at the remark on it in the doubts list and in the notes.
+# english: 22: note 3 on והארח: the print has והארת בעצמו; the English "and its illumination in itself" can stay, the note can go or change.
+# english: 23: now "does the world of change and exchange begin"; the print has סולם: "does the ladder of change and exchange begin".
+# english: 23: now "according to the image that is felt"; the print has המחזה: "the sight (spectacle) that is felt" (small).
+# english: 26: now "some intellectual readiness and beholding"; the print has הבנה: "some intellectual understanding and beholding".
+# english: the other fixes need no change.
+# Words of doubts-29-41.md, rows 15-26, that the print has as typed:
+# as typed: 16 לא"א
+# as typed: 16 ומונחת במרכז (the ת is cut at the gutter; no subject in the print)
+# as typed: 18 האויר (clear)
+# as typed: 19 שנברא (see the doubt line)
+# as typed: 19 והמצויין
+# as typed: 20 גם הגופות בגופות (clear ב, spaced type)
+# as typed: 21 הגופות כגופות (clear כ, no negative)
+# as typed: 21 “וזה העולם יקרא היכל הקדש (no closing quotation mark)
+# as typed: 22 יקרא שמי השמים ושם כסא הכבוד” (the print has the quotation mark after הכבוד, and an opening mark before כונתו)
+# as typed: 22 ובמ"א
+# as typed: 22 ד"מ בעבור היות השמים
+# as typed: 22 הגבלות השכל בלתי תכלית
+# as typed: 24 המוסדים
+# as typed: 26 ומל ה' ... את לבבך” (closing mark only)
+# as typed: 26 השכל וידוע אותי
+# Left as typed: 16 הקרובה: the ב is broken in the print and looks like נ.
+# No join lines and no break lines: the paragraphs of rows 15-26 are as in the print.
+# Pages read: 291 (from row 15) to 295 (to the end of row 26), all strips; the inner margins of pp. 292 and 294 (pressed by the fold) also enlarged. All rows could be read.
+# Count: page 4, fix 23, join 0, doubt 2.

@@ -1,0 +1,46 @@
+# part 33 (Gate 17), rows 1-14, against the print (Warsaw 1894)
+# part 33 begins near the foot of p. 286 (new paragraph "בשטה האחרת לשמות פסוק"), not on p. 285. Row 14 ends on p. 291 ("ובעל מלאכת חרש הוא העושם לבד"); row 15 runs on in the same line.
+page	33	1	הבלתי עומדת בעצמה, כ"א תהי	287	
+page	33	5	לפי שהאור יש בעל שנים	288	
+page	33	8	היה שם, אלא הקב"ה ברא	289	
+page	33	11	שבלשון הגשמי, הונחו על	290	
+page	33	13	הבאה להם מאת כח השם	291	
+fix	33	1	לו עור צורה	לו עוד צורה	ד/ר
+fix	33	1	השגת השגים מוכרח	השגת השנים מוכרח	נ/ג
+fix	33	2	לא במחשבות האדם	לא כמחשבות האדם	כ/ב; clear when enlarged
+fix	33	5	אין שליש זה	אין של יש זה	spaced letters; the gap between של and יש is that of two words
+fix	33	6	מדבר אחד ועשות	מדבר אחר ועשות	ד/ר; clear when enlarged
+fix	33	6	ורימה ברא	ודימה ברא	ד/ר; clear when enlarged
+fix	33	10	ומהות. ! = והנה	ומהות. והנה	the print has no signs here
+fix	33	14	ולעניין עשייה	ולענין עשייה	one yod in the print
+fix	33	14	ובזה הבין סוד	ובזה תבין סוד	ה/ת
+fix	33	14	והעשיייה	והעשייה	two yods in the print
+# english: no change is needed for the ten fixes; the English already follows the print's words (row 2 "as the thoughts of finite man", row 5 "the nothing of this something", row 6 "from another thing", "he likened", row 14 "with this understand").
+# The marker of row 5 (⚠5:1) can go: the print has "של יש זה".
+# Words of doubts-29-41.md, rows 1-14, that the print has as typed:
+# as typed: 2 אולם הכחני לבד, ולא יתפש במחשבה ולא יקרא יש (the doubled line is in the print)
+# as typed: 2 no closing quotation mark after לבדו
+# as typed: 6 בחרבותיו
+# as typed: 7 מיד בתחלת הראות
+# as typed: 8 שלא יתהוה דבר ... ולדעתנו (the print closes the quotation after ממינו)
+# as typed: 8 ומכת הנמנעות
+# as typed: 9 אל דעת המקובלים ... ואל דבר ר' אליעזר
+# as typed: 10 שתגבילנו
+# as typed: 11 ההתוכי (enlarged: a clear הה; the sense needs החתוכי, a printer's error)
+# as typed: 12 ולכבודו
+# as typed: 12 מחשבות שכליות יש בלבד
+# as typed: 12 כבר פירשתי (no opening quotation mark)
+# as typed: 12 כי אם כח עצמו
+# as typed: 12 לדעת אנשי התושיה
+# as typed: 13 מסיר כח אחד (enlarged: a clear ד)
+# as typed: 13 ועד דברה תורה (the opening quotation mark is in the print; none closes it)
+# as typed: 13 מן האין העצמות
+# as typed: 13 חתוך קצונים
+# as typed: 13 הכח הנפשיי הבאה
+# as typed: 14 הברותיה (enlarged: a clear ה; the sense needs חברותיה, a printer's error)
+# as typed: 14 ובשכלו התכליתית
+# Broken letters in the print that the typed text has right: p. 288 row 7 "יצידה" (typed יצירה).
+# Paragraphs: the rows with + run on in the print as typed; rows 1, 3, 4, 5, 12 and 14 begin a new paragraph in the print. No join, no missing break.
+# Notes of the edition: none is called in rows 1-14, and none stands on pp. 286-291.
+# Pages read: 285 (to find the start), 286 (from the last paragraph), 287, 288, 289, 290, 291 (to the end of row 14). All read well.
+# Counts: page 5, fix 10, join 0, doubt 0.
