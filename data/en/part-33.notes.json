@@ -1,7 +1,7 @@
 {
  "1:1": {
   "he": "בשטה האחרת לשמות",
-  "note": "שטה is here Ibn Ezra's other version (recension) of the commentary, not his system; so too in row 12 (\"in his other version, on Genesis\")."
+  "note": "שטה is here Ibn Ezra's other version (recension) of the commentary, not his system: the quotation stands in the short commentary on Exod 3:13. So too in row 12 (\"in his other version, on Genesis\")."
  },
  "2:1": {
   "he": "ולא יתפש במחשבה, ולא יקרא יש אולם הכחני לבד, ולא יתפש במחשבה ולא יקרא יש",
@@ -13,11 +13,7 @@
  },
  "7:1": {
   "he": "המקובל והמפרש הגדול לספר יצירה",
-  "note": "Krochmal does not name him; probably the commentary printed under the name of the Ra'avad (Abraham ben David), which is ascribed to Joseph ben Shalom Ashkenazi."
- },
- "8:1": {
-  "he": "אלא מין ממינו”. ולדעתנו ולתורתנו הקדושה",
-  "note": "The text closes the quotation here. What follows, as far as \"the existence of this world\", is perhaps still the commentator's, since it explains God's answer to Job, his subject."
+  "note": "Krochmal does not name him. The words stand in the introduction of the commentary printed under the name of the Ra'avad (Abraham ben David), which is ascribed to Joseph ben Shalom Ashkenazi."
  },
  "9:1": {
   "he": "ושמוהו בכליהם אל דעת המקובלים באצילות, ואל דבר ר' אליעזר",
@@ -30,6 +26,10 @@
  "12:1": {
   "he": "מחשבות שכליות יש בלבד",
   "note": "יש stands loosely in the sentence; read as: they are something that is only as thoughts of the intellect. A word may be missing."
+ },
+ "12:2": {
+  "he": "לדעת אנשי התושיה, כי הקו איננו גוף",
+  "note": "Ibn Ezra's commentary on Isa 40:28 (Sefaria) has ועל דעת אנשי תושיה, \"and in the opinion of the people of *tushiyah*\"; so their opinion is that the line is not a body, and the translation follows this."
  },
  "13:1": {
   "he": "מסיר כח אחד",
@@ -47,6 +47,10 @@
   "he": "ובשכלו התכליתית בעל החכמה",
   "note": "The construction is loose, and the adjective does not agree with its noun; התכליתית is taken as \"finite\"."
  },
+ "15:1": {
+  "he": "ומלת ניב כמו פרי תנובות שדי",
+  "note": "Ibn Ezra's commentary on Isa 57:19 (Sefaria) has כמו פרי. כמו תנובות שדי, \"like 'fruit', as in 'the produce of the field'\"; a second כמו seems to have dropped out, and the translation follows this."
+ },
  "16:1": {
   "he": "לשים עשרה לא\"א",
   "note": "The text has לא\"א; read as לא א', \"not one\". The quotation is shortened by Krochmal, and it is not certain what precedes it."
@@ -57,15 +61,15 @@
  },
  "20:1": {
   "he": "גם הגופות בגופות",
-  "note": "In the next row Krochmal quotes the same words as כי הגופות כגופות, and explains that these bodies are not like the lower ones. The quotation of Ibn Ezra may have been \"the bodies are not as [other] bodies\"."
+  "note": "The text has בגופות (\"in bodies\"); Ibn Ezra's commentary on Dan 11:1 (Sefaria) has גם הגופות כגופות, \"as bodies\", and so Krochmal quotes the words in the next row."
  },
  "21:1": {
   "he": "כי הגופות כגופות",
-  "note": "Krochmal's explanation requires \"the bodies are not as [our] bodies\"; a negative seems to be missing. The row before has בגופות."
+  "note": "Ibn Ezra's commentary on Dan 11:1 (Sefaria) has גם הגופות כגופות, \"also the bodies are as bodies\", without a negative. That these bodies are not equal to the lower ones is Krochmal's explanation."
  },
  "22:1": {
   "he": "יקרא שמי השמים ושם כסא הכבוד",
-  "note": "The text calls the uppermost part of the lower world too \"the heaven of heavens\". The argument, and row 24, require that it be called simply \"heavens\"; read so, and \"and the throne of Glory is there\" is taken as the next words of the quotation."
+  "note": "The text calls the uppermost part of the lower world too \"the heaven of heavens\". The argument, and row 24, require that it be called simply \"heavens\"; read so. Ibn Ezra's commentary on Dan 11:1 (Sefaria) has \"and they are the heaven of heavens, and the throne of Glory is there, and there are Michael and Gabriel\"; the words between are Krochmal's."
  },
  "22:2": {
   "he": "ושמי השמים (בשבעה גלגלי הנבוכה), עם כסא הכבוד (היומי) עשרה",
