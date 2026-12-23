@@ -175,41 +175,44 @@ scan decides.
 | 21 | נופלים תחת שהוא צורת המשתנה | תחת הזמן שהוא | dropped word; ⚠ |
 | 21 | של ארבע זחצי השם | וחצי השם | ⚠ |
 | 21 | ערוך והוגבל ביחוד ופרט ערך והגבלה ידועה | בערך? | read as "in a certain relation and limitation"; no ⚠ |
-| 22 | והארץ כבגד תכלה | תבלה | Isa 51:6; translated by the verse; no ⚠ |
+| 22 | והארץ כבגד תכלה | תבלה | Isa 51:6; translated by the verse; no ⚠; settled: Ibn Ezra (Sefaria) has תבלה |
 | 23 | לא עצמיות המוחשות. והחוק המושכל | no full stop | false break; ⚠ |
 | 24 | גוף ונשמה שנמצא בפי הכל | as it stands | "as the phrase goes in everyone's mouth"; no ⚠ |
 | 25 | תורה המלה נעלה | תורה "points to" (or מורה) | the sense is the same |
 | 28 | שממצטייר יוכר | שמהצטיירם? שמצטייר ויוכר? | ⚠ |
-| 29 | והוא סבת שניהם. פלוסופיאה | closing quotation mark missing after שניהם | ⚠ |
+| 29 | והוא סבת שניהם. פלוסופיאה | closing quotation mark missing after שניהם | ⚠; settled: the words of Ibn Ezra (Sefaria) end here; ⚠ removed |
 | 30 | ולא במחשב חשבון | במחשבת | no ⚠ |
 | 30 | לאחרי ראשון | לאחדי ראשון | certain; no ⚠ |
-| 31 | "האחד הראשון הסתמיי" in quotation marks | Krochmal's gloss, not Ibn Ezra's words | marks left out in the English |
+| 31 | "האחד הראשון הסתמיי" in quotation marks | Krochmal's gloss, not Ibn Ezra's words | marks left out in the English; settled: not in Ibn Ezra (Sefaria) |
 | 31 | לאחר הסתמיי | לאחד | ⚠ |
-| 31 | ודע כי האחר סוד כל המספר | האחד | certain; no ⚠ |
+| 31 | ודע כי האחר סוד כל המספר | האחד | certain; no ⚠; settled: Ibn Ezra (Sefaria) has האחד |
 | 32 | הפעולה השכלית הנזכר – מקביל | הנזכרת; new sentence at מקביל | no ⚠ |
 | 32 | פליאות האחדות | פליאת? (part 32 has פליאת האחדות) | translated "the wonder of unity" |
 | 34 | מינח ומדה | מונח | ⚠ |
-| 35 | האחד הוא יסוד כל המספר ויסודו | סוד כל המספר ויסודו | ⚠ |
+| 35 | האחד הוא יסוד כל המספר ויסודו | סוד כל המספר ויסודו | ⚠; supported: Ibn Ezra (Sefaria) on Exod 3:15 has סוד כל המספר ויסודו; ⚠ kept |
 | 35 | פעולת המחשבות השכלית | המחשבה | no ⚠ |
 | 36 | במחשבה בנקודה ובעגולה, שהיא כמו כן | division of the sentence unclear | ⚠ |
 | 36 | היא המשולש, והיא הכלול | והוא הכלול | no ⚠ |
 ### References to check
 | Row | Words | Reference (given or thought of) | Remark |
 |---|---|---|---|
-| 14 | אבן הראשה | cf. Zech 4:7 | given |
-| 21 | המציאות מקרה קרה לנמצא | Guide I, 57 | given from memory |
-| 21 | טוב לאדם שלא נברא | cf. Eruvin 13b | the Gemara has נוח לו לאדם |
-| 21 | אף שמח לבי ויגל כבודי | Ps 16:9 | the verse has לכן שמח |
-| 21 | וכל זה העולם כבוד וכלו עומד | Ibn Ezra on Exod 3:15? | not given |
-| 22 | דמו המינים … לצל עץ על מים רצים | Ibn Ezra on Exod 3:15 (as Krochmal gives) | not compared |
-| 22 | העמידם חק ולא יעבור | cf. Ps 148:6 | given |
-| 23 | כמו שזכר הרב באגרת | Letter to Samuel ibn Tibbon | given in brackets, from memory |
-| 25 | דע כי שבע מעלות הוא העין | Ibn Ezra, short commentary on Exodus, Mishpatim (by the edition's note) | not compared |
-| 30 | ולפני אחד מה אתה סופר | Sefer Yetzirah 1:7 | numbering differs between editions |
-| 31, 32, 33 | ודע כי האחד סוד כל המספר; כל המספרים הם תשעה | Ibn Ezra on Exod 3:15 | Krochmal gives the portion only |
-| 33 | עשר ספירות בלימה; במספר עשר אצבעות | Sefer Yetzirah 1:2, 1:3 | numbering differs between editions |
-| 34 | כי המרובע כאחד | Ibn Ezra, place not known | not given |
-| 35 | וזה השם הנכבד הוא האחד | Ibn Ezra on Exod 33:21 (portion of Tissa) | given from memory |
+| 14 | אבן הראשה | cf. Zech 4:7 | given; an allusion; not checked further |
+| 21 | המציאות מקרה קרה לנמצא | Guide I, 57 | given from memory; checked on Sefaria: right |
+| 21 | טוב לאדם שלא נברא | cf. Eruvin 13b | the Gemara has נוח לו לאדם; checked on Sefaria: right (נוח לו) |
+| 21 | אף שמח לבי ויגל כבודי | Ps 16:9 | the verse has לכן שמח; checked: Ibn Ezra (Sefaria) cites the three verses so on Gen 49:6 |
+| 21 | וכל זה העולם כבוד וכלו עומד | Ibn Ezra on Exod 3:15? | not given; checked on Sefaria: Exod 3:15; reference added |
+| 22 | דמו המינים … לצל עץ על מים רצים | Ibn Ezra on Exod 3:15 (as Krochmal gives) | not compared; checked on Sefaria: right; Ibn Ezra adds שהם שמורין |
+| 22 | העמידם חק ולא יעבור | cf. Ps 148:6 | given; checked on Sefaria: right (on Ps 102:26) |
+| 23 | כמו שזכר הרב באגרת | Letter to Samuel ibn Tibbon | given in brackets, from memory; not checked: the letter was not looked for on Sefaria |
+| 25 | דע כי שבע מעלות הוא העין | Ibn Ezra, short commentary on Exodus, Mishpatim (by the edition's note) | not compared; checked on Sefaria: right (short commentary on Exod 23:21); reference added |
+| 30 | ולפני אחד מה אתה סופר | Sefer Yetzirah 1:7 | numbering differs between editions; checked on Sefaria: right |
+| 31, 32, 33 | ודע כי האחד סוד כל המספר; כל המספרים הם תשעה | Ibn Ezra on Exod 3:15 | Krochmal gives the portion only; checked on Sefaria: right |
+| 33 | עשר ספירות בלימה; במספר עשר אצבעות | Sefer Yetzirah 1:2, 1:3 | numbering differs between editions; checked on Sefaria: right; Ibn Ezra has בלי מה and כמספר עשר אצבעות; "of nothingness" corrected to "without what" |
+| 34 | כי המרובע כאחד | Ibn Ezra, place not known | not given; found on Sefaria: short commentary on Exod 3:13; reference added |
+| 35 | וזה השם הנכבד הוא האחד | Ibn Ezra on Exod 33:21 (portion of Tissa) | given from memory; checked on Sefaria: right |
+| 21 | ואחר כבוד תקחני | Ps 73:24 | Ibn Ezra (Sefaria) (second explanation): ואני כבוד כאחד המלאכים; "O Glory" corrected to "as Glory" |
+| 22 | הכללים שמורים והפרטים אובדים | Ibn Ezra on Ps 104:30 (also 102:26) | found on Sefaria; reference added |
+| 29 | האחד שהוא טרם החשבון | Ibn Ezra on Dan 10:21 (as Krochmal gives) | found on Sefaria under 11:1; given beside his |
 
 ## Part 32
 ### Words that look like typing faults
@@ -430,16 +433,16 @@ scan decides.
 | 7 | במוחלט | word missing (נעלמה) | ⚠7:1 |
 | 13 | ובן כאן | וכן כאן | certain |
 | 14 | או אפשר | אי אפשר | ⚠14:1 |
-| 14 | לחיות | להיות | ⚠14:2 |
+| 14 | לחיות | להיות | ⚠14:2; Krochmal's own words, not in Ibn Ezra |
 | 15 | רחקו | דחקו | ⚠15:1 |
-| 15 | האיר | האור | ⚠15:2 |
-| 15 | סגריר (תלים קמ"ח) |  | check the word in Ibn Ezra on Ps 148 |
-| 16 | ובשני הרקיע הקוות המים | והקוות | "and" supplied in brackets |
+| 15 | האיר | האור | ⚠15:2; settled: Sefaria (Ibn Ezra) האור |
+| 15 | סגריר (תלים קמ"ח) |  | check the word in Ibn Ezra on Ps 148; checked on Sefaria: right (Ps 148:2 and 104:3, כדור הסגריר) |
+| 16 | ובשני הרקיע הקוות המים | והקוות | "and" supplied in brackets; not in Ibn Ezra: Krochmal's words; the quotation now ends before them |
 | 17 | וכל מפעלות מפעל אלו הכחות | one word doubled | translated once |
 | 17 | אולם ... אולם לא יצאו | ואולם / first אולם | broken sentence; ⚠17:1 |
-| 20 | והנה אם היה הדבק בשם |  | sentence shortened |
+| 20 | והנה אם היה הדבק בשם |  | sentence shortened; settled: Sefaria has the full sentence (Exod 23:25); the English is right |
 | 24 | שהניעו | שהניעהו |  |
-| 25 | היושבי בשמים | הַיֹּשְׁבִי בשמים | as in Ps 123:1 |
+| 25 | היושבי בשמים | הַיֹּשְׁבִי בשמים | as in Ps 123:1; settled: so Sefaria |
 | 26 | ובמלאכת (באסטרולוגיאה) | ובמלאכה זו | translated "in that art" |
 | 27 | המונה | תמונה | ⚠27:1 |
 | 27 | ושמאלו | ושמאלה | ⚠27:2 |
@@ -448,56 +451,75 @@ scan decides.
 | 29 | בי זה | כי זה | certain |
 | 29 | להצורה | לה צורה ? | ⚠29:1 |
 | 29 | וכשם שיש מקומות | ויש מקומות | translated "and yet there are places" |
-| 29 | כפי העליון | כפי כח העליון | translated "the upper power" |
+| 29 | כפי העליון | כפי כח העליון | translated "the upper power"; settled by the same words in Ibn Ezra on Exod 25:40 (כפי כח עליון) |
 | 31 | מתשובת הנ"ל | מתשובה הנ"ל |  |
 | 31 | מחשבה אחרת להנגיד | (מ)תשובה אחרת | ⚠31:2 |
 | 31 | והשמימו | והשמיטו | certain |
 | 31 | לאנוסים | לאנשים | ⚠31:3 |
-| 36 | כח הולדתה | כח תולדתה | as in row 14 |
-| 37 | תוציא | תוצא |  |
-| 37 | בעולם קטן | כעולם קטן |  |
-| 39 | כי אמר השכל | כי מאור השכל | ⚠39:1; so from memory of Ibn Ezra on Gen 3:24, to be checked there |
-| 39 | ונקראה שלישי בשם הבחינה | ? | ⚠39:2 |
-| 39 | סור הקרבן | סור אל הקרבן ? | ⚠39:4 |
-| 39 | כי הכל האדם | כי זה כל האדם | ⚠39:3 |
+| 36 | כח הולדתה | כח תולדתה | as in row 14; settled: Sefaria (Ibn Ezra) כח תולדתה |
+| 37 | תוציא | תוצא | Sefaria has תצא |
+| 37 | בעולם קטן | כעולם קטן | settled: Sefaria (Ibn Ezra) כעולם קטן |
+| 39 | כי אמר השכל | כי מאור השכל | ⚠39:1; so from memory of Ibn Ezra on Gen 3:24, to be checked there; settled: Sefaria (Ibn Ezra) כי מאור השכל; now ⚠39:2 |
+| 39 | ונקראה שלישי בשם הבחינה | Sefaria (Ibn Ezra) ונקרא השלישי: settled | ⚠39:2; now ⚠39:3 |
+| 39 | סור הקרבן | Sefaria (Ibn Ezra) סוד הקרבן | ⚠39:4; settled; English corrected to "the secret of the offering"; now ⚠39:5 |
+| 39 | כי הכל האדם | כי זה כל האדם | ⚠39:3; settled: so Sefaria; now ⚠39:4 |
 | 41 | ההואר | התואר | certain |
-| 43 | מאתה | מאת ה' | ⚠43:1 |
-| 43 | הנעתק מלשון (קאָפטיש) | word missing after לשון | translated as it stands |
-| 43 | לשונו | לשוננו | "our language"; לשונו: "his language" |
-| 44 | כי כפר | כי כל ספר | ⚠44:1 |
-| 44 | ישוב דברים | יש בו דברים | ⚠44:2 |
-| 44 | ואין בכח | ואין ככה | ⚠44:3 |
-| 45 | וארר | וארד | certain |
+| 43 | מאתה | מאת ה' | ⚠43:1; settled: Sefaria (Ibn Ezra) מאת ד'; tense corrected to "they feared" |
+| 43 | הנעתק מלשון (קאָפטיש) | word missing after לשון | translated as it stands; settled: Sefaria (Ibn Ezra) מלשון מצרים; "[Egyptian]" added |
+| 43 | לשונו | לשוננו | "our language"; לשונו: "his language"; settled: Sefaria (Ibn Ezra) לשונינו |
+| 44 | כי כפר | כי כל ספר | ⚠44:1; settled: Sefaria (Ibn Ezra) כל ספר |
+| 44 | ישוב דברים | יש בו דברים | ⚠44:2; settled: Sefaria (Ibn Ezra) יש בו דברים |
+| 44 | ואין בכח | ואין ככה | ⚠44:3; settled: Sefaria (Ibn Ezra) ואין ככה; now ⚠44:4 |
+| 45 | וארר | וארד | certain; so Sefaria |
+| 4 | ועם המרכבה | ועם המורכבים | settled: Sefaria (Ibn Ezra) וכן עם המורכבים (Deut 5:26); translated "the compounds"; ⚠4:1 |
+| 20 | נקראו ככה | | Sefaria has נבראו; ours kept; ⚠20:1 |
+| 20 | שגזר עליו | שנגזר | so Sefaria; translated "has been decreed" |
+| 23 | החלונות האצורות | חלונות האוצרות | so Sefaria; ⚠23:1 |
+| 23 | הרוח ... ינוח | | Sefaria has הריח ... יניח; ours kept; ⚠23:2 |
+| 25 | טרם וירד | | Sefaria has טעם וירד; ours kept; ⚠25:1 |
+| 37 | נמשלת בחיותה | | Sefaria has בהיותה; ours kept |
+| 39 | יפה אמר | ופה אמר | so Sefaria; English corrected; ⚠39:1 |
+| 44 | ולא בגוף | ולא כח בגוף | so Sefaria; ⚠44:3 |
+| 45 | ולא יעקב דברו (?) | ולא יעקב לבדו | so Sefaria; English corrected; ⚠45:1 |
 ### References to check
 | Row | Words | Reference (given or thought of) | Remark |
 |---|---|---|---|
-| 1 | פ"א משער השמים | The Gate of Heaven 1 | not checked |
-| 1 | מאמר ר' אליעזר | Pirkei DeRabbi Eliezer 3 | from memory |
-| 2 | דניאל י"א | Ibn Ezra on Daniel 11 | not checked |
-| 3 | אלהים חיים | — | verse not named (Deut 5:23? Josh 3:10?) |
+| 1 | פ"א משער השמים | The Gate of Heaven 1 | not checked; not found: the book is not on Sefaria |
+| 1 | מאמר ר' אליעזר | Pirkei DeRabbi Eliezer 3 | from memory; checked on Sefaria: right |
+| 2 | דניאל י"א | Ibn Ezra on Daniel 11 | not checked; checked on Sefaria: right (Dan 11:1, in the long comment); quotation and gloss rightly divided; [11:1] added |
+| 3 | אלהים חיים | Deut 5:23 | verse not named (Deut 5:23? Josh 3:10?); checked on Sefaria: Ibn Ezra on Deut 5:23; added |
 | 3 | אל אדון | Sabbath morning hymn | no reference given |
-| 4 | פועלי אמת שפעולתן אמת | Sanhedrin 42a |  |
+| 4 | פועלי אמת שפעולתן אמת | Sanhedrin 42a | checked on Sefaria: right |
 | 4 | בעל ס"י | — | place in Sefer Yetzirah not given |
-| 6 | מזל כוכב זה או זה | cf. Shabbat 156a |  |
+| 6 | מזל כוכב זה או זה | cf. Shabbat 156a | checked on Sefaria: right |
 | 15 | מן המזמור ק"ה | Ps 104 | Krochmal's number is wrong; [104] put beside it |
-| 20 | שמות ל"ג כ"ב | Ibn Ezra's comment perhaps on 33:21 | kept as given |
-| 22 | שהשחיתו במים, ודנם השם במים | cf. Sanhedrin 108 | left out of the English |
-| 23 | לא ישבותו מכלל ששבתו | Genesis Rabbah 25:2 | also 33:3, 34:11? |
-| 26 | כאשר אמר כי בתחלה היתה | Ibn Ezra on Gen 9:13 | "he" taken as the Gaon (Saadia); from memory |
-| 28 | אין לך כל עשב ועשב | cf. Genesis Rabbah 10:6 |  |
-| 28 | ששה צלעות ... היכל הקדש | cf. Sefer Yetzirah 4 | left out |
-| 29 | איש לבוש הבדים | cf. Dan 12:6–7 | or Ezek 9–10 |
-| 30 | אלפים שנה | cf. Genesis Rabbah 8:2 |  |
-| 30 | אחת רוח אלהים חיים, שתים רוח מרוח | Sefer Yetzirah 1:9–10 | numbering differs between editions |
-| 31 | אהל יוסף | supercommentary on Ibn Ezra | place not checked |
+| 20 | שמות ל"ג כ"ב | Ibn Ezra's comment perhaps on 33:21 | kept as given; checked on Sefaria: the comment is on 33:21; [33:21] put beside it |
+| 22 | שהשחיתו במים, ודנם השם במים | cf. Sanhedrin 108 | left out of the English; checked on Sefaria: Ibn Ezra on Gen 6:12, one unbroken quotation; [cf. Sanhedrin 108b] added |
+| 23 | לא ישבותו מכלל ששבתו | Genesis Rabbah 25:2 | also 33:3, 34:11?; checked on Sefaria: right, all three sayings are in 25:2 |
+| 26 | כאשר אמר כי בתחלה היתה | Ibn Ezra on Gen 9:13 | "he" taken as the Gaon (Saadia); from memory; checked on Sefaria: right, it names the Gaon |
+| 28 | אין לך כל עשב ועשב | cf. Genesis Rabbah 10:6 | checked on Sefaria: right |
+| 28 | ששה צלעות ... היכל הקדש | cf. Sefer Yetzirah 4 | left out; checked on Sefaria: Sefer Yetzirah 4:3; "cf." reference added |
+| 29 | איש לבוש הבדים | cf. Dan 12:6–7 | or Ezek 9–10; not settled (from Hai Gaon in Botarel, not on Sefaria) |
+| 30 | אלפים שנה | cf. Genesis Rabbah 8:2 | checked on Sefaria: right |
+| 30 | אחת רוח אלהים חיים, שתים רוח מרוח | Sefer Yetzirah 1:9–10 | numbering differs between editions; checked on Sefaria: right |
+| 31 | אהל יוסף | supercommentary on Ibn Ezra | place not checked; not found on Sefaria |
 | 35 | אלהי הצבאות, אלהי האלהים | — | common phrases, no reference |
-| 36 | שיתא אלפי | cf. Sanhedrin 97a |  |
-| 38 | שם מלא על עולם מלא | Genesis Rabbah 13:3 |  |
-| 39 | כי הכל האדם | Eccl 12:13 | perhaps: "the All is man" |
-| 40 | ז' י"ט | Gen 7:22 | Krochmal's verse number is wrong; [7:22] put beside it |
-| 44 | ויאמר השליח ידבר | Exod 3:7 | after the comment on 3:6; perhaps 3:6 |
+| 36 | שיתא אלפי | cf. Sanhedrin 97a | checked on Sefaria: right |
+| 38 | שם מלא על עולם מלא | Genesis Rabbah 13:3 | checked on Sefaria: right |
+| 39 | כי הכל האדם | Eccl 12:13 | perhaps: "the All is man"; checked on Sefaria: right (כי זה כל האדם, on Gen 3:24) |
+| 40 | ז' י"ט | Gen 7:22 | Krochmal's verse number is wrong; [7:22] put beside it; checked on Sefaria: right, the comment (at 7:21) is on the words of 7:22 |
+| 44 | ויאמר השליח ידבר | Exod 3:7 | after the comment on 3:6; perhaps 3:6; checked on Sefaria: right (3:7) |
 | 43 | ספר עבודת האדמה | the Nabataean Agriculture | titled Agriculture in the English |
-| 43 | על כן יראו מאת ה' | cf. Ps 33:8 |  |
+| 43 | על כן יראו מאת ה' | cf. Ps 33:8 | not Ps 33:8: Ibn Ezra on Exod 1:21; "cf. Ps 33:8" taken out |
+| 4 | ודע כי גזרות העוברות | Ibn Ezra on Dan 11:1 | checked on Sefaria; added |
+| 12 | והנה יספיק למשכיל | Exod 20:2 | checked on Sefaria: right |
+| 18, 20 | כח השומר הגוף | Exod 23:26 → 23:25 | checked on Sefaria; [23:25] put beside it |
+| 27 | ורבנו שלמה אומר | Exod 28:6 | checked on Sefaria; added |
+| 28 | והגאון הזכיר | Exod 25:40 | checked on Sefaria; added |
+| 38 | וה"א האדם | Gen 2:7 → 2:8 | checked on Sefaria; corrected |
+| 44 | ויאמר לו ה' (גדעון) | Judg 6:16 or 6:23 | the exact words are in 6:23; "cf." both |
+| 11, 12, 35 | the "other version" of Ibn Ezra on Genesis | — | not found: Sefaria has only the usual version |
+| 27-31 | Hai Gaon in Botarel on Sefer Yetzirah; Sefer ha-Kabbalah | — | not found on Sefaria |
 
 ## Part 36
 "The commentary" = Ibn Ezra on the verse, as on Sefaria (the whole part was compared with it).
