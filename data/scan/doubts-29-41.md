@@ -342,3 +342,73 @@ scan decides.
 | 19, 20 | ספר העצמים | Mekor Ḥayyim (Samuel Zarza), Naso | |
 | 21, 22, 25, 26 | Ibn Ezra on the Name | Exod 3:15, 15:2, 33:21? | places not given |
 | 28 | ואם היתה כך יכולת | the note of the edition: General Introduction | |
+
+## Part 41
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 2 | איוה דבר | איזה |  |
+| 2 | להשמעות אזני | להשמעת אזנים | sense clear |
+| 4 | בערכים ורמזים | ודמוים | ⚠4:1 |
+| 4 | ולהיותנו כיום הזה | ולחיותנו | ⚠4:2 |
+| 5 | נכונים מאר | מאד |  |
+| 5 | המין האנשים | האנושי |  |
+| 7 | לבלתי ירח | ידח | ⚠7:1 |
+| 8 | שכל ואת היתה | זאת |  |
+| 10 | חומת ברגל | ברזל | ⚠10:1 |
+| 12 | במעשי דמצות | המצות |  |
+| 12 | היצורים הנעלים | הציורים | ⚠12:1 |
+| 15 | בהרגש הלב, כמחשבה | במחשבה |  |
+| 15 | “מורה נבוכים ומאמרו הנכבד” | closing mark after נבוכים? | ⚠15:1 |
+| 16 | דבור אחר | אחד? | ⚠16:1 |
+| 16 | לא שיחיה | שיהיה |  |
+| 16 | כל הסבות למיניהם; האנושי | — | small differences from part 8 row 3; not faults |
+| 16 | בקשור ועם כל הגשמים | בקשורו עם | so part 8 row 3; translated so |
+| 16 | ווה עומק | וזה |  |
+| 17 | להבא מפאת השם | להבורא | ⚠17:1; so part 8 row 4; but להבא מפאת השם gives good sense and is translated as it stands |
+| 20 | בווכוחנו | בויכוחנו |  |
+| 20 | נדחו ונחלקו מקרבנו | kept (parted) | or נחלצו |
+| 22 | “אין מקרא … גדול כחן של נביאים" | closing marks confused after וע"י | separate sayings, quoted singly |
+| 24 | ווה שקצת | וזה |  |
+| 25 | בספוד האמונה | בסוד |  |
+| 26 | ועיון התבנויי | התבוניי |  |
+| 27 | משכלו הרוב | הרב | "out of his great intellect" |
+| 28 | היתה אתו אות | זאת | ⚠28:1 |
+| 33 | ואף גם ואת | זאת |  |
+| 38 | אהלי ידידי | אחלי | ⚠38:1 |
+| 39 | וברותי לך | ובררתי |  |
+| 39 | על דבר / הציונים | one sentence, broken between rows 39 and 40 | row break kept |
+| 41 | כחפץ.. | words missing (name) | ⚠41:1 |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 1 | גאָלדבערג | Samuel Leib Goldenberg, editor of Kerem Ḥemed | ⚠1:1; name, not a reference |
+| 2 | ארץ משם יצא לחם | cf. Job 28:5 | verse has ממנה |
+| 4 | אין לנו בו אלא חדושו | not given (Chullin 60b was taken out) | Talmudic idiom אין לך בו אלא חדושו; place to be found |
+| 6 | אין כאן כוס של ברכה | Hasagot, Hilkhot Teshuvah 8:4 |  |
+| 6 | בפ"ז מהלכות מלכים | 11:3 given beside it | ⚠6:1 |
+| 6 | חלק: שהרגו לאיש ההוא | cf. Sanhedrin 93b |  |
+| 7 | אחורי הפרגוד | cf. Berakhot 18b |  |
+| 8 | מאורות נתן … קדושים; המתגאה | the hymns El Barukh and El Adon | weekday and Sabbath yotzer |
+| 11 | אחר כונת הלב הן הן הדברים | Berakhot 15a | also Megillah 20a |
+| 14 | חסידי או"ה | cf. Tosefta Sanhedrin 13:2 |  |
+| 14 | אין חכמה באדום … יש תורה באדום | cf. Eikhah Rabbah 2:13 | the midrash is usually quoted with גוים |
+| 14 | כל שוגה בה לא יחכם | Prov 20:1 | verse has בו |
+| 15 | העתרת דבריהם | cf. Ezek 35:13 |  |
+| 15 | ברומו של עולם | cf. Berakhot 6b |  |
+| 21 | שלא שמשו כל צרכם | cf. Sanhedrin 88b | also Sotah 47b |
+| 22 | מה שתלמיד ותיק עתיד לחדש | cf. Jerusalem Talmud Peah 2:4 |  |
+| 22 | לסבר את העין / האזן; סימן הניכר להם | not given; Mekhilta? |  |
+| 22 | המשל הזה אינו כלום | cf. Shir HaShirim Rabbah 1:8 |  |
+| 22 | גדול כחן של נביאים | cf. Bereshit Rabbah 27:1 |  |
+| 24 | בשמים ראש תשובה רנ"א | as Krochmal gives it | responsum 251 not checked |
+| 26 | קשים לקנותם ונוחים להפסידם | cf. Chagigah 15a |  |
+| 27 | בפרק השביעי מהלכות מלכים | 11:4 given beside it | ⚠27:1 |
+| 27 | דברים שהעתיקן עתיק יומין | cf. Pesachim 119a |  |
+| 28 | ומי שהוא בעל דעת … | Maimonides' letter to R. Joseph ben Judah | not checked |
+| 32 | אזנים לתורה, כקופה | cf. Eruvin 21b |  |
+| 34 | הרשב"ם, תחלת וישב | on Gen 37:2 |  |
+| 35 | נובלות חכמה קל"ד–ק"מ | as Krochmal gives it | not checked |
+| 36 | צדקו כל דברי ר' אברהם | Naḥmanides on Exod 6:2 |  |
+| 36 | בפ' תשא הבין בטוב שכלו | verse not given | ⚠36:1 |
+| 36 | והאבדתי / ונכרתה | Ibn Ezra on Lev 23:30; Naḥmanides on Lev 18:29 |  |
