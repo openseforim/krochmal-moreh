@@ -559,6 +559,105 @@ scan decides.
 
 Reviewed against Ibn Ezra's commentary on Sefaria (Isaiah: ed. Friedländer; Hosea, Joel, Psalms: Daat; Numbers).
 
+## Part 38
+"Sefaria" below: Ibn Ezra on Psalms as Sefaria prints it, compared by the reviewer for every row.
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 2 | יג | יד | Ps 14:2 ⚠2:1 |
+| 4 | תאמץ הנשמה מעסקי העולם | (none) | no fault: "stronger than", as Gen 25:23; the commentary (Sefaria) has the same; ⚠ taken out |
+| 5 | מלכת השמים | מלאכת | certain (so Sefaria); ⚠ taken out |
+| 5 | אילו היה העולם עומר | עומד |  |
+| 5, 6 | הכוכבים … זה לזה |  | row 5 ends in mid-sentence; row 6 goes on |
+| 6 | והשינה | והשונה | ⚠6:1; so Sefaria |
+| 7 | מחכימים עליהם | מסכימים | ⚠7:1; Sefaria also has מחכימים |
+| 14 | הכתיב | הכתוב |  |
+| 19 | גבר בלשונו | בלשוננו | ⚠19:1; so Sefaria |
+| 19 | שם נפלו פועלי און |  | Ps 36:13, standing among remarks on Ps 37 |
+| 20 | בעיני. כי האדם | והנכון בעיני כי | ⚠20:1; so Sefaria |
+| 21 | בעל הכח לעזרי | בעלי הכח לעזרו | so Sefaria; translated "the power to help me" |
+| 21 | להדבק בשמו | להדבק / הנדבק | read "for one who cleaves" |
+| 23 | לא ירונו | יורונו | "teach us" |
+| 28 | ממתכונת העפר | (none) | no fault, so Sefaria; ⚠ taken out |
+| 28 | שם אחר | שם אחד | ⚠28:1; so Sefaria |
+| 28 | באור אדוניה, שנתנה והוא לקחה | שהוא נתנה והוא לקחה | read "who gave it and who took it" |
+| 29 | שוכן עד בלי שינוי | שוכן עד, בלי | punctuation |
+| 30 | מזמה | דמה | ⚠30:1; so Sefaria |
+| 33 | עזו |  | may belong to 59:10 or 59:18 |
+| 34 | וישרת בטוב גם אחר עמו | (none) | a remark of grammar: "with the goodness" serves a second phrase too; Sefaria: אחרים; ⚠ taken out |
+| 34 | ולפי דעת | דעתי |  |
+| 35 | בראותו | ברואתו (infinitive of ברא) | ⚠35:1; Sefaria also has בראותו |
+| 36 | בשמי שמי קדם, … הדור |  | ⚠36:2; Sefaria has the same |
+| 36 | והודות לשם | והודו | so Sefaria |
+| 39 | על כתוב | על כן כתוב |  |
+| 40 | קשורים בעולם | בעול | ⚠40:1; Sefaria also has בעולם |
+| 40 | ואולם | ובריא אולם | Ps 73:4 |
+| 41 | הרוח המשכלות | המשכלת |  |
+| 41 | מפאת ראשו | (none) | ⚠41:1; Sefaria has the same: "from his own head", by himself |
+| 41 | בקצורה | בקצורו | ⚠41:2 |
+| 41 | בוני | בוגד | ⚠41:3; so Sefaria |
+| 41 | וחכמת ישראל | וחכמי | ⚠41:4; so Sefaria |
+| 41 | אמונה לבי | אמונת לבי |  |
+| 42 | בלא דבר (?) |  | ⚠42:1; Sefaria has the same, without (?) |
+| 42 | ע"ב בדברי חנוך | ע"כ (על כן) |  |
+| 42 | ואחר שתעשו | שתעשה |  |
+| 43 | עה | עד-עה | ⚠43:1; the first remarks are on Ps 74:16-17 |
+| 45 | עו | עז | ⚠45:1 |
+| 47 | עט | פ | ⚠47:1 |
+| 47 | שם אות בצבא שלו | שם, אות | punctuation; cf. Chagigah 16a |
+| 47 | כמי והנבואה | כמו |  |
+| 47 | ילעגו למו, כינוי |  | ⚠47:2; Sefaria has the same, but נפשי for נפשו |
+| 49 | פב | פב, פד | from לבי on, the remarks are on Ps 84 |
+| 49 | והשער והפה | והשער הפה | ⚠49:1; so Sefaria |
+| 49 | צבאותם בארץ | צבאותיו | so Sefaria; translated "His hosts" |
+| 51 | לעד |  | ⚠51:1 |
+| 52 | parentheses | one closing mark missing | closed in the English |
+| 53 | בעכור שהזכיר | בעבור |  |
+| 54 | והיה התקרה | והוא |  |
+| 54 | והנח מעונתו | והנה |  |
+| 54 | יורש | ארץ | ⚠54:1; so Sefaria (Job 10:22) |
+| 55 | סבוב |  | ⚠55:1; Sefaria has the same |
+| 57 | הנוראים הנאמנים | נאמנים | so Krochmal himself in the text |
+| 58 | בעינים לראות, ובאזנים | בעינים / לעינים | read "to the eyes … to the ears" |
+| 59 | כדור אחר | כדור אחד |  |
+| 60 | מגזרת אליל | מגזרת אל | ⚠60:1; so Sefaria |
+| 60 | רופאי אליל | רופאי אליל | Job 13:4 has אלל |
+| 61 | שריחה ימית | (none) | Sefaria has the same: "whose smell kills" |
+| 64 | על המחשבת | המחשבה |  |
+| 65 | אשר כה הדבק | בה | ⚠65:1 |
+| 65 | בחכמת המזלות (?) | התולדת | ⚠65:2; Sefaria also has המזלות |
+| 65 | וזה יודע | ידוע |  |
+| 65 | שהוא חקו בכתב | שהוא הקו הרחב | ⚠65:3; so Sefaria (הקו הרוחב) |
+| 65 | שקול הרעת | הדעת |  |
+| 65 | יסודו | יסורו | ⚠65:4 |
+| 28 | שהוא יודע | יודיע | so Sefaria; translated "makes known" |
+| 30 | מכיני הלב | מכוני | so Sefaria; translated "the seats of" |
+| 30 | לא יחצו ימיהם |  | Ps 55:24, standing without its number under Ps 51 |
+| 36 | קדושת אל | א"י | ⚠36:1; Sefaria: קדושת ארץ ישראל |
+| 41 | על נפשות | נפשותם | so Sefaria |
+| 54 | כמו הנה | הגה | Ps 90:9 |
+| 57 | כעדות השמים | מעדות | ⚠57:1; so Sefaria |
+| 58 | הסרנים | הסדנים | so Sefaria; "the poles" |
+| 65 | האויר | האויר | Sefaria has האויב; the text here is better |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 6 | קו לקו | Isa 28:10 |  |
+| 6 | תורות הצרעת והנזיר | cf. Lev 14:57, Num 6:21 |  |
+| 19 | תוכו כברו | cf. Berakhot 28a | also Yoma 72b |
+| 24 | הדבור הפנימי | Ps 45:2 | lemma missing; supplied in brackets |
+| 35 | נסם לדעת אשר בלבבם | cf. Deut 8:2 | or 2 Chr 32:31 |
+| 32 | ממכון | cf. 1 Kgs 8:39 | Sefaria: ממכון שבתך; or Ps 33:14 |
+| 36 | ההר, השפלה, הערבה | cf. Deut 1:7 |  |
+| 38 | הבטיחו שמואל | none | 1 Sam 16 ? |
+| 41 | להשמדם | cf. Ps 92:8 |  |
+| 53 | חתם בשש טבעות | cf. Sefer Yetzirah 1:13 | "rings" is not in the usual text; the number depends on the edition |
+| 5, 6 | ס' יצירה | Sefer Yetzirah 4:12; 1:1 | the number depends on the edition |
+| 57 | קול מים רבים | Ezek 1:24 | or Ezek 43:2 |
+| 64 | אתן תמים דרכי | cf. Ps 18:33 | not an exact quotation (ויתן) |
+| 64 | ויבא אלהים אל בלעם | Num 22:9 | or 22:20 |
+| 65 | אם ימושו החקים | Jer 31:36 | 31:35 in some Hebrew editions |
+
 ## Part 40
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
