@@ -499,6 +499,87 @@ scan decides.
 | 43 | ספר עבודת האדמה | the Nabataean Agriculture | titled Agriculture in the English |
 | 43 | על כן יראו מאת ה' | cf. Ps 33:8 |  |
 
+## Part 36
+"The commentary" = Ibn Ezra on the verse, as on Sefaria (the whole part was compared with it).
+
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 3 | ברית יחיד | כרת יחיד (?) | ⚠3:1; the commentary on Lev 1:1 also has ברית; translated as it stands |
+| 3 | ועד מתחלת כי תשא | והעד מתחלת | so the commentary on Lev 1:1 |
+| 3 | אם לא ישמרו תורות העולם … להצטרך לעולם | תורת העולה … לעולה | ⚠3:2; so the commentary on Lev 1:1 |
+| 3 | המצאנו בפרשה בלק | תמצאנו בפרשת בלק | so the commentary on Lev 4:6 |
+| 3 | בפרשה | בפרשת |  |
+| 3 | על כן פירש לכפר | פירוש | so the commentary on Lev 1:1 |
+| 5 | והטעם על האש שיצא, כי לא יוכל | והטעם על האש שיצא. כי לא יוכל | two comments run together: the end of Lev 9:6 and Lev 9:7; parted in the English |
+| 6 | ועל כן דעת חכם יון שהזרע לאשה, כזרע הזכר מקפיא | חכמי יון … וזרע הזכר | ⚠6:1; so the commentary on Lev 12:2 (it too has ועל כן) |
+| 6 | ולפי דעתו, שקרח | ולפי דעתי | so the commentary on Lev 13:41 |
+| 6 | נגע צרעה | צרעת |  |
+| 7 | מדבר חכמת שלמה | מדברי | so the commentary on Lev 14:4 |
+| 8 | (בהויות) | בהיות (?) | ⚠8:1; not in the commentary on Lev 16:16 |
+| 8 | אשר יסורו מישראל | אחר שיסורו | the commentary on Lev 16:21; translated as it stands |
+| 10 | שהגירים היוצאים | שהגידים | so the commentary on Lev 17:14 |
+| 10 | אז (את משפטי וגו') אהיה אלהיכם | אז, or אם | translated "then"; the commentary on Lev 18:2 has neither the word nor the parentheses |
+| 10 | להוציא שז"ל | שכבת זרע לבטלה | so the commentary on Lev 18:6; the dots after it are in the text |
+| 11 | השם המקובל | השם הנכבד (?) | ⚠11:1; the commentary on Lev 18:6 also has המקובל |
+| 11 | הכתיב אמר | הכתוב | so the commentary on Lev 18:18 |
+| 12 | בי לא ינקה | כי |  |
+| 13 | אחד היותך קדוש | אחר היותך | so the commentary on Lev 19:19 |
+| 14 | ומה היא, זנות במחשבה | זמה היא | the commentary on Lev 20:14: זמה הוא. כטעם זנות במחשבה |
+| 14 | והפך הארץ תדבק בעתות שהם שאר | והפך הארץ הדבק בעריות שהם שאר | ⚠14:2; Ibn Ezra on Deut 31:16: והפך המקום הדבק בעריות שהם שאר |
+| 14 | עונש אחי האב | אחות האב | ⚠14:1; so the commentary on Lev 20:19 |
+| 15 | בעבור הספירה שהיא מצויה | שהיא מצוה | so the commentary on Lev 23:11 |
+| 15 | כי יקרא פר ואילים שנים | כי יקריב / יקרב | the commentary on Lev 23:18: יקרב |
+| 15 | וקרבן הוא. פרים שנים | וקרבן הוא פרים שנים, or וקרבנו | false stop; Krochmal's own words |
+| 16 | בעביר המרובע | בעבור | so the commentary on Lev 23:24 |
+| 20 | הראש הוא הדרום והנגב הוא הצפון | והזנב הוא הצפון | so the commentary on Num 1:19; head and tail perhaps of the celestial Dragon |
+| 20 | על קרוב מהמקום | על קרוב מהמקום הראשון | the commentary on Num 3:15 |
+| 21 | בגדים ישאוהי | בבדים ישאוהו | ⚠21:1; so the commentary on Num 4:20 ("by the poles") |
+| 21 | כי אין בנגב שום דבר | as it stands | the commentary on Num 3:35 has the same words |
+| 22 | ומלת המרים תאר השם | as it stands | ⚠22:2; "adjective of the noun" or "attribute of the Name" |
+| 22 | כי חילוקים יש ביניהם | תינוקים | ⚠22:1; the commentary on Num 5:2; Krochmal explains חילוקים |
+| 23 | כי נזיר הוא תואר השם, וינזרו מנזרתו, שמרחק | מגזרת וינזרו, שמרחיק | ⚠23:1; so the commentary on Num 6:2 |
+| 23 | שיחזיר לחטאת | שיחזור לחטאתו | ⚠23:2; so the commentary on Num 6:11 |
+| 23 | וישמיע | וישמע | Num 7:89 |
+| 23 | העשר הוליד | as it stands | the commentary on Num 7:72 has the same words |
+| 24 | לשון הקדש (כצ"ל וכונתו המלאה) | וכונתו המלה | ⚠24:1; the commentary on Num 11:18 has לשון התקדש |
+| 24 | וירא ה' בעמוד ענן | וירד | the verse, Num 12:5 |
+| 24 | כי משה לא. ידע | כי משה לא ידע | false break |
+| 24 | במראה (second) | ומראה | Num 12:8 |
+| 24 | מעל תחת האהל | מעל פתח האהל | ⚠24:2; so the commentary on Num 12:10 |
+| 25 | בצירי הכונה | בצירוף |  |
+| 25 | יתום; ימותו | יתמו; ימתו | Num 14:35 |
+| 25 | לא עשו מה שצוה … והוא שוגג | as it stands | the commentary on Num 15:27 has the same change of number; put in the singular in the English |
+| 26 | בשעה התפלה | בשעת |  |
+| 27 | בל בכור | כל |  |
+| 27 | וגם נראה, גם אם | וגם אם | the commentary on Num 16:22 has only וגם אם החטיא אחרים |
+| 27 | כי הוא אל היחיד | אלהיהם | the commentary on Num 16:22; translated as it stands |
+| 28 | ויעלו ויגישו שלמים | ויעלו עולות ויגישו שלמים | ⚠28:1; so the commentary on Num 16:28 (= Exod 32:6), against Krochmal's parenthesis |
+| 29 | בימי נדה | כי מי נדה | so the commentary on Num 19:2 |
+| 29 | ולגר הגר בתיכם | בתוכם | Num 19:10 |
+| 29 | בעבור מריבת השם עם משה | מריבת העם | ⚠29:1; so the commentary on Num 20:8 |
+| 29 | כי כן כתב (בד"ה) | כתוב; the parenthesis is doubtful | ⚠29:2; no such verse in Chronicles; the commentary on Num 21:8 has only כי כן כתוב |
+| 30 | ר' שמואל (צ"ל שלמה) | שלמה | Krochmal's own correction; the commentary on Num 22:28 also has שמואל |
+| 31 | הנמצאים, כי | הנמצאים כי | the commentary on Num 22:28: יחשבו הרואים והשומעים הנמצאים |
+| 32 | להיודע סוד השם | להיודע | read 'to whom the secret is known' |
+| 32 | ודבר מנוח לעד | as it stands | the commentary on Num 22:33 has the same |
+| 33 | לשלות נשי מואב | לשלוח | so the commentary on Num 23:21 |
+| 34 | שהם למעלה מהם | as it stands | ⚠34:1; Krochmal's own words; open which is above which |
+| 34 | ומלת עבר | as it stands | the commentary on Num 23:23 has the same; "the word is in the past" |
+
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 5 | האש שיצא | Lev 9:24 | two comments, see above |
+| 10 | אני ה' אלהיכם | Lev 18:2 | the comment stands there; the condition את משפטי is 18:4 |
+| 11 | גם הראשון והוא סוד האדם | goes on with row 10 (Mount Sinai is a witness) | what "the first" is, is not said |
+| 15 | בסוד השם | "in the secret of the Name" | may be the title Sefer ha-Shem |
+| 24 | אשריהם ואוי לנשיהם | none given; Sifrei Numbers 99, Rashi on Num 12:1 | exact place unsure |
+| 26 | העין רואה והלב חומד | none given; Rashi on Num 15:39 |  |
+| 30 | וימלא כבוד ה' את כל הארץ | Num 14:21 | Ps 72:19 has כבודו |
+| 33 | ויבא ירושלים | none given | several verses |
+| 27 | הדבור כבר פירשתיו | none given |  |
+
 ## Part 37
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
