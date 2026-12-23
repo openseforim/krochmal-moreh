@@ -419,6 +419,86 @@ scan decides.
 | 21, 22, 25, 26 | Ibn Ezra on the Name | Exod 3:15, 15:2, 33:21? | places not given |
 | 28 | ואם היתה כך יכולת | the note of the edition: General Introduction | |
 
+## Part 35
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 1 | כמו שבאר | כמו שנבאר | ⚠1:1 |
+| 1 | כשהיא משכיל | כשהוא משכיל |  |
+| 2 | כי אם ... כ"א | the first כי אם is an intrusion | ⚠2:1; translated "not by means of the bodies, but by the simple will" |
+| 4 | quotation marks |  | openings without closings; closed by the sense, here and in rows 1, 12, 18, 24, 25, 26 |
+| 7 | במוחלט | word missing (נעלמה) | ⚠7:1 |
+| 13 | ובן כאן | וכן כאן | certain |
+| 14 | או אפשר | אי אפשר | ⚠14:1 |
+| 14 | לחיות | להיות | ⚠14:2 |
+| 15 | רחקו | דחקו | ⚠15:1 |
+| 15 | האיר | האור | ⚠15:2 |
+| 15 | סגריר (תלים קמ"ח) |  | check the word in Ibn Ezra on Ps 148 |
+| 16 | ובשני הרקיע הקוות המים | והקוות | "and" supplied in brackets |
+| 17 | וכל מפעלות מפעל אלו הכחות | one word doubled | translated once |
+| 17 | אולם ... אולם לא יצאו | ואולם / first אולם | broken sentence; ⚠17:1 |
+| 20 | והנה אם היה הדבק בשם |  | sentence shortened |
+| 24 | שהניעו | שהניעהו |  |
+| 25 | היושבי בשמים | הַיֹּשְׁבִי בשמים | as in Ps 123:1 |
+| 26 | ובמלאכת (באסטרולוגיאה) | ובמלאכה זו | translated "in that art" |
+| 27 | המונה | תמונה | ⚠27:1 |
+| 27 | ושמאלו | ושמאלה | ⚠27:2 |
+| 27 | לקצת / יסוג | לקצר / סיג or זיוף ? | ⚠27:3 |
+| 28 | מערבי | ערבי ? | ⚠28:1 |
+| 29 | בי זה | כי זה | certain |
+| 29 | להצורה | לה צורה ? | ⚠29:1 |
+| 29 | וכשם שיש מקומות | ויש מקומות | translated "and yet there are places" |
+| 29 | כפי העליון | כפי כח העליון | translated "the upper power" |
+| 31 | מתשובת הנ"ל | מתשובה הנ"ל |  |
+| 31 | מחשבה אחרת להנגיד | (מ)תשובה אחרת | ⚠31:2 |
+| 31 | והשמימו | והשמיטו | certain |
+| 31 | לאנוסים | לאנשים | ⚠31:3 |
+| 36 | כח הולדתה | כח תולדתה | as in row 14 |
+| 37 | תוציא | תוצא |  |
+| 37 | בעולם קטן | כעולם קטן |  |
+| 39 | כי אמר השכל | כי מאור השכל | ⚠39:1; so from memory of Ibn Ezra on Gen 3:24, to be checked there |
+| 39 | ונקראה שלישי בשם הבחינה | ? | ⚠39:2 |
+| 39 | סור הקרבן | סור אל הקרבן ? | ⚠39:4 |
+| 39 | כי הכל האדם | כי זה כל האדם | ⚠39:3 |
+| 41 | ההואר | התואר | certain |
+| 43 | מאתה | מאת ה' | ⚠43:1 |
+| 43 | הנעתק מלשון (קאָפטיש) | word missing after לשון | translated as it stands |
+| 43 | לשונו | לשוננו | "our language"; לשונו: "his language" |
+| 44 | כי כפר | כי כל ספר | ⚠44:1 |
+| 44 | ישוב דברים | יש בו דברים | ⚠44:2 |
+| 44 | ואין בכח | ואין ככה | ⚠44:3 |
+| 45 | וארר | וארד | certain |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 1 | פ"א משער השמים | The Gate of Heaven 1 | not checked |
+| 1 | מאמר ר' אליעזר | Pirkei DeRabbi Eliezer 3 | from memory |
+| 2 | דניאל י"א | Ibn Ezra on Daniel 11 | not checked |
+| 3 | אלהים חיים | — | verse not named (Deut 5:23? Josh 3:10?) |
+| 3 | אל אדון | Sabbath morning hymn | no reference given |
+| 4 | פועלי אמת שפעולתן אמת | Sanhedrin 42a |  |
+| 4 | בעל ס"י | — | place in Sefer Yetzirah not given |
+| 6 | מזל כוכב זה או זה | cf. Shabbat 156a |  |
+| 15 | מן המזמור ק"ה | Ps 104 | Krochmal's number is wrong; [104] put beside it |
+| 20 | שמות ל"ג כ"ב | Ibn Ezra's comment perhaps on 33:21 | kept as given |
+| 22 | שהשחיתו במים, ודנם השם במים | cf. Sanhedrin 108 | left out of the English |
+| 23 | לא ישבותו מכלל ששבתו | Genesis Rabbah 25:2 | also 33:3, 34:11? |
+| 26 | כאשר אמר כי בתחלה היתה | Ibn Ezra on Gen 9:13 | "he" taken as the Gaon (Saadia); from memory |
+| 28 | אין לך כל עשב ועשב | cf. Genesis Rabbah 10:6 |  |
+| 28 | ששה צלעות ... היכל הקדש | cf. Sefer Yetzirah 4 | left out |
+| 29 | איש לבוש הבדים | cf. Dan 12:6–7 | or Ezek 9–10 |
+| 30 | אלפים שנה | cf. Genesis Rabbah 8:2 |  |
+| 30 | אחת רוח אלהים חיים, שתים רוח מרוח | Sefer Yetzirah 1:9–10 | numbering differs between editions |
+| 31 | אהל יוסף | supercommentary on Ibn Ezra | place not checked |
+| 35 | אלהי הצבאות, אלהי האלהים | — | common phrases, no reference |
+| 36 | שיתא אלפי | cf. Sanhedrin 97a |  |
+| 38 | שם מלא על עולם מלא | Genesis Rabbah 13:3 |  |
+| 39 | כי הכל האדם | Eccl 12:13 | perhaps: "the All is man" |
+| 40 | ז' י"ט | Gen 7:22 | Krochmal's verse number is wrong; [7:22] put beside it |
+| 44 | ויאמר השליח ידבר | Exod 3:7 | after the comment on 3:6; perhaps 3:6 |
+| 43 | ספר עבודת האדמה | the Nabataean Agriculture | titled Agriculture in the English |
+| 43 | על כן יראו מאת ה' | cf. Ps 33:8 |  |
+
 ## Part 40
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
