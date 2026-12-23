@@ -91,3 +91,51 @@ scan decides.
 | fn 31 | הרמב"ן … הסוד בענין הבל | Ramban on Genesis 4 | not given |
 | fn 31 | נוצרה לארבעים יום | Menachot 99b? Niddah 30a? | not given |
 | fn 31 | רוחו של אדם הראשון | cf. Bereishit Rabbah 7:5 (given) | |
+
+## Part 31
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 5 | בבאור השטח | השטה | certain; no ⚠ |
+| 7 | ותבונתם | ותכונתם | ⚠ |
+| 16 | אם ישוכו קנין | ישובו | certain; no ⚠ |
+| 18 | ווה אמת | וזה | certain; no ⚠ |
+| 19 | השכל המושגי עצמו ומשיג | המשיג עצמו | ⚠ |
+| 21 | נופלים תחת שהוא צורת המשתנה | תחת הזמן שהוא | dropped word; ⚠ |
+| 21 | של ארבע זחצי השם | וחצי השם | ⚠ |
+| 21 | ערוך והוגבל ביחוד ופרט ערך והגבלה ידועה | בערך? | read as "in a certain relation and limitation"; no ⚠ |
+| 22 | והארץ כבגד תכלה | תבלה | Isa 51:6; translated by the verse; no ⚠ |
+| 23 | לא עצמיות המוחשות. והחוק המושכל | no full stop | false break; ⚠ |
+| 24 | גוף ונשמה שנמצא בפי הכל | as it stands | "as the phrase goes in everyone's mouth"; no ⚠ |
+| 25 | תורה המלה נעלה | תורה "points to" (or מורה) | the sense is the same |
+| 28 | שממצטייר יוכר | שמהצטיירם? שמצטייר ויוכר? | ⚠ |
+| 29 | והוא סבת שניהם. פלוסופיאה | closing quotation mark missing after שניהם | ⚠ |
+| 30 | ולא במחשב חשבון | במחשבת | no ⚠ |
+| 30 | לאחרי ראשון | לאחדי ראשון | certain; no ⚠ |
+| 31 | "האחד הראשון הסתמיי" in quotation marks | Krochmal's gloss, not Ibn Ezra's words | marks left out in the English |
+| 31 | לאחר הסתמיי | לאחד | ⚠ |
+| 31 | ודע כי האחר סוד כל המספר | האחד | certain; no ⚠ |
+| 32 | הפעולה השכלית הנזכר – מקביל | הנזכרת; new sentence at מקביל | no ⚠ |
+| 32 | פליאות האחדות | פליאת? (part 32 has פליאת האחדות) | translated "the wonder of unity" |
+| 34 | מינח ומדה | מונח | ⚠ |
+| 35 | האחד הוא יסוד כל המספר ויסודו | סוד כל המספר ויסודו | ⚠ |
+| 35 | פעולת המחשבות השכלית | המחשבה | no ⚠ |
+| 36 | במחשבה בנקודה ובעגולה, שהיא כמו כן | division of the sentence unclear | ⚠ |
+| 36 | היא המשולש, והיא הכלול | והוא הכלול | no ⚠ |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 14 | אבן הראשה | cf. Zech 4:7 | given |
+| 21 | המציאות מקרה קרה לנמצא | Guide I, 57 | given from memory |
+| 21 | טוב לאדם שלא נברא | cf. Eruvin 13b | the Gemara has נוח לו לאדם |
+| 21 | אף שמח לבי ויגל כבודי | Ps 16:9 | the verse has לכן שמח |
+| 21 | וכל זה העולם כבוד וכלו עומד | Ibn Ezra on Exod 3:15? | not given |
+| 22 | דמו המינים … לצל עץ על מים רצים | Ibn Ezra on Exod 3:15 (as Krochmal gives) | not compared |
+| 22 | העמידם חק ולא יעבור | cf. Ps 148:6 | given |
+| 23 | כמו שזכר הרב באגרת | Letter to Samuel ibn Tibbon | given in brackets, from memory |
+| 25 | דע כי שבע מעלות הוא העין | Ibn Ezra, short commentary on Exodus, Mishpatim (by the edition's note) | not compared |
+| 30 | ולפני אחד מה אתה סופר | Sefer Yetzirah 1:7 | numbering differs between editions |
+| 31, 32, 33 | ודע כי האחד סוד כל המספר; כל המספרים הם תשעה | Ibn Ezra on Exod 3:15 | Krochmal gives the portion only |
+| 33 | עשר ספירות בלימה; במספר עשר אצבעות | Sefer Yetzirah 1:2, 1:3 | numbering differs between editions |
+| 34 | כי המרובע כאחד | Ibn Ezra, place not known | not given |
+| 35 | וזה השם הנכבד הוא האחד | Ibn Ezra on Exod 33:21 (portion of Tissa) | given from memory |
