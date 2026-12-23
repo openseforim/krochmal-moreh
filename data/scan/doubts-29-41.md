@@ -499,6 +499,66 @@ scan decides.
 | 43 | ספר עבודת האדמה | the Nabataean Agriculture | titled Agriculture in the English |
 | 43 | על כן יראו מאת ה' | cf. Ps 33:8 |  |
 
+## Part 37
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 9 | רק פירושו נכון יהיה הר הבית, | רק פירושו: "נכון יהיה הר הבית" – | punctuation |
+| 12 | צר ואיד | צר ואור | ⚠12:1; Isa 5:30 |
+| 16 | לא ידעו | לא ירעו | ⚠16:1; Isa 11:9 |
+| 20 | נשאר נשמה ושאיה | נשאר שמה ושאיה | ⚠20:1; Isa 24:12 |
+| 20 | המלאכים,. שהן | המלאכים, שהן | stray stop |
+| 24 | תושיה וחכמה | תושיה, חכמה | |
+| 29 | בי כח הנשמה | כי | |
+| 30 | יהי חולה … ויהי שלם | יהיה | |
+| 31 | ולפי דעתו הכל על גלותנו | ולפי דעתי | ⚠31:1 |
+| 31 | הוא כמשמעי | כמשמעו | |
+| 32 | ולא ישנה בורא. קצות הארץ | ולא ישנה. בורא קצות הארץ | punctuation |
+| 32 | ומעם קצות; ולדעת אנשי התושיה | וטעם; ועל דעת אנשי תושיה | Ibn Ezra: "in the opinion of the men of tushiyah" |
+| 36 | ותאר לכם הגבול | ותאר הגבול | ⚠36:1; Josh 18:14 |
+| 37 | כי עוד לא ידבר לנברא | – | ⚠37:1; the same in Ibn Ezra; not a typing fault |
+| 37 | ומעם בי | וטעם | |
+| 39 | מגזרות ברור | מגזרת | |
+| 39 | אינו דבק עם מלת ויושיעוך, והטעם יש לך להאמין | איננו דבק עם לחדשים, רק עם מלת ויושיעוך | ⚠39:1; words dropped; the last words belong to Isa 48:12 |
+| 40 | כי יקרא השם לאשר איננו | כי איך יקרא | ⚠40:1 |
+| 45 | תנועה כנשמה | – (Friedländer: גם לנשמה) | ⚠45:1; the same in Ibn Ezra |
+| 47 | מלאך הכבוד: איה השם בקרבו | מלאך הכבוד. איה השם | punctuation; new lemma, Isa 63:11 |
+| 49 | כבוד השם הלא השמים | מלא | ⚠49:1 |
+| 49 | וראיתם, שאמר דניאל | וראיתם = "and their proof" | the comma misleads |
+| 49 | ועקרתי | ועצרתי | ⚠49:2; Isa 66:9 and Ibn Ezra |
+| 52 | וככה אל ישעיהו | אצל | |
+| 52 | גם שבב על צדך | שכב | Ezek 4:4 |
+| 52 | והנח כתוב באברהם | והנה | |
+| 53 | בעל הביה הצומח | הבית | ⚠53:1 |
+| 54 | אין זכר לשם | זבח | ⚠54:1; Hos 3:4 |
+| 54 | ואין אפוד לעם | להשם | ⚠54:2 |
+| 54 | שקראם להן אלהיו | לבן | ⚠54:3; Gen 31:30 |
+| 55 | כל השומעים הברואים (?) | – | the (?) is in the text |
+| 57 | כמו דוד (?) נבעת | – | the (?) is in the text; 1 Chr 21:30 |
+| 60 | שוק̇ים | שוקים | stray dot |
+| 70 | בררך כלל | בדרך | |
+| 70 | ידענו | "He knows it" | ⚠70:1; vocalization |
+| 70 | ידע אומנות (?) | אמתות? | the (?) is in the text |
+| 74 | ממורח למערב | ממזרח | |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 1 | הביאו עלי כפרה | Chullin 60b (given) | also Shevuot 9a |
+| 2 | לפני ה' | Num 32:22 (given) | settled from Ibn Ezra's commentary |
+| 3 | על ירדן ירחו | Num 36:13 (given, by the order of the comments) | also Num 33:48, 35:1 |
+| 16 | יה שמו | Ps 68:5, on Isa 12:2 (given) | settled from Ibn Ezra |
+| 27 | ה' צבאות שלחנו ורוחו | cf. Isa 48:16 (given) | the wording of the verse differs |
+| 30 | גבול החי (?) | – | not identified |
+| 31 | אלהים הוא ידוע / אל אלהים ה' הוא יודע | Josh 22:22 (given, for Krochmal's correction) | |
+| 47 | אין מספיקין בידו לעשות תשובה | cf. Yoma 85b (given; Mishnah Yoma 8:9) | |
+| 48 | הנני בורא חדשה | – | no verse has these words exactly (cf. Isa 43:19, Jer 31:22) |
+| 52 | לעבד להיות כרבו | cf. Berakhot 58b (given) | |
+| 52 | זנית | זנות | ⚠52:1 (wording) |
+| 60 | והיה החסון | Isa 1:31 (given) | |
+| 74 | עובד אדום הגתי | cf. 1 Chr 13:13 (not given) | |
+
+Reviewed against Ibn Ezra's commentary on Sefaria (Isaiah: ed. Friedländer; Hosea, Joel, Psalms: Daat; Numbers).
+
 ## Part 40
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
