@@ -1,17 +1,19 @@
 # Parts 29–41: words and references to check
 
 The Hebrew of parts 29–41 was translated before its comparison with the scan of Warsaw 1894. This file lists, part by
-part, the words that look like typing faults (the translation follows the likely reading; the Hebrew in `data/he/` was not
-changed) and the references that were given or thought of from memory, without the Sefaria corpus. ⚠ = the row has a
-note on the word in `data/en/part-NN.notes.json`. Rows are those of `--show NN`. A draft made for the scan check: the
-scan decides.
+part, the words that look like typing faults, and the references. The translation follows the likely reading; the Hebrew
+in `data/he/` was not changed. ⚠ = the row has a note on the word in `data/en/part-NN.notes.json`. Rows are the numbers
+that `--show NN` prints; "fn" is a note of the edition. The scan decides on every word in the lists.
+
+The references were first given from memory. On 23-Dec-2026 the quotations of Ibn Ezra and most references were compared
+with Sefaria through its public API, and the remarks give the results. A line without a result was not compared.
 
 ## Part 29
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
 |---|---|---|---|
 | 4 | נכרת מתוכו | ניכרת | |
-| 7 | הקורא בזמניו | בזממיו | ⚠7:1 |
+| 7 | הקורא בזמניו | בזממיו | ⚠7:1; settled by the Guide, introduction (Ibn Tibbon: בזממיך) |
 | 8 | הכיונים | האביונים | ⚠8:1; Ebionites |
 | 8 | נדרו מקרבם | נדחו (or נגדרו) | ⚠8:2 |
 | 10 | בסרר האצילות | בסדר | |
@@ -56,41 +58,42 @@ scan decides.
 | fn 30 | תרעומות המינין | תרעומת | |
 | fn 30 | תומת ישרם … בכו | ישרים … בהו | |
 | fn 30 | בהשלמת ו מסירת הנפש | ומסירת | false break; perhaps בשלמות |
-| fn 31 | כי דומה, הוא הומר ושר עליהם | השומר | a dropped ש; cf. שומר מה מלילה said to Dumah a few lines on. הממונה (Sanhedrin 94a) also possible |
+| fn 31 | כי דומה, הוא הומר ושר עליהם | השומר | a dropped ש; cf. שומר מה מלילה said to Dumah a few lines on. הממונה (Sanhedrin 94a) also possible; Sanhedrin 94a: אותו מלאך הממונה על הרוחות דומה שמו; said in brackets in the English |
 | fn 31 | ונידע שהיא המלה היונית | ונודע | *daimōn* added in brackets |
 | fn 31 | שבהיולו, שמשכתו האחכמות עמו | שבהיולי … עמה | |
-| fn 31 | אמר שר של גיהנם: זננו | זנני | the Talmud (Shabbat 104a) has זנני; translated "Feed me" |
-| fn 32 | מאי גמרא | מאי תלמודא / מאי תלמוד | |
+| fn 31 | אמר שר של גיהנם: זננו | זנני | the Talmud (Shabbat 104a) has זנני; translated "Feed me"; checked: זניני |
+| fn 32 | מאי גמרא | מאי תלמודא / מאי תלמוד | checked: Shabbat 149a has מאי תלמודא |
+| fn 30 | התהלכנו עמו בטוב לב (Rashi) | בתום לב | settled: Rashi on Shabbat 88b has בתום לב; translated so, in brackets |
 ### References to check
 | Row | Words | Reference (given or thought of) | Remark |
 |---|---|---|---|
-| 3 | לצנועי תלמידיהם פעם בשבוע | cf. Kiddushin 71a (given) | שבוע taken as seven years |
-| 3 | הקדמות ח"ג ממורה | *Guide* III, introduction | Krochmal's reference |
-| 4 | סנהדרין ס"ה, ס"ז | Sanhedrin 65b, 67b | Krochmal gives the leaves without the side |
-| 7 | שמצא דברים גדולים ע"י קריאתו בספרי הצאבה | cf. *Guide* III, 29 (given) | perhaps also III, 49 or the letter to Marseilles |
-| 8 | ספרי פ' ראה: בסתר לאמר | Sifrei Devarim 87 | section number not given in the English |
-| 22 | כדבר הרב במורה … שטן | cf. *Guide* III, 22 (given) | |
-| 24 | מלכין קדמאין דמיתו | Zohar, Idra Rabbah (III 128a, 135a?) | not given |
-| 33 | Origen on the Ophite diagram | *Contra Celsum* VI, 24–38 | not given |
-| 34 | שבת קט"ו, ע"א | Shabbat 116a | ⚠34:1 |
-| fn 28 | אמרה מדת הדין לפני הקב"ה; ורוח הקדש משיבתו | several places | not given |
-| fn 28 | במדרש משלי, עמדה שכינה לפני הקב"ה | Midrash Mishlei 22? | not given |
-| fn 28 | כת צדוק וביתוס | Avot DeRabbi Natan 5 | not given |
-| fn 29 | אתם ותלמידיכם … לכת שלישית | Chagigah 14b | the speaker there is Rabban Yoḥanan ben Zakkai (the words are of the heavenly voice in his dream) |
-| fn 30 | Tosefta Berakhot, end | Tosefta Berakhot 6:20 (7:20) | not given |
-| fn 30 | כי דבר ה' בזה זה הצדוקי | Sifrei Bamidbar 112; Sanhedrin 99a | not given; wording to compare |
-| fn 30 | סנהדרין ס"ה פ' אד"מ | Sanhedrin 39a (given) | the leaf ס"ה cannot be in chapter 4; perhaps ל"ט |
-| fn 30 | חגיגה ה', ב' | Chagigah 5b | Krochmal's reference |
-| fn 31 | הנשמה אומרת לנפש, והנפש אומרת למלאך | Vayikra Rabbah 32:2 or Kohelet Rabbah 10:20 | not given |
-| fn 31 | ב"ב ק"ד, שר של גיהנם, זרעו של שת | Shabbat 104a (given beside Krochmal's) | the homily on the alphabet; ב"ב ק"ד is a wrong reference, perhaps for שבת ק"ד |
-| fn 31 | זוממת והולכת | Shabbat 152b | after Rashi, "imprisoned"; check |
-| fn 30 | על דרך הנימוס | – | sense uncertain: "in the manner of courteous debate"; or "concerning the law / civil order" |
-| fn 30 | שאנחנו העומדים באחור לפני הכתוב | – | sense uncertain: "stand behindhand" (fall short), or "come later" |
-| fn 31 | שמות המלאכים עלו עמהם מבבל | cf. Jerusalem Talmud Rosh Hashanah 1:2 (given) | |
-| fn 31 | המשנה בברכות האומר: יברכוך טובים | cf. Mishnah Megillah 4:9 (given) | Krochmal says Berakhot; Rabbenu Yonah on Berakhot 5:3 |
-| fn 31 | הרמב"ן … הסוד בענין הבל | Ramban on Genesis 4 | not given |
-| fn 31 | נוצרה לארבעים יום | Menachot 99b? Niddah 30a? | not given |
-| fn 31 | רוחו של אדם הראשון | cf. Bereishit Rabbah 7:5 (given) | |
+| 3 | לצנועי תלמידיהם פעם בשבוע | cf. Kiddushin 71a (given) | שבוע taken as seven years; checked on Sefaria: right (Kiddushin 71a: the disciples in §10, the discreet in §12, "once in a week of years"; Krochmal joins them) |
+| 3 | הקדמות ח"ג ממורה | *Guide* III, introduction | Krochmal's reference; checked on Sefaria: right (Guide III, introduction: ולא קבלתי … ממלמד). Row 3 also got cf. Hilkhot Yesodei ha-Torah 4:10–13 |
+| 4 | סנהדרין ס"ה, ס"ז | Sanhedrin 65b, 67b | Krochmal gives the leaves without the side; checked on Sefaria: right (Sanhedrin 65b and 67b) |
+| 7 | שמצא דברים גדולים ע"י קריאתו בספרי הצאבה | cf. *Guide* III, 29 (given) | perhaps also III, 49 or the letter to Marseilles; checked on Sefaria: right (Guide III, 29, in the middle of the chapter; also III, 49) |
+| 8 | ספרי פ' ראה: בסתר לאמר | Sifrei Devarim 87 | section number not given in the English; checked on Sefaria: right; [Sifrei Devarim 87] added in the English |
+| 22 | כדבר הרב במורה … שטן | cf. *Guide* III, 22 (given) | checked on Sefaria: right (Guide III, 22) |
+| 24 | מלכין קדמאין דמיתו | Zohar, Idra Rabbah (III 128a, 135a?) | not given; found: Zohar, Sifra DiTzniuta 2:3 (ומלכין קדמאין מיתו); added with cf. |
+| 33 | Origen on the Ophite diagram | *Contra Celsum* VI, 24–38 | not given; not on Sefaria; not checked |
+| 34 | שבת קט"ו, ע"א | Shabbat 116a | ⚠34:1; checked on Sefaria: right (Shabbat 116a); the right leaf now stands in brackets beside Krochmal's |
+| fn 28 | אמרה מדת הדין לפני הקב"ה; ורוח הקדש משיבתו | several places | not given; found: Shabbat 55a; ורוח הקדש משיבתו: Eikhah Rabbah 2:23; both added with cf. |
+| fn 28 | במדרש משלי, עמדה שכינה לפני הקב"ה | Midrash Mishlei 22? | not given; found: Midrash Mishlei 22; added |
+| fn 28 | כת צדוק וביתוס | Avot DeRabbi Natan 5 | not given; found: Avot DeRabbi Natan 5:2; added with cf. |
+| fn 29 | אתם ותלמידיכם … לכת שלישית | Chagigah 14b | the speaker there is Rabban Yoḥanan ben Zakkai (the words are of the heavenly voice in his dream); checked on Sefaria: right (Chagigah 14b) |
+| fn 30 | Tosefta Berakhot, end | Tosefta Berakhot 6:20 (7:20) | not given; corrected to 6:26 (Sefaria's numbering); added. Yerushalmi Berakhot 9:1: right |
+| fn 30 | כי דבר ה' בזה זה הצדוקי | Sifrei Bamidbar 112; Sanhedrin 99a | not given; wording to compare; found: Sifrei Bamidbar 112 (זה צדוקי … זה אפיקורוס, where Krochmal has המינים); added with cf. Sanhedrin 99a has other wording |
+| fn 30 | סנהדרין ס"ה פ' אד"מ | Sanhedrin 39a (given) | the leaf ס"ה cannot be in chapter 4; perhaps ל"ט; checked on Sefaria: right (Sanhedrin 39a). "If so, concerning man" is Rabban Gamaliel's answer: [He answered him:] added |
+| fn 30 | חגיגה ה', ב' | Chagigah 5b | Krochmal's reference; checked on Sefaria: right (Chagigah 5b) |
+| fn 31 | הנשמה אומרת לנפש, והנפש אומרת למלאך | Vayikra Rabbah 32:2 or Kohelet Rabbah 10:20 | not given; found: Leviticus Rabbah 32:2; added with cf. |
+| fn 31 | ב"ב ק"ד, שר של גיהנם, זרעו של שת | Shabbat 104a (given beside Krochmal's) | the homily on the alphabet; ב"ב ק"ד is a wrong reference, perhaps for שבת ק"ד; checked on Sefaria: right (Shabbat 104a: זניני מזרעו של שת); nothing of the kind in Bava Batra 104a |
+| fn 31 | זוממת והולכת | Shabbat 152b | after Rashi, "imprisoned"; check; checked on Sefaria: right (Shabbat 152b; Rashi: חבושות בבית הסוהר) |
+| fn 30 | על דרך הנימוס | – | sense uncertain: "in the manner of courteous debate"; or "concerning the law / civil order"; no source; open |
+| fn 30 | שאנחנו העומדים באחור לפני הכתוב | – | sense uncertain: "stand behindhand" (fall short), or "come later"; no source; open |
+| fn 31 | שמות המלאכים עלו עמהם מבבל | cf. Jerusalem Talmud Rosh Hashanah 1:2 (given) | checked on Sefaria: right (Yerushalmi Rosh Hashanah 1:2) |
+| fn 31 | המשנה בברכות האומר: יברכוך טובים | cf. Mishnah Megillah 4:9 (given) | Krochmal says Berakhot; Rabbenu Yonah on Berakhot 5:3; checked on Sefaria: right (Mishnah Megillah 4:9; not in Mishnah Berakhot 5:3 on Sefaria) |
+| fn 31 | הרמב"ן … הסוד בענין הבל | Ramban on Genesis 4 | not given; found: Ramban on Genesis 4:1 (והסוד המקבל בענין הבל גדול מאד); added |
+| fn 31 | נוצרה לארבעים יום | Menachot 99b? Niddah 30a? | not given; found: Menachot 99b (ונשמה נוצרה בארבעים); added |
+| fn 31 | רוחו של אדם הראשון | cf. Bereishit Rabbah 7:5 (given) | checked on Sefaria: right (Bereshit Rabbah 7:5) |
 
 ## Part 30
 ### Words that look like typing faults
@@ -149,19 +152,19 @@ scan decides.
 ### References to check
 | Row | Words | Reference (given or thought of) | Remark |
 |---|---|---|---|
-| 3 | motto (row 2) קנני | Prov 8:22 | as in the file; "acquired" chosen, "made" is also possible |
-| 4 | ענין המאמר הזה כלו … חכמת התורה על האמת | Guide I, introduction | given |
-| 9 | לשון למודים; אבן בחן ופנת יקרת | Isa 50:4; Isa 28:16 | given |
-| 9 | החונו דעת | fourth blessing of the Amidah | not given |
-| 13 | לזרא | Num 11:20 | given with cf. |
-| 9 | מלאכת מחשבת | Exod 35:33 | given with cf.; translated "work of art" |
-| 15 | עשה אינו ישנו | Sefer Yetzirah 2:6 | given; the numbering differs between editions |
-| 15 | טוב לו לאדם שלא נברא | Eruvin 13b | given with cf.; wording there: נוח לו |
-| 20 | אחדות השוה … שוה לדבר ולתמורתו | R. Azriel of Gerona? | not given; to be identified |
-| 24 | דעת המדברים | Guide I, 73, first premise | given as I, 73 |
-| 27 | הקדמה א' תחלת ח"ב | Guide II, introduction, premise 1 | given |
-| note 34 | בטעון על אלה ההקדמות יכלו הימים | Guide I, 73, end of the third premise | Krochmal's reference; the wording not checked |
-| note 35 | כיד ה' הטובה עלינו; הבל נדף | Neh 2:8; Prov 21:6 | given with cf. |
+| 3 | motto (row 2) קנני | Prov 8:22 | as in the file; "acquired" chosen, "made" is also possible; checked on Sefaria: right (Prov 8:22) |
+| 4 | ענין המאמר הזה כלו … חכמת התורה על האמת | Guide I, introduction | given; checked on Sefaria: right (Guide, prefatory remarks, Ibn Tibbon: word for word) |
+| 9 | לשון למודים; אבן בחן ופנת יקרת | Isa 50:4; Isa 28:16 | given; checked on Sefaria: right (both) |
+| 9 | החונו דעת | fourth blessing of the Amidah | not given; prayer book; not checked |
+| 13 | לזרא | Num 11:20 | given with cf; checked on Sefaria: right |
+| 9 | מלאכת מחשבת | Exod 35:33 | given with cf.; translated "work of art"; checked on Sefaria: right |
+| 15 | עשה אינו ישנו | Sefer Yetzirah 2:6 | given; the numbering differs between editions; checked on Sefaria: right (Sefer Yetzirah 2:6 on Sefaria too) |
+| 15 | טוב לו לאדם שלא נברא | Eruvin 13b | given with cf.; wording there: נוח לו; checked on Sefaria: right (Eruvin 13b, נוח לו) |
+| 20 | אחדות השוה … שוה לדבר ולתמורתו | R. Azriel of Gerona? | not given; to be identified; the expression אחדות השוה stands in the introduction to the commentary on Sefer Yetzirah ascribed to the Ra'avad (the Thirty-Two Paths, path 5); the explanation שוה לדבר ולתמורתו was not found; not added |
+| 24 | דעת המדברים | Guide I, 73, first premise | given as I, 73; checked on Sefaria: right (Guide I, 73) |
+| 27 | הקדמה א' תחלת ח"ב | Guide II, introduction, premise 1 | given; checked on Sefaria: right (Guide II, introduction, premise 1) |
+| note 34 | בטעון על אלה ההקדמות יכלו הימים | Guide I, 73, end of the third premise | Krochmal's reference; the wording not checked; checked: right (Guide I, 73, end of the third premise). Ibn Tibbon has ובטעון על קיום אלו ההקדמות … כלו הימים, "in arguing for the maintenance of these premises"; "refuting" corrected to "arguing over" |
+| note 35 | כיד ה' הטובה עלינו; הבל נדף | Neh 2:8; Prov 21:6 | given with cf; checked on Sefaria: right (both) |
 
 ## Part 31
 ### Words that look like typing faults
@@ -892,14 +895,14 @@ Checked with IE and now certain: rows 8 (Ps 115:15–16), 12 (Ps 135:7), 40 (Job
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
 |---|---|---|---|
-| 2 | יוה"כ ... ביומא (מ') | מ"ו? or Shabbat | ⚠2:1 |
+| 2 | יוה"כ ... ביומא (מ') | מ"ו? or Shabbat | ⚠2:1; Yoma 46a quotes the words; so מ"ו is likely |
 | 2 | ובין בין ראש השנה | ובין ראש השנה | doubled word |
 | 2 | האמרים הנזכרים | האחרים |  |
-| 2 | דשטי דתלת שנין | דשעי | ⚠2:2 |
+| 2 | דשטי דתלת שנין | דשעי | ⚠2:2; settled: Arakhin 9b has דשעי |
 | 3 | כ"ט ויום | כ"ט יום | trivial, no ⚠ |
 | 3 | תשצ"ג | 792 by the sum | ⚠3:1; the traditional 793 = 720 + 73, Krochmal has 72; arithmetic: 12 × 2/3 h = 8 h a year, 24 h in 3 years; 1/15 h × 360 = 24 h; 7×30+5×29 = 355; 8×30+4×29 = 356: all agree |
 | 5 | יוש היטב | יושב / יושר | ⚠5:2 |
-| 5 | וחד תני השובה | חשובה | ⚠5:3 |
+| 5 | וחד תני השובה | חשובה | ⚠5:3; settled: Sukkah 50b has חשובה |
 | 5 | נגזר ממלת | נגזרת | trivial |
 | 7 | אורה של לנה | לבנה | trivial |
 | 7 | וצדקיה לאחר | לאחד | "as one"; trivial |
@@ -920,8 +923,8 @@ Checked with IE and now certain: rows 8 (Ps 115:15–16), 12 (Ps 135:7), 40 (Job
 | 12 | במאמר הנזגב | הנשגב | trivial |
 | 12 | הסוכה העליונה | הסבה | ⚠12:2 |
 | 16 | בשום עין הלכות נגעים | מסכת? | translated "tractate Negaim" |
-| 16 | ר' אליעזר בן ערך | אלעזר | ⚠16:1 |
-| 16 | להשיבן בליפתן |  | ⚠16:2 |
+| 16 | ר' אליעזר בן ערך | אלעזר | ⚠16:1; settled: the midrash has אלעזר |
+| 16 | להשיבן בליפתן |  | ⚠16:2; the midrash has the same words |
 | 24 | אֱלהֶיךָ | אֱלֹהֶיךָ | vowel; trivial |
 | 36 | ב"א על העסקים | כ"א | "except on"; trivial |
 | 36 | מהמלינים |  | sound: "the murmurers" (cf. Num 14:27, and ילינו in row 43); no ⚠ |
@@ -933,12 +936,12 @@ Checked with IE and now certain: rows 8 (Ps 115:15–16), 12 (Ps 135:7), 40 (Job
 | 38 | לההנצלותי | להתנצלותי | trivial |
 | 38 | עם שונים | שנים | ⚠38:1 |
 | 39 | גר ישראל | נר | ⚠39:1 |
-| 39 | שרש השכל והמדע; העיקר |  | ⚠39:2 |
+| 39 | שרש השכל והמדע; העיקר |  | ⚠39:2; settled by the responsum; ⚠ taken out |
 | 39 | closing marks “ ” |  | quotation marks in the wrong place (rows 35, 39, 40): placed by the sense |
 | 40 | התרתרים | התתרים | ⚠40:1 |
 | 40 | דווים | דוויים | trivial |
 | 40 | שחבר | שחברו | trivial |
-| 41 | דפקרי בעיקר | דכפרי | ⚠41:1 |
+| 41 | דפקרי בעיקר | דכפרי | ⚠41:1; settled by the responsum: דכפרי |
 | 47 | רעדוקציאָן | דעדוקציאן | ⚠47:1 |
 | 47 | ובמקום ציור | ובמקום בלי ציור | ⚠47:2 |
 | 47 | לפי חכמה ההנדסה | חכמת | trivial |
@@ -961,39 +964,39 @@ Checked with IE and now certain: rows 8 (Ps 115:15–16), 12 (Ps 135:7), 40 (Job
 ### References to check
 | Row | Words | Reference (given or thought of) | Remark |
 |---|---|---|---|
-| 2 | חלבי שבת קריבין ביוה"כ | Mishnah Shabbat 15:3 (given with cf.) | text: Yoma 40 |
-| 2 | לא היו תוקעין ... לא היו מבדילין | Shabbat 114b (given with cf.); also Chullin 26b | from memory |
-| 2 | מימות עזרא | Rosh Hashanah 19b (cf.) | also Beitzah 6a, 22b |
-| 3 | אין חדשה של לבנה | Rosh Hashanah 25a (cf.) |  |
-| 4 | בכל המקום אשר תזכיר | Exod 20:21 | 20:20 or 20:24 in other countings; Avot 3:6 ends with this verse |
-| 5 | משם שואבים רוח הקדש | Yerushalmi Sukkah 5:1 (cf.) | Tosafot on Sukkah 50 not given |
-| 7 | שמות רבה פ' ט"ו | 15:26 |  |
-| 7 | Zohar without Joash; "commentary on Chronicles" without Amon and Jehoiakim |  | not identified |
-| 8 | וכל הנך דרשות לא משנה |  | Rashi on Sanhedrin 97b; wording not checked |
-| 9 | י"א |  | Archelaus: Josephus has nine or ten years |
-| 10 | הר המלך; הורקנוס / ינאי | Gittin 57a; Kiddushin 66a |  |
-| 11 | חוץ מצנים פחים | Ketubot 30a |  |
-| 12 | הכל צפוי | Mishnah Avot 3:15 | 3:19 in other countings |
-| 12 | הראב"ד |  | source of the quotation (perhaps through Ein Yaakov / Bahya) not checked |
-| 13 | חולין ע"ז ב' | Chullin 84b | Krochmal's page kept, 84b in brackets |
-| 14 | כהן המסייע בבית הגרנות |  | saying on Prov 29:4: cf. Ketubot 105b (another wording); not given |
-| 15 | שלשה כתרים | Mishnah Avot 4:13 |  |
-| 16 | חמשה תלמידים | Kohelet Rabbah 7:7 | section number in Sefaria to be checked |
-| 17 | משל מוסרי |  | Franklin's "Parable against Persecution" (his English has 198 years, the Hebrew 199); the text does not name him, so nothing is said in the translation |
-| 37 | כונתו רצויה | Kuzari 1:1 (cf.) |  |
-| 37 | ומיטב השיר כזבו |  | medieval saying; no reference given |
-| 39 | הלכות ממרים פ' ד' | 3:3 (given with cf.) | Krochmal's chapter kept |
-| 39 | ספרי מינים | Shabbat 116a (cf.) |  |
-| 39 | responsum of Maimonides on the Karaites |  | not checked |
-| 40 | רחמנים וגומלי חסדים | Yevamot 79a (cf.) |  |
-| 41 | אין אנחנו שוללים | Kuzari 1:111 (cf.) |  |
-| 41 | חסידי או"ה | Tosefta Sanhedrin 13:1 (cf.); Hilkhot Melakhim 8:11 (cf.) | Tosefta: 13:1 or 13:2 |
-| 41 | ש"ע י"ד סי' ב' וסי' רס"ז |  | kept |
-| 42 | לקרב המרוחקים | Mishnah Eduyot 8:7 (cf.) |  |
-| 42 | הכוזר מאמר ג' מסימן מ"ג |  | kept |
-| 45 | יום ג' י"ג תמוז תקע"ו | Tuesday, 9 July 1816 | computed; the weekday agrees |
-| 49 | שתים עשרה שאלות |  | She'elot Sha'ul; the abbreviation של"ש is given as S. L. S.; the man was not identified |
-| 56 | פרק שכל משכיל מושכל | Guide I, 68 | the chapter on the intellect, that which thinks and that which is thought; Givat ha-Moreh there |
+| 2 | חלבי שבת קריבין ביוה"כ | Mishnah Shabbat 15:3 (given with cf.) | text: Yoma 40; checked on Sefaria: right (Mishnah Shabbat 15:3; the words are also quoted in Yoma 46a, nothing in Yoma 40) |
+| 2 | לא היו תוקעין ... לא היו מבדילין | Shabbat 114b (given with cf.); also Chullin 26b | from memory; checked on Sefaria: right (Shabbat 114b, word for word; the second half is Yom Kippur that falls after the Sabbath: [when it fell] added) |
+| 2 | מימות עזרא | Rosh Hashanah 19b (cf.) | also Beitzah 6a, 22b; checked on Sefaria: right (Rosh Hashanah 19b) |
+| 3 | אין חדשה של לבנה | Rosh Hashanah 25a (cf.) | checked on Sefaria: right (Rosh Hashanah 25a, with the 73 parts) |
+| 4 | בכל המקום אשר תזכיר | Exod 20:21 | 20:20 or 20:24 in other countings; Avot 3:6 ends with this verse; checked on Sefaria: right (20:21 on Sefaria; Avot 3:6 and Sukkah 53a have אזכיר) |
+| 5 | משם שואבים רוח הקדש | Yerushalmi Sukkah 5:1 (cf.) | Tosafot on Sukkah 50 not given; checked on Sefaria: right (Yerushalmi Sukkah 5:1); the question on standing overnight is Tosafot on Sukkah 50a: added with cf.; the cock-crow is Mishnah Sukkah 5:4: added |
+| 7 | שמות רבה פ' ט"ו | 15:26 | checked on Sefaria: right (15:26; the same sixteen kings) |
+| 7 | Zohar without Joash; "commentary on Chronicles" without Amon and Jehoiakim |  | not identified; not found |
+| 8 | וכל הנך דרשות לא משנה |  | Rashi on Sanhedrin 97b; wording not checked; checked on Sefaria: right (Rashi on Sanhedrin 97b: לאו משנה ולאו ברייתא); added |
+| 9 | י"א |  | Archelaus: Josephus has nine or ten years; no source on Sefaria; not checked |
+| 10 | הר המלך; הורקנוס / ינאי | Gittin 57a; Kiddushin 66a | checked on Sefaria: right (Gittin 57a; Kiddushin 66a) |
+| 11 | חוץ מצנים פחים | Ketubot 30a | checked on Sefaria: right (Ketubot 30a) |
+| 12 | הכל צפוי | Mishnah Avot 3:15 | 3:19 in other countings; checked on Sefaria: right (3:15) |
+| 12 | הראב"ד |  | source of the quotation (perhaps through Ein Yaakov / Bahya) not checked; not found |
+| 13 | חולין ע"ז ב' | Chullin 84b | Krochmal's page kept, 84b in brackets; checked on Sefaria: right (Chullin 84b) |
+| 14 | כהן המסייע בבית הגרנות |  | saying on Prov 29:4: cf. Ketubot 105b (another wording); not given; found: Ketubot 105b (לכהן שמחזר על הגרנות, on this verse); added with cf. The wording המסייע בבית הגרנות comes from Kiddushin 6b and other places, on another matter |
+| 15 | שלשה כתרים | Mishnah Avot 4:13 | checked on Sefaria: right |
+| 16 | חמשה תלמידים | Kohelet Rabbah 7:7 | section number in Sefaria to be checked; checked on Sefaria: right (Kohelet Rabbah 7:7; the midrash has אלעזר בן ערך). Mishnah Negaim 13:9: right |
+| 17 | משל מוסרי |  | Franklin's "Parable against Persecution" (his English has 198 years, the Hebrew 199); the text does not name him, so nothing is said in the translation; not on Sefaria; not checked |
+| 37 | כונתו רצויה | Kuzari 1:1 (cf.) | checked on Sefaria: right |
+| 37 | ומיטב השיר כזבו |  | medieval saying; no reference given; not looked for |
+| 39 | הלכות ממרים פ' ד' | 3:3 (given with cf.) | Krochmal's chapter kept; checked on Sefaria: right (3:3; nothing in chapter 4) |
+| 39 | ספרי מינים | Shabbat 116a (cf.) | checked on Sefaria: right (Shabbat 116a) |
+| 39 | responsum of Maimonides on the Karaites |  | not checked; found: Teshuvot HaRambam 163; added here and in row 42. It has ושורש … ומדע, העיקר בינותי, so the division of the sentence is right (⚠39:2 taken out). The words דהנהו מילי דר' טרפון are Maimonides' own there, not Hai's: new ⚠39:2 |
+| 40 | רחמנים וגומלי חסדים | Yevamot 79a (cf.) | checked on Sefaria: right |
+| 41 | אין אנחנו שוללים | Kuzari 1:111 (cf.) | the passage is numbered 1:117 on Sefaria (1:111 in the printed editions); both given. The Kuzari has only גמול מעשיו הטובים: the quotation now ends there |
+| 41 | חסידי או"ה | Tosefta Sanhedrin 13:1 (cf.); Hilkhot Melakhim 8:11 (cf.) | Tosefta: 13:1 or 13:2; checked on Sefaria: right (Tosefta 13:1, the only paragraph of the chapter on Sefaria; Melakhim 8:11) |
+| 41 | ש"ע י"ד סי' ב' וסי' רס"ז |  | kept; kept; not checked |
+| 42 | לקרב המרוחקים | Mishnah Eduyot 8:7 (cf.) | checked on Sefaria: right |
+| 42 | הכוזר מאמר ג' מסימן מ"ג |  | kept; kept; Kuzari 3:43 looked at, 3:65 on Zadok and Boethus |
+| 45 | יום ג' י"ג תמוז תקע"ו | Tuesday, 9 July 1816 | computed; the weekday agrees; no source needed |
+| 49 | שתים עשרה שאלות |  | She'elot Sha'ul; the abbreviation של"ש is given as S. L. S.; the man was not identified; She'elot Sha'ul is not on Sefaria; not checked |
+| 56 | פרק שכל משכיל מושכל | Guide I, 68 | the chapter on the intellect, that which thinks and that which is thought; Givat ha-Moreh there; checked on Sefaria: right (Guide I, 68) |
 
 ## Part 41
 ### Words that look like typing faults
@@ -1034,33 +1037,33 @@ Checked with IE and now certain: rows 8 (Ps 115:15–16), 12 (Ps 135:7), 40 (Job
 ### References to check
 | Row | Words | Reference (given or thought of) | Remark |
 |---|---|---|---|
-| 1 | גאָלדבערג | Samuel Leib Goldenberg, editor of Kerem Ḥemed | ⚠1:1; name, not a reference |
-| 2 | ארץ משם יצא לחם | cf. Job 28:5 | verse has ממנה |
-| 4 | אין לנו בו אלא חדושו | not given (Chullin 60b was taken out) | Talmudic idiom אין לך בו אלא חדושו; place to be found |
-| 6 | אין כאן כוס של ברכה | Hasagot, Hilkhot Teshuvah 8:4 |  |
-| 6 | בפ"ז מהלכות מלכים | 11:3 given beside it | ⚠6:1 |
-| 6 | חלק: שהרגו לאיש ההוא | cf. Sanhedrin 93b |  |
-| 7 | אחורי הפרגוד | cf. Berakhot 18b |  |
-| 8 | מאורות נתן … קדושים; המתגאה | the hymns El Barukh and El Adon | weekday and Sabbath yotzer |
-| 11 | אחר כונת הלב הן הן הדברים | Berakhot 15a | also Megillah 20a |
-| 14 | חסידי או"ה | cf. Tosefta Sanhedrin 13:2 |  |
-| 14 | אין חכמה באדום … יש תורה באדום | cf. Eikhah Rabbah 2:13 | the midrash is usually quoted with גוים |
-| 14 | כל שוגה בה לא יחכם | Prov 20:1 | verse has בו |
-| 15 | העתרת דבריהם | cf. Ezek 35:13 |  |
-| 15 | ברומו של עולם | cf. Berakhot 6b |  |
-| 21 | שלא שמשו כל צרכם | cf. Sanhedrin 88b | also Sotah 47b |
-| 22 | מה שתלמיד ותיק עתיד לחדש | cf. Jerusalem Talmud Peah 2:4 |  |
-| 22 | לסבר את העין / האזן; סימן הניכר להם | not given; Mekhilta? |  |
-| 22 | המשל הזה אינו כלום | cf. Shir HaShirim Rabbah 1:8 |  |
-| 22 | גדול כחן של נביאים | cf. Bereshit Rabbah 27:1 |  |
-| 24 | בשמים ראש תשובה רנ"א | as Krochmal gives it | responsum 251 not checked |
-| 26 | קשים לקנותם ונוחים להפסידם | cf. Chagigah 15a |  |
-| 27 | בפרק השביעי מהלכות מלכים | 11:4 given beside it | ⚠27:1 |
-| 27 | דברים שהעתיקן עתיק יומין | cf. Pesachim 119a |  |
-| 28 | ומי שהוא בעל דעת … | Maimonides' letter to R. Joseph ben Judah | not checked |
-| 32 | אזנים לתורה, כקופה | cf. Eruvin 21b |  |
-| 34 | הרשב"ם, תחלת וישב | on Gen 37:2 |  |
-| 35 | נובלות חכמה קל"ד–ק"מ | as Krochmal gives it | not checked |
-| 36 | צדקו כל דברי ר' אברהם | Naḥmanides on Exod 6:2 |  |
-| 36 | בפ' תשא הבין בטוב שכלו | verse not given | ⚠36:1 |
-| 36 | והאבדתי / ונכרתה | Ibn Ezra on Lev 23:30; Naḥmanides on Lev 18:29 |  |
+| 1 | גאָלדבערג | Samuel Leib Goldenberg, editor of Kerem Ḥemed | ⚠1:1; name, not a reference; not a reference |
+| 2 | ארץ משם יצא לחם | cf. Job 28:5 | verse has ממנה; checked on Sefaria: right |
+| 4 | אין לנו בו אלא חדושו | not given (Chullin 60b was taken out) | Talmudic idiom אין לך בו אלא חדושו; place to be found; found: Shevuot 25b (אין לך בו אלא חידושו בלבד); added with cf. |
+| 6 | אין כאן כוס של ברכה | Hasagot, Hilkhot Teshuvah 8:4 | checked on Sefaria: right |
+| 6 | בפ"ז מהלכות מלכים | 11:3 given beside it | ⚠6:1; checked on Sefaria: right (11:3; chapter 7 is on the priest anointed for war); the Ra'avad's note there (Hasagot 11:3) added |
+| 6 | חלק: שהרגו לאיש ההוא | cf. Sanhedrin 93b | checked on Sefaria: right (Sanhedrin 93b); cf. taken out |
+| 7 | אחורי הפרגוד | cf. Berakhot 18b | checked on Sefaria: right |
+| 8 | מאורות נתן … קדושים; המתגאה | the hymns El Barukh and El Adon | weekday and Sabbath yotzer; prayer book; not checked |
+| 11 | אחר כונת הלב הן הן הדברים | Berakhot 15a | also Megillah 20a; checked on Sefaria: right (Berakhot 15a; also Megillah 20a) |
+| 14 | חסידי או"ה | cf. Tosefta Sanhedrin 13:2 | corrected to Tosefta Sanhedrin 13:1 (there is no 13:2 on Sefaria) |
+| 14 | אין חכמה באדום … יש תורה באדום | cf. Eikhah Rabbah 2:13 | the midrash is usually quoted with גוים; checked on Sefaria: right (Eikhah Rabbah 2:13; the midrash has בגוים, and "there is wisdom … believe it", the same sense) |
+| 14 | כל שוגה בה לא יחכם | Prov 20:1 | verse has בו; checked on Sefaria: right |
+| 15 | העתרת דבריהם | cf. Ezek 35:13 | checked on Sefaria: right |
+| 15 | ברומו של עולם | cf. Berakhot 6b | checked on Sefaria: right |
+| 21 | שלא שמשו כל צרכם | cf. Sanhedrin 88b | also Sotah 47b; checked on Sefaria: right |
+| 22 | מה שתלמיד ותיק עתיד לחדש | cf. Jerusalem Talmud Peah 2:4 | checked on Sefaria: right (Yerushalmi Peah 2:4); Megillah 19b added for "showed Moses" |
+| 22 | לסבר את העין / האזן; סימן הניכר להם | not given; Mekhilta? | found: Mekhilta, Bachodesh 4 (the ear); Avot DeRabbi Natan 2:6 (eye and ear); added with cf. סימן הניכר להם: only in Rashi on Exod 19:18; not added |
+| 22 | המשל הזה אינו כלום | cf. Shir HaShirim Rabbah 1:8 | corrected to Shir HaShirim Rabbah 1:1 (paragraph 8 on Sefaria): אל יהי המשל הזה קל בעיניך |
+| 22 | גדול כחן של נביאים | cf. Bereshit Rabbah 27:1 | checked on Sefaria: right |
+| 24 | בשמים ראש תשובה רנ"א | as Krochmal gives it | responsum 251 not checked; not on Sefaria; not checked |
+| 26 | קשים לקנותם ונוחים להפסידם | cf. Chagigah 15a | checked on Sefaria: right |
+| 27 | בפרק השביעי מהלכות מלכים | 11:4 given beside it | ⚠27:1; checked on Sefaria: right (11:4). The responsa named before it: Teshuvot HaRambam 163 (Karaites) and 160 (Muslims, to the proselyte); added |
+| 27 | דברים שהעתיקן עתיק יומין | cf. Pesachim 119a | checked on Sefaria: right |
+| 28 | ומי שהוא בעל דעת … | Maimonides' letter to R. Joseph ben Judah | not checked; found: Iggerot HaRambam, Teshuvat She'elot 68 and 70; the quotations agree; added |
+| 32 | אזנים לתורה, כקופה | cf. Eruvin 21b | checked on Sefaria: right |
+| 34 | הרשב"ם, תחלת וישב | on Gen 37:2 | checked on Sefaria: right |
+| 35 | נובלות חכמה קל"ד–ק"מ | as Krochmal gives it | not checked; not on Sefaria; not checked |
+| 36 | צדקו כל דברי ר' אברהם | Naḥmanides on Exod 6:2 | corrected to Naḥmanides on Exod 6:3. "He who prides himself on his secrets": Naḥmanides on Gen 24:1; added |
+| 36 | בפ' תשא הבין בטוב שכלו | verse not given | ⚠36:1; found: Naḥmanides on Exod 33:12 (… אבל לא יוכל לדעת האמת כי לא שמע ולא ינבא); added, the omitted words given in brackets, ⚠36:1 taken out |
+| 36 | והאבדתי / ונכרתה | Ibn Ezra on Lev 23:30; Naḥmanides on Lev 18:29 | checked on Sefaria: right (both; Naḥmanides has תכחד for תכרת, see ⚠36:1) |
