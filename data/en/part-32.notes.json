@@ -1,15 +1,27 @@
 {
  "1:1": {
   "he": "“הנה האחד אין לו תמונה” … “שהנקודה אינה כ”א כח מפעל רוחני להתהוות כל תמונה כי מאתו יצאו\"",
-  "note": "The quotation marks in the text are out of order: they take in Krochmal's clause about the point. Read as Ibn Ezra's sentence \"Behold, the one has no figure, and it is in the manner of a general to all the figures, for from it they came forth\", with Krochmal's explanations between its parts."
+  "note": "The quotation marks in the text are out of order: they take in Krochmal's clause about the point. Ibn Ezra's commentary (Sefaria) has והנה האחד אין לו תמונה והוא כדרך כלל לכל התמונות כי מאתו יצאו; the rest is Krochmal's explanation."
  },
  "3:1": {
   "he": "וקטב פנימי או חיצוני",
   "note": "The text has קטב (\"pole\"); read as קצב, \"measure\", which Krochmal joins with number in the section before (לכל קצב ומספר)."
  },
+ "10:1": {
+  "he": "וזה היחיד שאין למעלה ממנו",
+  "note": "Ibn Ezra's commentary on Isaiah 43:10 (Sefaria) has הייחוד, \"this is the unity above which there is none\". Translated as Krochmal gives it."
+ },
  "12:1": {
   "he": "ואתן לך משל אחר. המובן האמתי",
-  "note": "The same words open the next row, before the parable of the soul, which Krochmal calls the second. Here, before the first parable, אחר (\"another\") may have been repeated by mistake, for \"And I will give you a parable\"."
+  "note": "The text has אחר (\"another\"). Ibn Ezra's commentary on Exodus 25:40 (Sefaria) has אחד, \"one parable\", and goes on at once with \"the darkening of the moon, when the shadow of the earth enters\"; \"another parable\" comes only in the next row."
+ },
+ "13:1": {
+  "he": "קבל בכל כח הנשמה",
+  "note": "The text has \"received in all the power of the soul\". Ibn Ezra's commentary (Sefaria) has קבל כח הנשמה, \"received the power of the soul\"; translated so."
+ },
+ "14:1": {
+  "he": "ובכח השם הנכבד ידענו",
+  "note": "The text has ובכח (\"and by the power of\"). Ibn Ezra's commentary (Sefaria) has וככה, \"and so too\", which joins the parable to what it stands for; translated so."
  },
  "16:1": {
   "he": "ומה שהוא יותר כללי ואישי",
@@ -23,17 +35,25 @@
   "he": "או כללותו במושגו התבוניי",
   "note": "The text has או (\"or\"); read as אך, \"but\": each created thing is finite, but the totality of them is infinite."
  },
+ "30:1": {
+  "he": "כי שם עצם איננו מקרה",
+  "note": "Ibn Ezra's commentary (Sefaria) has במקרה, \"is not by accident\". Translated as Krochmal gives it."
+ },
  "31:1": {
   "he": "רק יאמר בכח",
-  "note": "The text has בכח (\"in potentiality\", \"by force\"); read as ככה, \"thus\": the plural form is right only for the name of the people, \"Israelites\"."
+  "note": "The text has בכח (\"in potentiality\", \"by force\"). Ibn Ezra's commentary (Sefaria) has ככה, \"thus\": the plural form is right only for the name of the people, \"Israelites\"."
  },
  "33:1": {
   "he": "יצחק הדוד",
-  "note": "The text has הדוד (\"the uncle\" or \"the beloved\"); read as הדור, \"the generation\", which suits a poet's praise of a great rabbi."
+  "note": "The text has הדוד (\"the uncle\" or \"the beloved\"). Ibn Ezra's commentary (Sefaria) has הדור, \"the generation\"."
+ },
+ "33:2": {
+  "he": "כי האחד עומד בעצמו",
+  "note": "The text has האחד (\"the one\"). Ibn Ezra's commentary (Sefaria) has העצם, \"the substance\" (the same word as in \"proper name\"), which gives the reason; translated so."
  },
  "36:1": {
   "he": "(שמות ג' מ\"ו)",
-  "note": "Exodus 3 has only 22 verses. Probably 3:15 (ט\"ו), Ibn Ezra's long comment on the divine names."
+  "note": "Exodus 3 has only 22 verses. The words stand in Ibn Ezra's commentary on 3:15 (ט\"ו)."
  },
  "36:2": {
   "he": "ובשינוי עולמיי",
@@ -46,5 +66,9 @@
  "40:1": {
   "he": "לעין הדק יותר",
   "note": "The text has לעין (\"to the eye\"); read as לענין, \"in the matter\", since the next words are \"which is the substance of the intellect\"."
+ },
+ "41:1": {
+  "he": "רק הוא מחובר מאחרים",
+  "note": "The text has מאחרים (\"of others\"). Ibn Ezra's commentary on Exodus 26:6 (Sefaria) has מאחדים, \"of units\"; translated so."
  }
 }
