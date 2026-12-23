@@ -419,6 +419,113 @@ scan decides.
 | 21, 22, 25, 26 | Ibn Ezra on the Name | Exod 3:15, 15:2, 33:21? | places not given |
 | 28 | ואם היתה כך יכולת | the note of the edition: General Introduction | |
 
+## Part 40
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 2 | יוה"כ ... ביומא (מ') | מ"ו? or Shabbat | ⚠2:1 |
+| 2 | ובין בין ראש השנה | ובין ראש השנה | doubled word |
+| 2 | האמרים הנזכרים | האחרים |  |
+| 2 | דשטי דתלת שנין | דשעי | ⚠2:2 |
+| 3 | כ"ט ויום | כ"ט יום | trivial, no ⚠ |
+| 3 | תשצ"ג | 792 by the sum | ⚠3:1; the traditional 793 = 720 + 73, Krochmal has 72; arithmetic: 12 × 2/3 h = 8 h a year, 24 h in 3 years; 1/15 h × 360 = 24 h; 7×30+5×29 = 355; 8×30+4×29 = 356: all agree |
+| 5 | יוש היטב | יושב / יושר | ⚠5:2 |
+| 5 | וחד תני השובה | חשובה | ⚠5:3 |
+| 5 | נגזר ממלת | נגזרת | trivial |
+| 7 | אורה של לנה | לבנה | trivial |
+| 7 | וצדקיה לאחר | לאחד | "as one"; trivial |
+| 7 | אולם שנה במה | שגה | "he erred" |
+| 7 | שבעה עשר | שמונה עשר | ⚠7:1 |
+| 8 | בזמן כן כוזיבא | בן | trivial |
+| 8 | מלכות ראשונה ... כלומר שלא מצאם במקום אחר לפרשם |  | sense taken: did not find them explained elsewhere |
+| 9 | זרים מישראל אך לא |  | ⚠9:1 |
+| 9 | ד"ה ח' | ד"ה א' | ⚠9:2 |
+| 9 | כ"ז ליונים | ר"ז | ⚠9:3; Gate 10 (part 13) has 207 |
+| 9 | רע"ז | רע"ה? | ⚠9:4; Gate 10 (part 14): 273 and 275 |
+| 9 | עדן ועדנין | עדן עדנין |  |
+| 9 | ורק נתן אומר | ורק ר' נתן (or ור' נתן) |  |
+| 9 | בדרשות קצין אלו | קיצין | "ends" |
+| 11 | שנמסכו | שנמסרו | trivial |
+| 11 | רוב מעשה הנם מתדמים | מעשה הנס | ⚠11:1; "miraculous deeds" |
+| 12 | אך עלומי הטבע | אף | ⚠12:1 |
+| 12 | במאמר הנזגב | הנשגב | trivial |
+| 12 | הסוכה העליונה | הסבה | ⚠12:2 |
+| 16 | בשום עין הלכות נגעים | מסכת? | translated "tractate Negaim" |
+| 16 | ר' אליעזר בן ערך | אלעזר | ⚠16:1 |
+| 16 | להשיבן בליפתן |  | ⚠16:2 |
+| 24 | אֱלהֶיךָ | אֱלֹהֶיךָ | vowel; trivial |
+| 36 | ב"א על העסקים | כ"א | "except on"; trivial |
+| 36 | מהמלינים |  | sound: "the murmurers" (cf. Num 14:27, and ילינו in row 43); no ⚠ |
+| 36 | בשתי מהם | בושתי | ⚠36:1 |
+| 36 | מצאוני עוני | מצאני עוני | "my sin found me out" |
+| 36 | ורזים | ורזים (lean) | kept |
+| 36 | עמל בהורה | בתורה | trivial |
+| 38 | עשה ואת אפוא | זאת | trivial |
+| 38 | לההנצלותי | להתנצלותי | trivial |
+| 38 | עם שונים | שנים | ⚠38:1 |
+| 39 | גר ישראל | נר | ⚠39:1 |
+| 39 | שרש השכל והמדע; העיקר |  | ⚠39:2 |
+| 39 | closing marks “ ” |  | quotation marks in the wrong place (rows 35, 39, 40): placed by the sense |
+| 40 | התרתרים | התתרים | ⚠40:1 |
+| 40 | דווים | דוויים | trivial |
+| 40 | שחבר | שחברו | trivial |
+| 41 | דפקרי בעיקר | דכפרי | ⚠41:1 |
+| 47 | רעדוקציאָן | דעדוקציאן | ⚠47:1 |
+| 47 | ובמקום ציור | ובמקום בלי ציור | ⚠47:2 |
+| 47 | לפי חכמה ההנדסה | חכמת | trivial |
+| 49 | אבן רש"ד | רש"ד | Averroes |
+| 49 | אחי אחרת |  | ⚠49:1 |
+| 50 | ולכה איפוא מה אעשה בני |  | sound: the words of Gen 27:37 |
+| 50 | מחיתו | מחייתו | "his livelihood" |
+| 50 | ולגוי | ולגוי = my body | ⚠50:1 |
+| 51 | אשר לא כדת המוסר, אלא שבזה |  | "which is not according to …" |
+| 52 | מעיר ע"ז | מעיד | ⚠52:1 |
+| 52 | ולו פעולת | ולו לבדו? |  |
+| 52 | ההרגלות, ההרגלה | ההרגשות, ההרגשה | ⚠52:2; also row 55 |
+| 52 | נשואיו | נושאיו | objects |
+| 54 | קטן עם העדר | קנין עם העדר | ⚠54:1; "possession" |
+| 54 | הרגשותיהם | הרגשותיו? | "its sensations" |
+| 54 | בצורנו | בציורנו | ⚠54:2 |
+| 55 | אשר ... משיג אותו |  | "attribute that comes to it" |
+| 56 | אחרות כזו | אחדות | ⚠56:1 |
+| 56 | לאותו ענין |  | ⚠56:2 |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 2 | חלבי שבת קריבין ביוה"כ | Mishnah Shabbat 15:3 (given with cf.) | text: Yoma 40 |
+| 2 | לא היו תוקעין ... לא היו מבדילין | Shabbat 114b (given with cf.); also Chullin 26b | from memory |
+| 2 | מימות עזרא | Rosh Hashanah 19b (cf.) | also Beitzah 6a, 22b |
+| 3 | אין חדשה של לבנה | Rosh Hashanah 25a (cf.) |  |
+| 4 | בכל המקום אשר תזכיר | Exod 20:21 | 20:20 or 20:24 in other countings; Avot 3:6 ends with this verse |
+| 5 | משם שואבים רוח הקדש | Yerushalmi Sukkah 5:1 (cf.) | Tosafot on Sukkah 50 not given |
+| 7 | שמות רבה פ' ט"ו | 15:26 |  |
+| 7 | Zohar without Joash; "commentary on Chronicles" without Amon and Jehoiakim |  | not identified |
+| 8 | וכל הנך דרשות לא משנה |  | Rashi on Sanhedrin 97b; wording not checked |
+| 9 | י"א |  | Archelaus: Josephus has nine or ten years |
+| 10 | הר המלך; הורקנוס / ינאי | Gittin 57a; Kiddushin 66a |  |
+| 11 | חוץ מצנים פחים | Ketubot 30a |  |
+| 12 | הכל צפוי | Mishnah Avot 3:15 | 3:19 in other countings |
+| 12 | הראב"ד |  | source of the quotation (perhaps through Ein Yaakov / Bahya) not checked |
+| 13 | חולין ע"ז ב' | Chullin 84b | Krochmal's page kept, 84b in brackets |
+| 14 | כהן המסייע בבית הגרנות |  | saying on Prov 29:4: cf. Ketubot 105b (another wording); not given |
+| 15 | שלשה כתרים | Mishnah Avot 4:13 |  |
+| 16 | חמשה תלמידים | Kohelet Rabbah 7:7 | section number in Sefaria to be checked |
+| 17 | משל מוסרי |  | Franklin's "Parable against Persecution" (his English has 198 years, the Hebrew 199); the text does not name him, so nothing is said in the translation |
+| 37 | כונתו רצויה | Kuzari 1:1 (cf.) |  |
+| 37 | ומיטב השיר כזבו |  | medieval saying; no reference given |
+| 39 | הלכות ממרים פ' ד' | 3:3 (given with cf.) | Krochmal's chapter kept |
+| 39 | ספרי מינים | Shabbat 116a (cf.) |  |
+| 39 | responsum of Maimonides on the Karaites |  | not checked |
+| 40 | רחמנים וגומלי חסדים | Yevamot 79a (cf.) |  |
+| 41 | אין אנחנו שוללים | Kuzari 1:111 (cf.) |  |
+| 41 | חסידי או"ה | Tosefta Sanhedrin 13:1 (cf.); Hilkhot Melakhim 8:11 (cf.) | Tosefta: 13:1 or 13:2 |
+| 41 | ש"ע י"ד סי' ב' וסי' רס"ז |  | kept |
+| 42 | לקרב המרוחקים | Mishnah Eduyot 8:7 (cf.) |  |
+| 42 | הכוזר מאמר ג' מסימן מ"ג |  | kept |
+| 45 | יום ג' י"ג תמוז תקע"ו | Tuesday, 9 July 1816 | computed; the weekday agrees |
+| 49 | שתים עשרה שאלות |  | She'elot Sha'ul; the abbreviation של"ש is given as S. L. S.; the man was not identified |
+| 56 | פרק שכל משכיל מושכל | Guide I, 68 | the chapter on the intellect, that which thinks and that which is thought; Givat ha-Moreh there |
+
 ## Part 41
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
