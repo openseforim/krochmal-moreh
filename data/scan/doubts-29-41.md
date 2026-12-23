@@ -277,3 +277,68 @@ scan decides.
 | 37 | לא יוסיף ולא יגרע | cf. Eccl 3:14 / Deut 13:1 | not given |
 | 38 | השר הגדול | cf. Dan 12:1 | given |
 | 41 | התורה וכסא הכבוד נבראו קודם העולם; ר' אבא | cf. Genesis Rabbah 1:4 | there R. Abba bar Kahana |
+
+## Part 34
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 2 | למחקר ולעיון במה. שגילו | במה שגילו | false full stop |
+| 3 | “על. שלשה דברים” | “על שלשה דברים” | false full stop |
+| 4 | אלהים הכין דרכה | הבין | ⚠4:1; Job 28:23 |
+| 4 | אם תדרשהו | תדרשנו | 1 Chr 28:9; perhaps quoted from memory |
+| 4 | המתנגדים הנזכר ונודע | הנזכרים, ונודע | |
+| 4 | כפי מה שהרמזנו בקודם | שרמזנו | |
+| 5 | וכל שמותיהם באלהות | שטותיהם | ⚠5:1 |
+| 5 | (ג' ב') | | the place of the comment in Exod 3 to be checked |
+| 6 | וכן הוא גבולות ההויות | וכן הם | |
+| 7 | היא השנת מציאות | השגת | translated "apprehension" |
+| 8 | הבכ"ת | הבב"ת | = בלתי בעל תכלית |
+| 8 | “ולפי שהדעת … מלת **אמצא** | | closing quotation mark missing; also at the end of the quotations from Tetzaveh and Isaiah |
+| 9 | זינגליכע | זינליכע | sinnliche |
+| 10 | כח יש מבלי מה | | ⚠10:1; division of the words |
+| 10 | הבב"ת), "נהיה המוגבל | | the parenthesis וכבר יצאנו is moved after its clause in the English |
+| 11 | מאחרים הזכורים לו | ממאמרים | ⚠11:1 |
+| 11 | מזה הסוד | היסוד | ⚠11:2; so in part 33 |
+| 11 | להוציאם ומפשוטן | להוציאם מפשוטן | so in part 33 |
+| 11 | ההויות השכלית | השכליות | |
+| 11 | שכלי תוריי | | "of the nature of Torah [teaching]"; perhaps in the sense "theoretical", against מעשה |
+| 12 | קודמים במעלות המציאות העולם | במעלת המציאות לעולם | |
+| 13 | בדעת האלהות אלהים ואמתתו | | loose apposition; "of the Godhead, of God and His truth" |
+| 15 | בנצחות. "וכמו | | stray quotation mark; dropped |
+| 15 | על גרמו עולם | גרמי | ⚠15:2 |
+| 15 | שנים אחוזים מן החוזים | | ⚠15:1 |
+| 15-16 | (יראה לי … | | the parenthesis is not closed in the text; closed after "everything returns to unity" |
+| 16 | סוד האלף | | read as elef, "thousand" (as in row 15); alef is also possible |
+| 18 | יתחיל החכם לרוץ אורח השכלתו בשם, שמצד עצמו | | "with this" added |
+| 19 | הרי עם קלות ואת ההשגה | זאת | |
+| 19 | עד שימשך עצמו, בשכל, מקום | | ⚠19:1 |
+| 20 | אשי ואיפסע | esse, ipse? | ⚠20:1; esse as the Old Spanish pronoun ("that one") or Latin "to be" |
+| 21 | לכל אחד | הכל אחד | ⚠21:1 |
+| 21 | ביחוד ועצם, הכל | ועצם הכל | ⚠21:2 |
+| 21 | וחולף עובר | ולא חולף עובר | ⚠21:3 |
+| 21 | אל־אלהים או אל־צבאות | | read as "to Elohim or to Tzeva'ot" |
+| 22 | שהוא המעמיד "שכל הנמצא | | stray quotation mark; read as Krochmal's words |
+| 23 | ובפ' וירא | וארא | ⚠23:1 |
+| 23 | המשנה והמאפיס) | parenthesis closes later | ⚠23:2 |
+| 23 | ששם שרה בכנויי מדבר | שרי | ⚠23:3 |
+| 25 | עוד על הכתוב | ועוד אמר על הכתוב | "He says" added in brackets |
+| 25 | באור היוצא | כאור | ⚠25:1 |
+| 26 | יש בו **סוד גדול** | | closing quotation mark missing; closed here |
+| 27 | שהוא כח מספר סך | בכח מספר? | "by the power of number, a sum" |
+| 28 | ואם היתה כך יכולת | ואם היתה בך יכולת | ⚠28:1; so in parts 31 and 32 |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 1 | תכלית הכל, שנדע שלא נדע | Beḥinat Olam (Yedaiah ha-Penini) | not in the English |
+| 3 | אמת אתה הוא ראשון ואתה הוא אחרון | the morning prayer | not in the English |
+| 4 | הדבק במדותיו | cf. Sotah 14a | wording as in Krochmal not known to me |
+| 4 | אילו ידעתיו הייתיו | Albo, Ikkarim 2:30 | not in the English |
+| 5 | רוח השם הגדול מפיו … | Ramban on Genesis 2:7 | |
+| 6-10 | the commentary on Prov 8-9 | printed under Ibn Ezra's name | verse numbers in Prov 8:22-31 from memory |
+| 12 | סממנים | Genesis Rabbah 1:9 | |
+| 12, 13 | the Torah created first; R. Abba | Genesis Rabbah 1:4 | R. Tanḥuma's name there to be checked |
+| 14 | בעשרה מאמרות … ובשלשה כללו | cf. Pirkei DeRabbi Eliezer 3 | |
+| 14 | התורה קדמה אלפים שנה | cf. Genesis Rabbah 8:2 | |
+| 19, 20 | ספר העצמים | Mekor Ḥayyim (Samuel Zarza), Naso | |
+| 21, 22, 25, 26 | Ibn Ezra on the Name | Exod 3:15, 15:2, 33:21? | places not given |
+| 28 | ואם היתה כך יכולת | the note of the edition: General Introduction | |
