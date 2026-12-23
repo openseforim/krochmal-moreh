@@ -739,6 +739,97 @@ Reviewed against Ibn Ezra's commentary on Sefaria (Isaiah: ed. Friedländer; Hos
 | 64 | ויבא אלהים אל בלעם | Num 22:9 | or 22:20 |
 | 65 | אם ימושו החקים | Jer 31:36 | 31:35 in some Hebrew editions |
 
+## Part 39
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 8 | (קטז) | קטו | ⚠8:1; the verses are Ps 115:15–16 |
+| 9 | עד לבבי | עם לבבי | ⚠9:1 |
+| 14 | וזה הוא ואודה את שמך | | Ps 138:2 |
+| 20 | הוא תהלתך אלהי צורי | הוא תהלתך; אלהי צורי | punctuation |
+| 24 | האחר העולם העליון | האחד | |
+| 24 | החזוק אחד מהם | החוק | ⚠24:1 |
+| 26 | באב החומל | כאב | |
+| 26 | הרופה | הרופא | |
+| 27 | למען הצדק | תצדק | Job 40:8 |
+| 27 | רב סעריה | סעדיה | |
+| 31 | במו בית | כמו | |
+| 34 | עבדו עשתנותיו | אבדו | Ps 146:4 |
+| 47 | ובתוך (במדרשות) | וכתוב | |
+| 50 | עענין מפלאות | כענין | |
+| 51 | ועל ימצאו | ועל כן ימצאו | |
+| 52 | עכרו משכיות | עברו | Ps 73:7 |
+| 58 | עשונים | עישונים (incense) | |
+| 58 | בעלי הקוסמים | הקסמים | |
+| 61 | משפחחו | משפחתו | |
+| 63 | כזכות שנים | בונות שנים | ⚠63:2 |
+| 63 | מקום כשהיו | כמו שהיו? | translated "to a place as they were" |
+| 64 | בי מעשה ידיו | כי | |
+| 72 | במחשבת | במחשבה | |
+| 75 | אחג מן המערכת | אחד | |
+| 77 | מוסרי הגוף | מוסדי | |
+| 80 | לשנאמר | למה שנאמר | |
+| 80 | ארבע מלות | מעלות | ⚠80:1 |
+| 82 | ער שוב | עד | |
+| 82 | בי אם פתלתל | כי | |
+| 83 | עענין בכל מקום | כענין | |
+| 85 | ושהוא חוזר | שהוא | |
+
+Added after comparison with Ibn Ezra's commentary on Sefaria (IE):
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 2 | ובעבור שהזכיר הדרים בו | IE: שהזכיר השמים, הזכיר הדרים בו | ⚠2:1 |
+| 2 | האהובים | IE: האוהבים | translated "the lovers" |
+| 9 | על כן לא אבוש | אז לא אבוש (the verse) | translated as in the text |
+| 9 | הם מהעין על כל נפש | IE has the same | ⚠9:2 |
+| 12 | המחל … הסמך הדבר אליו | IE has the same | ⚠12:1; obscure |
+| 12 | ושמע ורוח | IE: וריח ("smell") | translated as in the text |
+| 13 | לעושה נפלאות, מעין | IE has the same | ⚠13:1 |
+| 15 | ועל הגוף להמיש | IE: וכל הגוף | ⚠15:1; להמיש is sound |
+| 16 | תיסרני | IE: יסתירני | ⚠16:1 |
+| 16 | והיא ידעה | IE: והיא עדה ("is witness") | translated as in the text |
+| 16 | הזוקן | IE has the same | sound |
+| 23 | ואנה | IE: ומונה | ⚠23:1 |
+| 24 | כדור הלבנה … כדור האש | IE: only כדור אש שהוא סמוך אל כדור הלבנה | translated as in the text |
+| 26 | תגרת מעשה | sound: fear (IE on Job 1:5, Ps 39:11) | ⚠26:1 |
+| 28 | גם הלבנה | IE: גם קדרות הלבנה | ⚠28:1 |
+| 29 | לא יכלה אזי | IE: לא יכלה אזני | |
+| 39 | עם האומרים | IE: הם האומרים | ⚠39:1 |
+| 40 | ולא יוכל | IE: ולא אוכל | ⚠40:1 |
+| 40 | ולמה הייתי מפלט נפשי, משופטי | IE has the same | ⚠40:2 |
+| 43 | שהי מלות | IE: שתי | |
+| 43 | (חסר), מהגדול ההוא | Krochmal's additions; הגבול? | ⚠43:1, 43:2 |
+| 43 | התלוי | IE: התלי | ⚠43:3 |
+| 44 | הם המתים הקדמונים אמרו לנו | IE: הם המתים. הקדמונים אמרו לנו | ⚠44:1 |
+| 52 | הפירוד | IE: הפירות | ⚠52:1 |
+| 52 | והנראים (מהם) | IE: והנראים הם ו' | ⚠52:2 |
+| 52 | לב מול עקרב | IE: לב מזל עקרב | ⚠52:3 |
+| 58 | במי השתנת הגוף | IE: במי השתן השתנות הגוף | ⚠58:1 |
+| 61 | מעלת בני אלהים | IE: מנת | translated as in the text |
+| 63 | לירח בבהמות | IE: בנהרות | ⚠63:1 |
+| 65 | ממלכת שמים | IE: ממלאכת השמים | ⚠65:1 |
+| 71 | מלכת השמים | IE: מלאכת השמים | ⚠71:1 |
+
+Checked with IE and now certain: rows 8 (Ps 115:15–16), 12 (Ps 135:7), 40 (Job 23:7–9), 50 (Job 36:30), 66 (Eccl 2:21), 70 (Eccl 5:1; not a verse). Not on Sefaria: the introduction to Job (row 26) and this version of the Song of Songs (rows 82–85).
+
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 2 | לאוהביו … לשומרי מצותיו | cf. Deut 7:9 | or Exod 20:6 |
+| 20 | אלהי חסדי | cf. Ps 59:18 | or 59:11 |
+| 24 | אם ימושו החקים האלה | Jer 31:36 | 31:35 in some editions |
+| 57 | עשר ספירות בלימה | Sefer Yetzirah 1:2 | numbering differs between editions |
+| 63 | שתי אבנים | Sefer Yetzirah 4:16 | numbering differs |
+| 68 | ספר וספר וספור | Sefer Yetzirah 1:1 | |
+| 69 | אשרי מי שלא נברא | Eruvin 13b? | not given |
+| 70 | כי שמך בך ובך שמך | a liturgical poem | not identified |
+| 71 | שבע כפולות | Sefer Yetzirah 4:1 | |
+| 74 | יודעי בינה לעתים | 1 Chr 12:33 | 12:32 in some editions |
+| 75 | וסביביו נשערה מאד | Ps 50:3; Yevamot 121b | |
+| 77 | והיכל הקדש מכוון באמצע | Sefer Yetzirah 4:3 | numbering differs |
+| 80 | שחתכוהו מגדולתו | cf. Megillah 15a | |
+| 82 | מטמא את הידים | cf. Mishnah Yadayim 3:5 | |
+
 ## Part 40
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
