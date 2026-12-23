@@ -278,6 +278,82 @@ scan decides.
 | 38 | השר הגדול | cf. Dan 12:1 | given |
 | 41 | התורה וכסא הכבוד נבראו קודם העולם; ר' אבא | cf. Genesis Rabbah 1:4 | there R. Abba bar Kahana |
 
+## Part 33
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 1 | ויונח לו עור צורה | עוד |  |
+| 1 | השגת השגים | השנים | certain; no ⚠ |
+| 2 | אולם הכחני לבד … ולא יקרא יש | doubled line | ⚠2:1; translated once |
+| 2 | “והאחד שהוא בלא צורה … לבדו | closing quotation mark missing |  |
+| 5 | אין שליש זה | אין של יש זה | ⚠5:1 |
+| 6 | בחרבותיו | בחרבותם | as in Ezek 23:47; no ⚠ |
+| 7 | מיד בתחלת הראות |  | translated "at the very first sight"; clause joined to "he hides a matter" |
+| 8 | שלא יתהוה דבר … ולדעתנו |  | ⚠8:1; unclear where the quotation from the commentator ends; closed after מין ממינו as in the text |
+| 8 | ומכת הנמנעות | ומכת = "of the class of" | not a fault; noted because it can be misread |
+| 9 | אל דעת המקובלים … ואל דבר ר' אליעזר | verb missing? | ⚠9:1 |
+| 10 | ומהות. ! = והנה | stray signs "! =" | left out |
+| 10 | שתגבילנו |  | "determines it" (3rd person suffix), not "us" |
+| 11 | ההתוכי | החיתוכי | ⚠11:1 |
+| 12 | ולכבודו | ולכבודי | as in Isa 43:7; no ⚠ |
+| 12 | מחשבות שכליות יש בלבד | ? | ⚠12:1 |
+| 12 | כבר פירשתי בסדר בראשית | opening quotation mark missing | read as Ibn Ezra's words |
+| 12 | כי אם כח עצמו | הוא עצמו / עצמי | "is itself a power" |
+| 13 | מסיר כח אחד | אחר | ⚠13:1 |
+| 13 | ועד דברה תורה | ועוד | ⚠13:2; stray quotation mark |
+| 13 | מן האין העצמות | העצמי? | ⚠13:3 |
+| 13 | חתוך קצונים | חיצונים | "outer" |
+| 13 | הכח הנפשיי הבאה | הבא |  |
+| 14 | הברותיה | חברותיה | certain; no ⚠ |
+| 14 | והעשיייה | והעשייה |  |
+| 14 | בשכלו התכליתית | התכליתי | ⚠14:1 |
+| 16 | לא"א | לא א' | ⚠16:1 |
+| 16 | ומונחת במרכז | subject missing | [its first point] added |
+| 17 | ככח מילוי בלבד | כח מילוי | "a power of filling only" |
+| 18 | האויר | האור? | ⚠18:1 |
+| 19 | ולנוף | ולגוף | certain; no ⚠ |
+| 19 | שנברא | שנבאר | certain; no ⚠ |
+| 19 | והמצויין | perhaps והמצוייר | translated as it stands, "indicated" |
+| 20 | המולות | המזלות | certain; no ⚠ |
+| 20 | גם הגופות בגופות | אינן כגופות? | ⚠20:1 |
+| 21 | הגופות כגופות | negative missing? | ⚠21:1 |
+| 21 | עובר גבורתה | עובד | as in the Targum on Isa 6:3; no ⚠ |
+| 21 | קרוש קדוש קדוש | קדוש |  |
+| 21 | “וזה העולם יקרא היכל הקדש | closing quotation mark missing |  |
+| 22 | יקרא שמי השמים ושם כסא הכבוד | יקרא שמים; "ושם כסא הכבוד" | ⚠22:1; quotation marks confused in the row |
+| 22 | והארח בעצמו | והארתו | ⚠22:3 |
+| 22 | ובמ"א | ובמקום אחר | expanded "elsewhere" |
+| 24 | ארבעת השרשים או המוסדים | המוסדות |  |
+| 26 | "ומל ה' … את לבבך" | quotation marks confused |  |
+| 26 | השכל וידוע אותי | וידוע אותי | as in the verse |
+| 22 | ד"מ בעבור היות השמים |  | ד"מ read as "by way of a figure" (ten fingers, ten spheres), not "for example" |
+| 22 | הגבלות השכל בלתי תכלית | הבלתי תכלית | "of the infinite intellect" |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 1 | ואמרו לי מה שמו | Exod 3:13 | the exact place in Ibn Ezra's other version not checked |
+| 5 | Ibn Ezra on ברא | Gen 1:1 | given only on the verse |
+| 6 | “והאומר הפך זה, הופך והורס” | part 31 or 32? | Krochmal: "copied above"; source is the work he takes as Ibn Ezra's (*The Gate of Heaven*); not found in part 32 |
+| 7 | commentator on *Sefer Yetzirah* | pseudo-Ra'avad, introduction | from memory |
+| 8 | *Mitpaḥat Sefarim*, p. 59 (also row 9) |  | as Krochmal gives it; דף may mean a folio |
+| 9 | דבר ר' אליעזר | probably Pirkei deRabbi Eliezer 3 | not given in the English |
+| 9 | ושמוהו בכליהם | cf. Josh 7:11 | given; allusion |
+| 12 | בורא השמים | Isa 42:5 | also 45:18; the verse Ibn Ezra comments on is to be checked |
+| 13 | אילו לא היה חשך | *Sefer Yetzirah* / commentary; Midrash Rabbah | not placed |
+| 13 | דברה תורה | Berakhot 31b | given |
+| 13 | בהיות הרקיע ונראתה הארץ | Ibn Ezra on Gen 2:4 | where the quotation ends is not marked |
+| 15 | פרי תנובות שדי | Deut 32:13 has תנובת שדי | given with cf.; Lam 4:9 has מתנובת שדי |
+| 15 | סדר בחקותי; סוד הבכור והעשירי | Ibn Ezra on Lev 27 | verse not given |
+| 15 | אחד ואין לו שני | cf. Eccl 4:8 | given |
+| 16 | סדר ראה | Ibn Ezra on Deut 14 (the tithe) | verse not given |
+| 16 | ספר השם (אות ה"א) |  | wording לא"א to be checked in the book |
+| 16 | האורך בין שתי הנקודות | Ibn Ezra on Exod 33 (long commentary) | verse not given |
+| 17 | הוא מקומו של עולם | Genesis Rabbah 68:9 | given from memory |
+| 20 | דניאל י' | Ibn Ezra on Dan 10:21? | chapter as Krochmal gives it; needed for ⚠20:1 and ⚠21:1 |
+| 21 | Targum | Targum Jonathan on Isa 6:3 | given on the verse |
+| 22 | גלגל השמיני היומי … ערבות | *Guide* I, 70 | Maimonides' outermost sphere is usually counted ninth; "eighth" is as in the text |
+| 24 | *Yesod Mora* |  | chapter not given by Krochmal |
+
 ## Part 34
 ### Words that look like typing faults
 | Row | Hebrew in the file | Likely reading | Remark |
