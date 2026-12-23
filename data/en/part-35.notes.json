@@ -1,8 +1,4 @@
 {
- "1:1": {
-  "he": "כמו שבאר כונת החכם",
-  "note": "The end of the quotation from The Gate of Heaven is not marked, and the text reads literally \"as he explained the meaning of the sage\". Read as כמו שנבאר (\"as we explain\"), Krochmal's own words, which begin here."
- },
  "2:1": {
   "he": "שלא בא להויה, כי אם באמצעות אותן הגופות הנכבדות, כ\"א בחפץ הפשוט",
   "note": "The text has two \"except\" clauses in a row: literally \"except by means of those honoured bodies, except by the simple will\". The first כי אם is taken as an intrusion, since what comes to be by means of the bodies, whose motion makes time, would be in time."
@@ -24,10 +20,6 @@
   "note": "Read as להיות (\"to be the seed\"); as it stands, לחיות: \"to give life to the seed of creatures\"."
  },
  "15:1": {
-  "he": "רחקו קרני האור",
-  "note": "The text has רחקו (\"were far\"); read as דחקו (\"pressed\"), since the rays now begin to come in between the elements."
- },
- "15:2": {
   "he": "התחזק האיר",
   "note": "Read as האור (\"the light\"), as in the same quotation in row 36; so too Ibn Ezra's commentary (Sefaria)."
  },
@@ -56,16 +48,12 @@
   "note": "Ibn Ezra's commentary (Sefaria) has וזה טעם וירד (\"and this is the sense of 'and He came down'\"). The reading of our text gives good sense and is kept."
  },
  "27:1": {
-  "he": "וכל המונה",
-  "note": "Read as תמונה (\"image\")."
- },
- "27:2": {
   "he": "ושמאלו התמונות",
   "note": "Read as ושמאלו = ושמאלה (\"and that from these\"), not \"his left\"."
  },
- "27:3": {
-  "he": "העתיק לקצת בהעתקותיו, אך בלי שום יסוג",
-  "note": "Both words are doubtful: לקצת is read as לקצר (\"to shorten\"), and יסוג as סיג (\"dross\"; hence \"adulteration\") or זיוף (\"falsification\"), as the next clause (\"all his copyings are genuine\") requires."
+ "27:2": {
+  "he": "העתיק לקצת בהעתקותיו, אך בלי שום יסוד",
+  "note": "The sentence is difficult. לקצת is read as לקצר (\"to shorten\"). \"Without any foundation\" (יסוד) seems to say that the abridging had no good reason; the next clause says that the copies themselves are genuine."
  },
  "28:1": {
   "he": "מלשון מערבי",
@@ -130,10 +118,6 @@
  "44:3": {
   "he": "שאינו גוף ולא בגוף",
   "note": "Ibn Ezra's commentary (Sefaria) has ולא כח בגוף (\"nor a power in a body\")."
- },
- "44:4": {
-  "he": "ואין בכח",
-  "note": "The text has ואין בכח; Ibn Ezra's commentary (Sefaria) has ואין ככה (\"and not so\"), as Krochmal quotes the same words in part 34 (section E)."
  },
  "45:1": {
   "he": "עם ישראל ולא יעקב דברו (?)",

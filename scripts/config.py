@@ -99,7 +99,7 @@ PARTS = {
 # the parts that are translated and built (the rest exist only as Hebrew in data/he/)
 DONE = [k for k in PARTS if __import__("pathlib").Path(__file__).resolve().parents[1].joinpath(
     "data", "en", f"part-{k:02d}.en.txt").exists()]
-REST = "Gates 15–17, the notes and the letters"
+REST = "the title page and the publisher's preface"
 
 ABOUT = """Naḥman Krochmal (1785–1840) of Żółkiew, in Galicia, the teacher of a generation of Galician maskilim, left
 <i>Moreh Nevukhei ha-Zeman</i>, "A Guide for the Perplexed of the Time", unfinished at his death. Leopold Zunz edited
@@ -141,7 +141,7 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "title": "Naḥman Krochmal, *Moreh Nevukhei ha-Zeman*", "short_title": "*Moreh Nevukhei ha-Zeman*",
         "title_he": TITLE_HE,
         "author": "Naḥman Krochmal (1785–1840)",
-        "status_label": "In progress · the author's preface and Gates 1–14 of 17",
+        "status_label": "Complete · all 17 gates, notes and letters",
         "start": "part-02.html", "start_label": "The author's preface",
         "summary": "Krochmal's philosophy of Jewish history, the founding work of modern Jewish historical thought, "
                    "with an English translation paragraph by paragraph.",
@@ -152,4 +152,4 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # Parts whose Hebrew was compared with the scan of the base printing (data/he/pages.tsv).
-SCAN_CHECKED = set(range(2, 42)) - {35}
+SCAN_CHECKED = set(range(2, 42))

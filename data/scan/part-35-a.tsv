@@ -1,0 +1,44 @@
+# Scan check of part 35, rows 1-20 (pp. 305-311), 23-Dec-2026
+# Part 35 begins on p. 305, sixth line, with a new paragraph; the page itself began in part 34 (row 28).
+page	35	3	תנועת טבע ומיכאניקות כרוב התנועות	306
+page	35	5	השונות הללו השופעות מהכוכבים, לפי	307
+page	35	8	או הכרוכים במשפטם אחרי המפורסם	308
+page	35	12	סוף. – ואומר (פ' יתרו)	309
+page	35	15	המים, והנה הכו קרני האור	310
+page	35	18	תולדת** והנה אמר: שכל היצורים	311
+fix	35	1	כשהיא משכיל עצמו	כשהוא משכיל עצמו	p. 305; clear ו, seen enlarged
+fix	35	2	שובם לעצמית הב"ת	שובם לעצמות הב"ת	p. 305; ו with a thin leg, seen enlarged 6 times; same word as עצמות in row 1
+fix	35	13	עשיות שמים וארץ	עשיית שמים וארץ	p. 309, second line; two clear yods, seen enlarged
+fix	35	15	רחקו קרני האור	דחקו קרני האור	p. 309; clear ד with its corner, seen enlarged beside the ר of קרני
+join	35	13			p. 309: the first line ends "כי" and the second goes on "עשיית שמים וארץ" in the same sentence; no indent
+doubt	35	13	ובן כאן מוסב	ובן or וכן	p. 309; enlarged 6 times the letter has a squarer lower corner than the כ of כאן beside it, but not the clear tail of a ב. The sense needs וכן, and the English has "So here"
+# english: 15: no change: "pressed in between" follows דחקו already. Note 15:1 can go.
+# english: 1, 2, 13: no change: the English follows the corrected words already (row 2 "their return to the infinite Substance"; row 13 "the making of heaven and earth").
+# as typed: 1 כמו שבאר (then a closing quotation mark, so the quotation from the Gate of Heaven ends there: כמו שבאר"; the file has no mark). Note 1:1 says that the end of the quotation is not marked: the print marks it after שבאר, so the note must change, and the English mark after "spheres" perhaps too.
+# as typed: 2 כי אם באמצעות ... כ"א בחפץ (both are in the print)
+# as typed: 4 ועם המרכבה
+# as typed: 4 quotation marks: an opening mark before ודע (twice); after ס"י no closing mark
+# as typed: 7 מאתנו במוחלט ואין בידינו (no word between; note 7:1 stays)
+# as typed: 14 או אפשר (clear ו)
+# as typed: 14 לחיות (clear ח)
+# as typed: 15 האיר (clear י; the note 15:2 stays)
+# as typed: 15 סגריר (תלים קמ"ח)
+# as typed: 15 המזמור ק"ה
+# as typed: 16 ובשני הרקיע הקוות המים (no ו before הקוות)
+# as typed: 17 וכל מפעלות מפעל אלו
+# as typed: 17 אולם כשהוא ... אולם לא יצאו (both are in the print)
+# as typed: 20 והנה אם היה הדבק בשם
+# as typed: 20 רק נקראו ככה (clear ק)
+# as typed: 20 מה שגזר עליו (no second נ)
+# Stops and points to correct by hand (the script does not apply them):
+# row 3: typed "פועלִים" has a vowel point; the print has only a speck under the ל. Take the point out.
+# row 10: typed "זה על. גבי זה": no stop in the print after על. Take it out.
+# row 12: typed "וככה. אם מצאנו": the print has a comma (וככה, אם מצאנו). The English has the comma already.
+# Printer's errors and broken letters that the typed text has right (no fix):
+# row 6, p. 307: the first letter of בחיים looks like כ (rounded corner); row 13, p. 309: העתקנוהו looks like העתקניהו (short leg);
+# row 13, p. 309: האמצעי looks like חאמצעי; row 15, p. 309: בתוכה looks like בתיכה, התחזק looks like דתחזק (worn ה).
+# Paragraphs: rows 2-8, 11, 12, 14-18 run on in the print as typed (+). In p. 307 row 8 (וכבר הוכנו) begins a printed line without an indent. Rows 1, 10, 19, 20 begin a new paragraph; row 9 is a heading. No break missing.
+# No note of the edition is called in these rows (the note on p. 305 belongs to part 34).
+# Row 20 ends on p. 311, below the middle of the page ("כח העליון יותר וכו'"), before the heading "ז רמזי סתרי התורה", where part 35-b begins.
+# Pages read: 305 (from line 6), 306, 307, 308, 309, 310, 311 (to the end of row 20). All read well.
+# Counts: page 6, fix 4, join 1, doubt 1.
