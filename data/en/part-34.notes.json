@@ -7,9 +7,13 @@
   "he": "וכל שמותיהם באלהות",
   "note": "The text has שמותיהם (\"their names\"); read as שטותיהם, \"their systems\"."
  },
+ "6:1": {
+  "he": "והטעם קדימה, לעולם קדימת חיוב",
+  "note": "The text has the comma before לעולם (\"always\"). Ibn Ezra's commentary on Prov 8:22 (Sefaria) has it after: קדימה לעולם, קדימת חיוב, \"precedence to the world, a precedence of necessity\"; read so."
+ },
  "10:1": {
   "he": "כח יש מבלי מה",
-  "note": "The phrase takes up Ibn Ezra's \"something out of belimah\" (row 7), with belimah divided into beli mah, \"without what\". The words can also be divided: \"a power, something out of 'without what'\"."
+  "note": "The phrase takes up Ibn Ezra's \"something out of *belimah*\" (row 7), with *belimah* divided into *beli mah*, \"without what\"; so his commentary on Prov 1:1 (Sefaria) has יש מבלי מה. The words can also be divided: \"a power, something out of 'without what'\"."
  },
  "11:1": {
   "he": "מאחרים הזכורים לו שם",
@@ -49,26 +53,30 @@
  },
  "23:1": {
   "he": "ובפ' וירא",
-  "note": "The text has וירא (Gen 18-22). The words explain El Shaddai in Exod 6:3, in the portion Va'era; read as וארא."
+  "note": "The text has וירא (Gen 18–22). Ibn Ezra's words stand in his commentary on Gen 17:1 (Sefaria), in the portion before it, Lekh Lekha."
  },
  "23:2": {
   "he": "(פי' שזה השם כולל הכח המשנה והמאפיס) הפרטים והחלקים",
   "note": "The text closes the parenthesis after והמאפיס, in the middle of the sentence. The explanation is read as going on to \"the negations of the particular\", and the parenthesis is closed there."
  },
  "23:3": {
+  "he": "ולא בא השם לחסר אותם משמו",
+  "note": "The text has אותם (\"to take them away\"); Ibn Ezra's commentary on Gen 17:5 (Sefaria) has לחסר משמו אות, \"to take away a letter from his name\"; read so."
+ },
+ "23:4": {
   "he": "לפי ששם שרה בכנויי מדבר בעדו",
-  "note": "The text has שרה, but the form with the first-person suffix is Sarai (\"my princess\"), and Sarah is named after it as the general form. The first name must be שרי."
+  "note": "The text has שרה, but the form with the first-person suffix is Sarai (\"my princess\"). Read as שרי: Ibn Ezra's commentary on Gen 17:5 (Sefaria) says that Sarah is \"a general attributive name, not like Sarai\"."
  },
  "25:1": {
   "he": "באור היוצא מהשמש",
-  "note": "The text has באור (\"in the light\"); read as כאור, \"like the light\"."
+  "note": "The text has באור (\"in the light\"); Ibn Ezra's commentary on Dan 2:11 (Sefaria) has כאור, \"like the light\"."
  },
  "28:1": {
   "he": "ואם היתה כך יכולת",
-  "note": "The text has כך (\"thus\"); read as בך, \"in you\". Krochmal quotes the same sentence in parts 31 and 32 with בך."
+  "note": "The text has כך (\"thus\"); Ibn Ezra's short commentary on Exod 23:21 (Sefaria) has בך, \"in you\", and so Krochmal quotes the sentence in parts 31 and 32."
  },
  "28:2": {
   "he": "בגרגיר הלבן",
-  "note": "The \"white grain\" is part of the eye. In parts 31 and 32 Krochmal quotes the saying in full, and there it is the innermost of the seven layers of the eye."
+  "note": "The \"white grain\" is part of the eye: in the same place Ibn Ezra says that the eye has seven degrees, and the innermost is the white grain."
  }
 }
