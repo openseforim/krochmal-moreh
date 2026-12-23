@@ -1,0 +1,63 @@
+# part 29, rows 18-35 (Gate 15, end). Row 18 ("ועל כן נקראים הנצחים בשם מלואים") begins on p. 247, about 45% down the page, in the middle of a line; the print runs on (as typed, +). p. 247 began in row 17 or before (other agent).
+page	29	19	ושאין בו שום ידיעה	248
+page	29	21	וענינים רוחניים. וכת אחרת	249
+page	29	23	בגוף, ומתגלה בכדי להתרפא	250
+page	29	29	העולם** (ביוני דימיורגוס), הוא הארכון	251	the page breaks inside the name: "אומן־" is the end of p. 250
+page	29	29	הרוחני צריך להתעורר, כאדם	252
+page	29	29	הנשמה המלאכיית. ועצבונה שאין	253
+page	29	32	תתעלה הבת הנופלת, או	254
+page	29	32	החשבון, ובאותיות שם המפורש	255
+page	29	35	לבד. ובעצם בחנו, איך	256
+fix	29	18	שכל אחר הוא מלואו	שכל אחד הוא מלואו	p. 247, clear ד
+fix	29	18	מרי וודון	מרי וזדון	p. 247, clear ז
+fix	29	18	כלל הארוח והתגלות	כלל הארות והתגלות	p. 247, end of the line, ת
+fix	29	19	עד שקצהם כנוהו	עד שקצתם כנוהו	p. 248
+fix	29	19	נצחים אתרים	נצחים אחרים	p. 248, clear ח
+fix	29	21	וכת שלישות מואסים	וכת שלישית מואסים	p. 249, clear י
+fix	29	21	ושיש מעין חשך	ושיש מעון חשך	p. 249, clear ו (a dwelling of darkness)
+fix	29	23	והכרתו ואת המאשרת	והכרתו זאת המאשרת	p. 249, clear ז
+fix	29	24	וקצתם חשבהו לאחד	וקצתם חשבוהו לאחד	p. 250, clear ו
+fix	29	30	שנרתה גם האדם	שנרתת גם האדם	p. 253, clear ת at the end (trembles); not שנרתע
+fix	29	30	חומר דרק שמיימי	חומר דק שמיימי	p. 253
+fix	29	30	ולזה היא נתון	ולזה הוא נתון	p. 253, clear ו
+fix	29	31	ע"י אמינה ומעשים	ע"י אמונה ומעשים	p. 253, clear ו
+fix	29	31	שלש הנפשית הוא	שלש הנפשות הוא	p. 253, clear ו
+fix	29	32	עוד שמות מיוחדות	עוד שטות מיוחדות	p. 254, clear ט
+fix	29	32	וליסד שם סודותיו	ולימד שם סודותיו	p. 254, clear מ
+fix	29	32	בגברי מקובלים	בדברי מקובלים	p. 255, clear ד
+fix	29	33	והסכיר אוריגענוס	והזכיר אוריגענוס	p. 255, clear ז
+fix	29	34	(שבת קט"ו, ע"א)	(שבת קט"ז, ע"א)	p. 255, clear ז beside the ו-shapes of the page; Shabbat 116a is the right leaf
+# english: 30: "starts back" (from שנרתע) should be "trembles" (at what his fingers have made); note 30:1 says that the text has נרתה and reads נרתע: the print has נרתת, a real word, so the note can go
+# english: 31: the English is right already (faith); note 31:1 can go, the print has אמונה
+# english: 32: "to found there his secrets" should be "and taught there his secrets" (ולימד); "systems" is right already, and note 32:1 can go, the print has שטות
+# english: 34: "(Shabbat 115a [Shabbat 116a])" should be "(Shabbat 116a)"; note 34:1 can go, the print has קט"ז
+# The English of the other fixes follows the print's reading already (rows 18, 19, 21, 23, 24, 30 דק and הוא, 31 הנפשות, 32 בדברי, 33).
+# Words of the list doubts-29-41.md that the print has as typed:
+# as typed: 18 פעולות (האין־חקר)
+# as typed: 19 שאמתת הערך (no predicate in the print either)
+# as typed: 19 טיליטוס או פיליטוס
+# as typed: 20 מאורים
+# as typed: 21 היוניות (clear ה in the print; the sense needs חיוניות)
+# as typed: 23 ונאמר
+# as typed: 24 אותה (וכופה אותה במחיצתם; the sense needs אותם)
+# as typed: 29 מיזיטוטיס
+# as typed: 33 רשום כי (clear כי)
+# Notes of the edition with the call in rows 18-35: 28 (p. 248), 29 (p. 249), 30 (pp. 251-252), 31 (pp. 253-254), 32 (p. 255). In the print every call is "*)". Compared word by word (note 27 belongs to the rows before 18: other agent).
+# note 28: no difference. note 29: no difference (as typed: רבי).
+# note 30, p. 251: typed "במשנה אבות שהבאנו", print "במשנה דאבות שהבאנו" (the first letter is broken at the edge of the line, only its top and foot are left; ד by the form and the sense)
+# note 30, p. 252: typed "תומת ישרם תנחם", print "תומת ישרים תנחם"
+# note 30, p. 252: typed "אתון דהניתון בעלילותא", print "אתון דסגיתון בעלילותא" (same letters סג as in דסגינן two lines above)
+# note 30, p. 252: typed "שהתורה ניתנה למשה", print "שהתורה ניתנה למשא" (clear א): as a burden. english: note 30: "that the Torah was given to Moses" should be "that the Torah was given as a burden"
+# note 30, p. 252: typed "בהשלמת ו מסירת הנפש", print "בהשלמת ומסירת הנפש" (one word, no gap)
+# as typed: note 30 רובן; note 30 the opening mark before ונאמר בקצור; note 30 תרעומות; note 30 בכו; note 30 בטוב לב
+# note 31, p. 254: typed "הוא הומר ושר עליהם", print "הוא השומר ושר עליהם". The English is right already; its bracket "reading ha-shomer" can go
+# note 31, p. 254: typed "על מאמרים שמות המלאכים", print "על מאמרם שמות המלאכים". english: note 31: "relied on the sayings" should be "relied on their saying"
+# as typed: note 31 ונידע; note 31 שבהיולו, עמו; note 31 זננו
+# note 32, p. 255: typed "היונית גאנזיס", print "היונית גנאזיס" (gnosis; the English is right already)
+# as typed: note 32 מאי גמרא
+# Row 24 האָראָס (two times): the last letter in the print looks like a final mem (האָראָם); the typed ס is the right letter (horos), so no fix.
+# Broken letters that the typed text has right (not reported): p. 247 row 18 "ופדטי" (typed ופרטי), "הארי" (typed תארי); p. 247 row 19 first letter of "והשערים"; p. 248 row 21 "הרעית" (typed הרעות); p. 254 row 32 first letter of "תתעלה".
+# Paragraphs: rows 18, 22, 24, 25, 30, 31, 32, 33 run on in the print as typed (+). Rows 19, 20, 21, 23, 26, 27, 28, 29, 34, 35 begin a new paragraph in the print, as typed. No join.
+# Part 29 (Gate 15) ends on p. 256, about 35% down the page, with row 35 ("כי ישרים דרכי ה' וגו'"); then a rule and the heading שער טז.
+# Pages read: 247 (from row 18), 248, 249, 250, 251, 252, 253, 254, 255 (with the notes 28-32), 256 (to the end of the gate). All read well.
+# Counts: page 9, fix 19, join 0, doubt 0.

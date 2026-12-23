@@ -4,24 +4,12 @@
   "note": "The editor of *Kerem Ḥemed* is known as Samuel Leib Goldenberg (of Tarnopol). The text has Goldberg; kept."
  },
  "4:1": {
-  "he": "ובערכים ורמזים אין להם שחר",
-  "note": "The text has ורמזים, \"and hints\"; read as ודמוים, \"and likenesses\", as in row 31 (הערך והדמוי שאין לו שחר)."
- },
- "4:2": {
   "he": "לבעבור החכימנו ולהיותנו כיום הזה",
   "note": "The text has ולהיותנו, \"and that we may be\"; read as ולחיותנו, \"and to keep us alive\", after Deut 6:24."
  },
  "6:1": {
   "he": "בפ\"ז מהלכות מלכים",
   "note": "The text has chapter 7. The passage on the king Messiah and Ben Koziba stands in chapter 11 of the Laws of Kings in the usual editions."
- },
- "7:1": {
-  "he": "לבלתי ירח ממנו נדח",
-  "note": "The text has ירח; read as ידח, as in 2 Sam 14:14."
- },
- "10:1": {
-  "he": "חומת ברגל",
-  "note": "The text has ברגל, which gives no sense; read as ברזל, \"iron\". In row 9 the wall is of bronze (חומת נחשת)."
  },
  "12:1": {
   "he": "היצורים הנעלים התוריים",
@@ -36,8 +24,8 @@
   "note": "The text puts the closing quotation mark after ומאמרו הנכבד, \"and his honoured treatise\". Read as if these words stood outside the title: \"in his honoured treatise, which for this reason he called the Guide of the Perplexed\"."
  },
  "16:1": {
-  "he": "להעתיק דבור אחר מחבורי",
-  "note": "The text has אחר, \"another\"; perhaps אחד, \"one\". The passage quoted here and in rows 17-19 stands, with small differences, in part 8, rows 3 and 4."
+  "he": "להעתיק דבור אחד מחבורי",
+  "note": "The passage quoted here and in rows 17-19 stands, with small differences, in part 8, rows 3 and 4."
  },
  "17:1": {
   "he": "שאין אמת ויסוד קיום כ\"א להבא מפאת השם יתעלה",

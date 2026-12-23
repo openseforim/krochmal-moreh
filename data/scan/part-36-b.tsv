@@ -1,0 +1,59 @@
+# part 36 (Gate 17, excerpts from Ibn Ezra), rows 19-34, against the print (Warsaw 1894)
+# row 19 (the heading) is in the lower half of p. 324; row 34 ends on p. 330, line 12 ("בקסם (עתה)"); the next line, "פינחס ושעיר עזים", begins part 37.
+page	36	21	ויתכן היות צפונה מגזרת	325
+page	36	24	והמשל בנר. – התקדשו למחר	326
+page	36	27	קרח כי כל העדה כלם	327
+page	36	29	השם עם משה; והנה החלק	328
+page	36	32	כי החלק לא ישנה החלק	329	the last word of p. 328 is והסוד
+page	36	34	וקוסם (להודיעם גזרות השמיימיות	330
+join	36	21			p. 325 begins at the full margin, and the last line of p. 324 is full and ends with a dash
+fix	36	20	והנגב הוא הצפון	והזנב הוא הצפון	enlarged: ו, ה, a thin worn ז, נ, ב
+fix	36	23	וינזרו מנזרתו	וינזרו מגזרתו	נ/ג; clear when enlarged
+fix	36	24	לשון הקדש	לשון תקדש	ה/ת; clear when enlarged
+fix	36	24	כי משה לא. ידע	כי משה לא ידע	no stop in the print; the stop cuts the sentence
+fix	36	26	בשעה התפלה	בשעת התפלה	ה/ת
+fix	36	27	קדש לי בל בכור	קדש לי כל בכור	ב/כ
+fix	36	28	(של מלה	(של מלת	ה/ת
+fix	36	29	בימי נדה	כי מי נדה	spaced letters: כ י  מ י  נ ד ה
+fix	36	33	פעור בשמים	פעור בשטים	מ/ט; clear when enlarged (Shittim, Num 25:1)
+fix	36	33	לשלות נשי	לשלוח נשי	ת/ח; clear when enlarged
+doubt	36	25	והנה הוא כמשפט	והנה היא כמשפט (?)	enlarged: between ה and א only a short head like a yod, nothing below it. Probably a worn ו: "שהוא קרח" (row 27, p. 327) has the same short head, there with faint traces of the stem. Keep הוא.
+# english: 24: the English says "the expression *hekdesh* is found for praise and for blame"; the print has לשון תקדש, so "the expression *tikdash* [you shall become holy / be forfeited]" (cf. Deut 22:9); note 24:1 is built on הקדש and must be written again.
+# english: 33: the English says "the plague of Peor in the heavens"; it should say "the plague of Peor in Shittim" [Num 25:1].
+# english: no change for the other fixes: the English of rows 20, 23, 24 (לא ידע), 26, 27, 28, 29 and 33 (לשלוח) already follows the print's words.
+# note 23:1 of the English quotes וינזרו מנזרתו and calls the words damaged: the print has וינזרו מגזרתו (only the order differs from Ibn Ezra, and שמרחק); change the note.
+# Stray vowel points in the file that the print does not have: row 23 עבדִי, row 26 בציצִית.
+# Row 33 ולא תתערב: the left leg of the first ת is broken, so it looks like ה; enlarged, its foot is that of a ת. The file is right.
+# Words of doubts-29-41.md, rows 19-34, that the print has as typed:
+# as typed: 20 על קרוב מהמקום
+# as typed: 21 בגדים ישאוהי (enlarged: a clear ג)
+# as typed: 21 כי אין בנגב שום דבר
+# as typed: 22 תאר השם
+# as typed: 22 כי חילוקים יש ביניהם (enlarged: a clear ח)
+# as typed: 23 שמרחק
+# as typed: 23 שיחזיר לחטאת
+# as typed: 23 וישמיע
+# as typed: 23 העשר הוליד
+# as typed: 24 וכונתו המלאה
+# as typed: 24 וירא ה' בעמוד ענן (enlarged: a clear א)
+# as typed: 24 במראה, הטעם שאראה
+# as typed: 24 מעל תחת האהל (enlarged)
+# as typed: 25 בצירי הכונה (enlarged)
+# as typed: 25 יתום ... ימותו
+# as typed: 25 שלא עשו מה שצוה לעשות והוא שוגג
+# as typed: 27 וגם נראה, גם אם
+# as typed: 27 כי הוא אל היחיד
+# as typed: 28 ויעלו ויגישו שלמים
+# as typed: 29 הגר בתיכם (enlarged: ת, י, כ)
+# as typed: 29 מריבת השם עם משה
+# as typed: 29 כי כן כתב (בד"ה)
+# as typed: 30 ור' שמואל (צ"ל שלמה)
+# as typed: 31 הנמצאים, כי (the comma is in the print)
+# as typed: 32 להיודע סוד השם
+# as typed: 32 ודבר מנוח לעד
+# as typed: 34 שהם למעלה מהם
+# as typed: 34 ומלת עבר
+# Also as typed, though it looks wrong: 25 סוף האחדי (the sense needs האחדים).
+# No notes of the edition in these rows.
+# Pages read: 324 (from the heading; the lines above it were read too), 325, 326, 327, 328, 329, 330 (to the end of row 34). No line was unreadable.
+# Count: page 6, join 1, fix 10, doubt 1

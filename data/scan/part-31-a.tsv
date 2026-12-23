@@ -1,0 +1,29 @@
+# part 31, rows 1-23 (Gate 17, "חכמת המסכן"). Part 31 begins at the top of p. 266, under the page number: first words "שער יז / חכמת המסכן / שטת הראב"ע". The page of the gate's heading is a page of its own (p. 265 is still Gate 16).
+# The last words of the piece, "כמו שזכר הרב באגרת" (row 23), are on p. 271, a little below the middle; row 24 ("ודע עוד, שזהו") follows there as a new paragraph.
+page	31	1	שער יז: חכמת המסכן	266
+page	31	2	ההערכה והדמיון בין מאמריו	267
+page	31	15	בידיו את אשר לפניו	268
+page	31	17	ונעשה מוחש, ועם הדמיון	269
+page	31	20	במציאות. – אמנם כן הוא	270
+page	31	22	יסדת ומעשה ידיך שמים	271
+fix	31	5	בבאור השטח תלוי	בבאור השטה תלוי	p. 267, clear ה
+fix	31	14	ואישיהם**, להיותם שלא בא	ואישיהם**, ולהיותם שלא בא	p. 267, clear ו before להיותם
+fix	31	16	אם ישוכו קנין	אם ישובו קנין	p. 268, clear ב
+fix	31	18	ווה אמת מצד	וזה אמת מצד	p. 269, clear ז
+doubt	31	21	נופלים תחת שהוא צורת המשתנה	נופלים תחת שהוא צורת המשתנה	p. 270: the print has the same words; a word (הזמן) is missing after תחת, compare "ולא תחת המקום" that follows
+doubt	31	21	ארבע זחצי השם	ארבע זחצי השם	p. 270: the print also seems to have ז; the sense asks for וחצי
+doubt	31	23	והחוק המושכל מהם	והחוק והמושכל מהם (?)	p. 271: the first letter of the word is a blot at the start of the line; it can be והמושכל or המושכל
+doubt	31	7	ותבונתם בקוצר	ותבונתם or ותכונתם	p. 267: the letters of the middle are blots; the second letter looks more like ב, but כ cannot be ruled out; the sense asks for ותכונתם (so the English)
+doubt	31	22	והארץ כבגד תכלה	תבלה or תכלה	p. 271: ב and כ cannot be told apart here with certainty; it looks more like תבלה, the word of Isa 51:6 (so the English)
+# as typed: 19 השכל המושגי עצמו ומשיג (p. 269, clear)
+# as typed: 21 תחת שהוא צורת המשתנה (p. 270, clear; see the doubt line)
+# as typed: 21 ארבע זחצי השם (p. 270; see the doubt line)
+# as typed: 21 ערוך והוגבל ביחוד ופרט ערך והגבלה ידועה (p. 270, clear)
+# as typed: 23 לא עצמיות המוחשות. והחוק (p. 271: the full stop is in the print)
+# as typed: 3 בדברי ואחר העריכנו (p. 267: the print has these letters; a printer's error for בדבריו אחר)
+# row 2 כשנחתור: p. 266, the ו is short and looks like י (as also in הבאור and אולם beside it): worn type, no finding.
+# row 21: the print begins a new paragraph at "הרוחני וכל עצם קיים תמיד" (p. 270, after "בהמשך השער."); the typed row runs on. The report has no kind of line for this.
+# english: no row needs a change after the four fixes: rows 5, 14, 16 and 18 already follow the right words. If the doubt in row 23 is decided for והמושכל, see row 23 ("the law of them that is thought in the intellect").
+# Notes of the edition: no note is called in rows 1-23 (note 36 is called later in the part).
+# Read: p. 266 (upper part), 267, 268, 269, 270 whole, p. 271 to the end of row 23. Hard to read: only the words in the doubt lines of rows 7, 22 and 23.
+# Count: page 6, fix 4, join 0, doubt 5.

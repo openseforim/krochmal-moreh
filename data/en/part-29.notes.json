@@ -4,10 +4,6 @@
   "note": "The text has בזמניו (\"in his times\"), which gives no sense; read as בזממיו, \"with his evil thoughts\". The request is from the introduction to the Guide, where Ibn Tibbon's translation (Sefaria) has: ולא תרדפהו בזממיך, שתזיקני ולא תועיל עצמך."
  },
  "8:1": {
-  "he": "הכיונים",
-  "note": "The text has הכיונים; read as האביונים, the Ebionites, who stand beside the Nazarenes in the Christian writers on the sects."
- },
- "8:2": {
   "he": "נדרו מקרבם",
   "note": "The text has נדרו (\"vowed\"), which gives no sense; read as נדחו, \"were thrust out\". נגדרו, \"were fenced off\", is also possible; the sense is the same."
  },
@@ -27,24 +23,8 @@
   "he": "טופוס מיזיטוטיס",
   "note": "Read as topos mesotētos, \"place of the middle\", the term of the Greek sources; the vowels of the Hebrew letters differ slightly."
  },
- "30:1": {
-  "he": "כדרך שנרתה גם האדם",
-  "note": "The text has נרתה, which is no word; read as נרתע, \"starts back\", after נזדעזעו (\"they were shaken\") in the sentence before."
- },
- "31:1": {
-  "he": "ע\"י אמינה ומעשים טובים",
-  "note": "The text has אמינה; read as אמונה, \"faith\"."
- },
- "32:1": {
-  "he": "שמות מיוחדות לראשי הכת",
-  "note": "The text has שמות (\"names\"); read as שטות, \"systems\". What follows says that they are equal in foundation to one of the two systems explained."
- },
  "33:1": {
   "he": "ביוני דיוקנא, דיוגראממא",
   "note": "The Greek word behind דיוקנא is eikōn, \"image\". Krochmal's \"double\" (כפולה, כפול) seems to rest on the first syllable, taken as dyo, \"two\", in both words."
- },
- "34:1": {
-  "he": "שבת קט\"ו, ע\"א",
-  "note": "The words quoted, on those who cast enmity between Israel and their Father in heaven, are in Shabbat 116a. Krochmal's reference is kept."
  }
 }

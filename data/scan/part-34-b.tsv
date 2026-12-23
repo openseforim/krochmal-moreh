@@ -1,0 +1,42 @@
+# part 34, rows 14-28 (Gate 17). Row 14 ("וכונת החכם על הויות") begins on p. 300, about 45% down the page, in the middle of a line; the print runs on (as typed, +). p. 300 began in the rows before 14 (other agent).
+page	34	15	והראיה הגדולה שאין אחריה	301	
+page	34	19	בדמיון, לפי שאינו משיג	302	
+page	34	22	הקדושים** עצמי הרוחניים שבעולם	303	
+page	34	25	אמרו **ה' אלהים ה' צבאות	304	
+page	34	28	והיד". וכבר הבאנו	305	
+fix	34	19	קלות ואת ההשגה	קלות זאת ההשגה	p. 301, last line, clear ז
+fix	34	25	באור היוצא מהשמש	כאור היוצא מהשמש	p. 303, clear כ (round, no heel); so also Ibn Ezra on Dan 2:11
+# The English follows the print already in both rows ("this apprehension"; "like the light"). Note 25:1 (the text has באור) can go: the print has כאור.
+# Words of the list doubts-29-41.md that the print has as typed:
+# as typed: 15 the opening mark before וכמו (after בנצחות)
+# as typed: 15 גרמו (clear ו, seen enlarged; the sense needs גרמי)
+# as typed: 15 שנים אחוזים מן החוזים ומן החמשים
+# as typed: 15-16 the parenthesis (יראה לי is not closed in the print either
+# as typed: 16 סוד האלף
+# as typed: 18 יתחיל החכם לרוץ אורח השכלתו בשם, שמצד עצמו
+# as typed: 19 עד שימשך עצמו, בשכל, מקום
+# as typed: 20 אשי ואיפסע
+# as typed: 21 לכל אחד (clear ל)
+# as typed: 21 ביחוד ועצם, הכל (the comma is there)
+# as typed: 21 וחולף עובר (no negation)
+# as typed: 21 אל־אלהים או אל־צבאות
+# as typed: 22 the opening mark before שכל הנמצא
+# as typed: 23 ובפ' וירא
+# as typed: 23 והמאפיס) (the parenthesis closes here in the print)
+# as typed: 23 לחסר אותם משמו
+# as typed: 23 ששם שרה בכנויי (clear ה, seen enlarged; the sense needs שרי)
+# as typed: 25 עוד על הכתוב
+# as typed: 25 בגופות (both times), והנשמות הם בגופות
+# as typed: 26 no closing mark after סוד גדול
+# as typed: 27 שהוא כח מספר סך (clear כח, no ב)
+# as typed: 28 היתה כך יכולת (clear כ)
+# Printer's errors and broken letters that the typed text has right (no fix):
+# row 19, p. 302: עלת העלות: the ת at the end of the line is broken and looks like ה (rounded top right, only a piece of the slanting left leg is left).
+# row 27, p. 304: typed "שהוא בה אחדות למספר העשרות"; the print has אחרות (clear ר beside the ד of אחדות three lines below, seen enlarged). אחדות is right by the sense (ten is the unity of the tens).
+# row 25, p. 303: the first letter of והנשמות is short, like י.
+# Note of the edition 37 (p. 305, call "*)" after מאמרו): "עיין למעלה במבוא כולל." No difference.
+# Paragraphs: rows 14, 15, 16, 20, 21, 22, 26, 27, 28 run on in the print as typed (+). Rows 17 (small type, indented), 18, 19, 23, 25 begin a new paragraph, row 24 is a heading, as typed. No join, no break missing.
+# Row 28 ends on p. 305, fifth line ("סוד העולם השפל"); part 35 begins there with a new paragraph.
+# Seen in passing, rows of the other agent, p. 300, row 13: the print has "וכבר זה מביאר" (typed מבואר) and "הופך והורם יסודות" (typed והורס); not looked at enlarged.
+# Pages read: 300 (from row 14), 301, 302, 303, 304, 305 (to the end of row 28, and note 37). All read well.
+# Counts: page 5, fix 2, join 0, doubt 0.

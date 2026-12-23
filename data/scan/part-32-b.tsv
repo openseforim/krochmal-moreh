@@ -1,0 +1,43 @@
+# part 32, rows 15-41 (Gate 17). Row 15 ("ואם היתה בך יכולת להבין") begins in the middle of a line on p. 281, about the middle of the page; it is not a new paragraph. The start of p. 281 is in row 13 (report part-32-a).
+# The last words of the piece, "להלן בדברנו במספר" (row 41), are on p. 286, in the lower half; the next line begins a new paragraph, "בשטה האחרת לשמות" (part 33).
+page	32	16	וחשוב בערך אל המושכל	282	
+page	32	27	בצורה הכוללת לאין תכלית	283	
+page	32	30	שגם השמות בלשון, הם	284	
+page	32	36	אותו, וכחו בעצמים הקדושים	285	
+page	32	39	עם השם יתעלה, שהוא	286	
+fix	32	33	יצחק הדוד	יצחק הדור	p. 284, clear ר at the end (compare the ד before it)
+fix	32	33	בספר והקבלה	בספר הקבלה	p. 284: one ה with a worn top, no ו
+fix	32	36	בעצמו ובסקריו	בעצמו ובמקריו	p. 284, clear מ
+fix	32	39	בכל אחר מהם	בכל אחד מהם	p. 285, clear ד
+fix	32	41	הי' והאחר	הי' והאחד	p. 286, clear ד
+doubt	32	37	זו למטה. מזו	זו למטה מזו	p. 285: the print has no full stop after למטה; only the punctuation, but the stop cuts the phrase in two
+doubt	32	40	(הוא עצם השכל	(היא (?) עצם השכל	p. 286: enlarged, the middle letter is shorter than the ו of הוא in the line above and its foot fades out; it can be י or a worn ו; the sense is the same
+doubt	32	41	שאמר הכתיב	הכתיב or הכתוב	p. 286: enlarged, a short stroke like י with a faint dot below it, so perhaps a worn ו; the sense asks for הכתוב (so the English, "Scripture")
+# row 36 יורד מלמעלה: the print (p. 284) looks like יירד; enlarged, a faint dot stands where the foot of a ו would be: a worn ו. The typed word is right, no finding.
+# row 31 כמו שיאמר: p. 284 looks like כמי, row 15 עצמותו: p. 281 looks like עצמותי in the strip, enlarged it is ו; row 41 שבארנו: p. 286, the ר is broken. Worn type, no finding.
+# as typed: 16 יותר כללי ואישי (p. 281, clear)
+# as typed: 16 וחשוב (p. 282, clear ב)
+# as typed: 17 במחשבה וכל פעולת מספר (p. 282, clear)
+# as typed: 17 ובאין שעור קצוב, בא לכלל (p. 282: the comma is in the print)
+# as typed: 25 כח על ההויה (p. 282, clear)
+# as typed: 27 או כללותו (p. 282, clear)
+# as typed: 28 כל אחד להווה בפני עצמו (p. 283, clear)
+# as typed: 29 לקראו ולשומעו (p. 283, clear)
+# as typed: 30 איננו מקרה (p. 283, clear)
+# as typed: 31 יאמר בכח (p. 284, clear ח)
+# as typed: 33 כי האחד עומד בעצמו (p. 284, clear)
+# as typed: 36 ובשינוי עולמיי (p. 284, clear)
+# as typed: 36 ושאר הכחות החיוני (p. 284, clear)
+# as typed: 36 כנגד מחשבתו (p. 284, clear, two times)
+# as typed: 36 ובעבור אלו השינוים ... במקריהם (p. 284: the print also has no closing quotation mark after במקריהם)
+# as typed: 38 בנקית השכל ותארתו (p. 285, clear ת at the start; the last letter is faint)
+# as typed: 40 לאור אחת חיצוני (p. 286, clear ת)
+# as typed: 40 לעין הדק יותר (p. 286, clear, no second נ)
+# as typed: 40 והוא ובביאור דבורי משל (p. 286, clear)
+# as typed: 41 בלאָגיאָס (p. 286, clear)
+# as typed: 41 מחובר מאחרים (p. 286, clear ר)
+# english: rows 33, 36, 39 and 41 already follow the right words; no row needs a change after the five fixes.
+# Paragraph breaks: the same in the print and in the file; no join and no missing break.
+# Notes of the edition: no note is called in rows 15-41.
+# Read: p. 280 (only to find the start), p. 281 from row 15, pp. 282, 283, 284, 285 whole, p. 286 to the end of row 41. Hard to read: only the words in the doubt lines of rows 40 and 41.
+# Count: page 5, fix 5, join 0, doubt 3.

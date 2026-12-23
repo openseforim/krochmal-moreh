@@ -1,0 +1,35 @@
+# part 41 b: rows 19–42, compared with the print, 23-Dec-2026
+# the first words of row 19 "אולם הט אזנך" are near the foot of p. 386 (4th line from the end)
+# the last words of row 42 "מרחשון תקצ"ט" are in the middle of p. 392, the last text page of the book
+page	41	19	שיסמך על הבורא יתב', הוא	387
+page	41	22	למשלנו השני הוא שכל התורה	388
+page	41	25	במעשים מפני ידיעת רמזיהם, אלא	389
+page	41	29	ארבע מאות שנה ויותר לפני	390
+page	41	34	פירושו לפרשת וישב, הוא המספר	391
+page	41	38	במעט מלותיו חלק מסוים משטתו	392
+fix	41	24	ווה שקצת	וזה שקצת
+fix	41	25	בספוד האמונה	בסוד האמונה	seen enlarged
+fix	41	27	ובשומר עוד	ובשומו עוד	seen enlarged
+fix	41	28	בסכנה עצמו	בסכנת עצמו	seen enlarged
+fix	41	33	ואף גם ואת	ואף גם זאת	seen enlarged
+fix	41	37	דעתו בפי היכולת	דעתו כפי היכולת	seen enlarged
+fix	41	38	ומי יתן והשיג	ומי יתן ותשיג	seen enlarged: a clear tav
+join	41	40			the print runs on in the same paragraph: על דבר / הציונים (only a new line)
+# english: 38: now "And would that I might obtain from the dear man who sent it to you"; the print has ותשיג, second person: "And would that you might obtain from the dear man who sent it to you"
+# english: 24, 25, 27, 28, 33, 37: the English agrees already with the fix
+# as typed: 20 בווכוחנו (seen enlarged)
+# as typed: 20 ונחלקו מקרבנו (seen enlarged)
+# as typed: 22 the closing marks: one opening mark before אין מקרא, one closing mark after נביאים, none after וע"י (that is the abbreviation)
+# as typed: 26 ועיון התבנויי (seen enlarged)
+# as typed: 27 משכלו הרוב (seen enlarged)
+# as typed: 28 אתו אות (seen enlarged; the vav is broken in the middle, no other letter)
+# as typed: 38 אהלי ידידי (seen enlarged: he, not het)
+# as typed: 39 וברותי לך (seen enlarged)
+# as typed: 41 כחפץ.. (two points, no name)
+# row 42: the print sets it in smaller type on the same line as row 41, at the left (the signature); not reported as a join
+# printer's errors that the typed text has put right (left as typed): 19 חנטועה for הנטועה; 20 בהנהת for בהנחת; 21 הרורות for הדורות; 22 בירו for בידו; 25 היצונה for חיצונה; 29 ופסוקוה for ופסוקות; 39 יהר for יתר
+# after the end of the letter p. 392 has a list "תיקון טעות" with one entry, for p. 25 line 4: נולד ביום שנולד בו משה רבינו ומת ביום שמת בו אהרן הכהן; the words מודע לחכמת ישראל stand below it. Not in the typed rows; it concerns p. 25, not this part
+# paragraph breaks: the same in the print as in the typed rows, but for row 40
+# no notes of the edition are called in these rows
+# pages read: 386 (from row 19) to 392 (all); no page or row that could not be read
+# count: page 6, fix 7, join 1, doubt 0

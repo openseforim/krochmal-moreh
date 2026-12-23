@@ -1,0 +1,33 @@
+# part 39 (Gate 17, excerpts from Ibn Ezra on Ecclesiastes, Esther, Song of Songs), rows 64-87, against the print (Warsaw 1894)
+# row 64 begins on p. 364, line 7 (a new paragraph, "ואחר שהודיע הארבעה השרשים"), not on p. 362 as the plan estimated; row 87 "(ולא נמצא יותר)" ends p. 369, below the heading רות.
+# p. 364 begins inside row 63 (piece 39-b), with the words (ובגדלם), והשמש גדול מכלם.
+page	39	66	(ב) וראיתי שיש יתרון, כמו	365
+page	39	70	פירוש **שם**, לא היה זה	366	the last word of p. 365 is מה
+page	39	73	והשלם גוף מעוקב (ח'). והענין	367
+page	39	78	הוא הכבד. וישוב העפר, לא	368	the last word of p. 367 is והמבוע
+page	39	83	היחוד; חדריו. ויתכן שהחכימן	369	the last word of p. 368 is תחת
+fix	39	64	והפרט בי מעשה	והפרט כי מעשה	ב/כ; enlarged
+fix	39	64	ועל הבריאות מטה אמר	ועל הבריאות של מטה אמר	the word של is missing in the file; it stands at the end of the line
+fix	39	75	פגיעת אחג מן	פגיעת אחד מן	ג/ד; clear when enlarged
+fix	39	77	הן חלק לשבעה	תן חלק לשבעה	ה/ת; clear when enlarged (Eccl 11:2)
+fix	39	77	מוסרי הגוף	מוסדי הגוף	ר/ד; enlarged: the roof goes past the stem on the right
+fix	39	82	הפלגה, ער שוב	הפלגה, עד שוב	ר/ד; enlarged
+fix	39	82	לכחש, בי אם	לכחש, כי אם	ב/כ; enlarged
+fix	39	83	כיונים, עענין בכל	כיונים, כענין בכל	ע/כ; clear when enlarged
+doubt	39	67	והקו הראשון הוא הרחב	והקו הראשון היא הרחב (?)	enlarged: between ה and א a short head like a yod, with only faint specks below it; the ו of ממנו on the same page has its full stem. A yod, or a worn ו. The sense wants הוא.
+doubt	39	64	וסופם כראשיתם	וסופם בראשיתם (?)	enlarged: the base of the first letter has a small heel on the right, like ב; but the כ of כי in "כי החל" (row 82, p. 368) looks the same. The sense wants כ. Keep כראשיתם.
+# Row 72 מחשבות הדעת and שם מדה: in the print (p. 366) the ד of both words is worn and looks like ר (הרעת, מרה); the sense wants ד, the file is right.
+# Row 64 כשהיו: the yod did not print (a gap between ה and ו); the file is right.
+# Stray vowel point in the file that the print does not have: row 78 כִי זה מקרה.
+# english: no change for the fixes: the English of rows 64, 75, 77, 82 and 83 already follows the print's words.
+# Notes 65:1, 71:1 and 80:1 of the English stay: the print has ממלכת, מלכת and מלות as typed.
+# Words of doubts-29-41.md, rows 64-87, that the print has as typed:
+# as typed: 65 ממלכת שמים (enlarged)
+# as typed: 71 מלכת השמים (enlarged)
+# as typed: 72 במחשבת (enlarged)
+# as typed: 80 לשנאמר (enlarged)
+# as typed: 80 ארבע מלות
+# as typed: 85 ושהוא חוזר
+# No notes of the edition in these rows. No paragraph break is missing and none is added.
+# Pages read: 362 and 363 (to find the start; they belong to 39-b), 364, 365, 366, 367, 368, 369. No line was unreadable.
+# Count: page 5, fix 8, join 0, doubt 2

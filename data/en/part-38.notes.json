@@ -19,10 +19,6 @@
   "he": "בעיני. כי האדם דומה לצלם",
   "note": "\"In my eyes\" stands alone in the text; Ibn Ezra's commentary as printed elsewhere has והנכון בעיני, \"and what is right in my eyes\"."
  },
- "28:1": {
-  "he": "כי הנפש והנשמה והרוח שם אחר",
-  "note": "The text has אחר, \"another\"; read as אחד, \"one name\"."
- },
  "30:1": {
   "he": "תחטאני, מזמה, זה המקרה",
   "note": "The text has מזמה (\"design\"); read as דמה, \"he likened\", as Ibn Ezra's commentary is printed elsewhere."
@@ -67,10 +63,6 @@
   "he": "(עה) לך יום אף לך לילה",
   "note": "The words are from Psalm 74 (verses 16-17); the text has the number 75, which fits only the remarks from \"For not from the east\" on."
  },
- "45:1": {
-  "he": "(עו) חשבתי ימים",
-  "note": "The words are from Psalm 77 (verse 6); the text has the number 76 a second time."
- },
  "47:1": {
   "he": "(עט) ה' אלהים צבאות",
   "note": "The words are from Psalm 80 (verse 5); the text has the number 79."
@@ -104,18 +96,14 @@
   "note": "The text has \"derived from אליל\"; read as \"derived from אל\", \"not\", as Ibn Ezra's commentary is printed elsewhere."
  },
  "65:1": {
-  "he": "אשר כה הדבק הנפש עם הבשר",
-  "note": "The text has כה הדבק; read as בה הדבק, \"by which is the joining\"."
- },
- "65:2": {
   "he": "וזה יודע בחכמת המזלות (?)",
   "note": "The question mark is in the text. Ibn Ezra's commentary as printed elsewhere has the same word; one expects בחכמת התולדת, \"in the science of nature\"."
  },
- "65:3": {
-  "he": "שמים, שהוא חקו בכתב",
-  "note": "The text has שהוא חקו בכתב (\"which is its statute, in writing\"); read as שהוא הקו הרחב, as Ibn Ezra's commentary is printed elsewhere."
+ "65:2": {
+  "he": "שמים, שהוא הקו בכתב",
+  "note": "The text has בכתב, \"in writing\". Ibn Ezra's commentary as printed elsewhere has שהוא הקו הרחב, \"which is the line of the circumference (*raḥav*)\"."
  },
- "65:4": {
+ "65:3": {
   "he": "כי משפט שמים וחקותם יסודו",
   "note": "The text has יסודו (\"will be founded\"); read as יסורו, \"will pass away\"."
  }

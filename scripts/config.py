@@ -152,4 +152,4 @@ WORK = {"schema": 1, "slug": "krochmal-moreh", "order": 40, "kind": "translation
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
 
 # Parts whose Hebrew was compared with the scan of the base printing (data/he/pages.tsv).
-SCAN_CHECKED = set(range(2, 29))
+SCAN_CHECKED = set(range(2, 42)) - {35}

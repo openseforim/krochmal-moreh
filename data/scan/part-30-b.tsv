@@ -1,0 +1,31 @@
+# part 30, rows 17-30 (Gate 16, end). Row 17 ("א) מוגבל") begins on p. 260, about 65% down the page, as a new paragraph. p. 260 began before row 17 (report part-30-a). Row 30 ends on p. 265, about 60% down the page ("ונקרא כנזכר מדרגה"), above note 35. Gate 17 begins at the top of p. 266 (part 31).
+page	30	19	מחשבת **הבלי תכלית** והפכה	261
+page	30	21	נבארם להלן; ולזה באמת	262
+page	30	24	נבדלים לגמרי לא נוכל	263
+page	30	27	לפי המבואר היות גדר	264
+page	30	27	איכות מה, אלא שאנחנו	265
+fix	30	22	מעתה הנענו אל	מעתה הגענו אל	p. 262, clear ג
+fix	30	22	במתשבתנו זה	במחשבתנו זה	p. 262, clear ח
+fix	30	26	ע"כ התראה לו	ע"כ תתראה לו	p. 263, clear ת
+fix	30	30	הפנימיי הנוכר, שבו	הפנימיי הנזכר, שבו	p. 265, clear ז
+doubt	30	24	שאין לאחר מהם	שאין לאחר מהם	p. 262: the print has "לאחר" (clear ר) as typed; the sense needs "לאחד" (none of them has any quantity)
+doubt	30	24	בהם רק החיות	בהם רק ההיות	p. 263: broken type; the second letter looks like ה, not ח. The sense (horse, camel, donkey) favours the typed "החיות"
+doubt	30	24	כבר הנהנו החבור	כבר הנהנו החבור	p. 263: the print has "הנהנו" as typed; the sense needs "הנחנו", as in the next clause ("כבר הנחנו הפירוד")
+doubt	30	26	והם אם כן אחדיו	והם אם כן אחדיו	p. 263: the print has "אחדיו" as typed; the sense may need "אחדים" or "אחדיים"
+# Printer's errors that the typed text has put right (not reported as fix): p. 260 row 18 "צערה" (typed צעדה); p. 261 row 20 "וביחום" (typed וביחוס); p. 261 row 21 "בשכבר" (typed כשכבר).
+# Row 23: the typed full stop in "ודומים. לו" is not in the print ("שוים ודומים לו מכל וכל").
+# Paragraphs: rows 20, 21 and 23 run on in the print as typed (+). Rows 17, 18, 19, 22 and 24-30 begin a new paragraph in the print, as typed. No join.
+# Notes of the edition with the call in these rows: 33 (row 24; p. 263), 34 (row 26; pp. 263-264), 35 (row 30; pp. 265-266). Compared word by word. The script does not apply these; differences, typed -> print:
+# note 34: "או שיהא תלך" -> "או שהיא תלך" (p. 264, clear)
+# note 34: "ואם נקח אותם כמתדבק" -> "ואם נקח אותה כמתדבק" (p. 264, clear)
+# note 34: "בהכרח, באלו היה נקודות" -> "בהכרח, כאלו היה נקודות" (p. 264, clear כ)
+# note 35: "ושאר פרקים סתומים" -> "ושאר פרקים הסתומים" (p. 265, clear)
+# note 35: "וכשיכלה מתחלת פאת" -> "וכשיכלה מתחיל פאת" (p. 266, clear)
+# note 35: "ולא להתקרב אליו ולא בגבולו" -> "ולא להתקרב אליו ולבא בגבולו" (p. 266, clear ב)
+# note 35: "הוא בשלילה, ושנשתנה המהות" -> "הוא בשלילה, וכשנשתנה המהות" (p. 266, clear)
+# note 35: "אל מהות אחרת, נשללה נשללה השלילה" -> "אל מהות אחרת, כשללה נשללה השלילה" (p. 266, clear כ)
+# note 33: "מתמעצת" stands so in the print too (p. 263); the sense needs "מתמצעת".
+# note 34: printer's errors put right in the typed text: p. 264 "במשולשו במרובע" (typed במשולש ובמרובע), "המראק" (typed המרחק).
+# NOT DONE: data/scan/doubts-29-41.md (part 30) was not read, so there are no "as typed" lines for its words; the English of part 30 was not read, so there are no "english:" lines. The command that read both was refused by the permission check.
+# Pages read: 260 (from row 17), 261, 262, 263, 264, 265, 266 (the end of note 35). p. 263 top is printed weakly, but it can be read.
+# Counts: page 5, fix 4, join 0, doubt 4.

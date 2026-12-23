@@ -1,0 +1,75 @@
+# part 40, rows 1-33 (Notes on various sayings; A moral parable). Part 40 begins at the top of p. 370 (heading הערות למאמרים שונים); pp. 368-369 (the estimate) belong to part 39.
+# First words of the piece: p. 370, הערות למאמרים שונים / המשנה ביומא. Last words (row 33, לאלהים עד עולם): the last line of p. 374. Row 34 (מכתב א) begins p. 375, which belongs to 40-b.
+page	40	1	הערות למאמרים שׁונים	370	the part begins at the top of this page
+page	40	7	הלבנה בראשון של ניסן מתחלת	371
+page	40	9	שליש, ולא בין השתים הראשונות	372
+page	40	14	בבית הגרנות ע"כ נראה מבואר	373
+page	40	17	משׁל מוסרי	374
+fix	40	2	לעצרת ובין בין ראש	לעצרת ואין בין ראש	print clear at 3x
+fix	40	2	של האמרים הנזכרים	של האחרים הנזכרים	print clear at 6x
+fix	40	2	יומא דשטי דתלת	יומא דשעי דתלת	print clear at 3x: ayin
+fix	40	3	מן כ"ט ויום וחצי	מן כ"ט יום וחצי	print clear
+fix	40	3	היא עיקרא באמתתה	היא עיקרה באמתתה	print clear: he
+fix	40	5	וחד תני **השובה**	וחד תני **חשובה**	letter-spaced; at 3x a het (its left leg is worn but reaches the top line), unlike the he of השובה on the next line
+fix	40	7	של לנה וכו'	של לבנה וכו'	print clear
+fix	40	7	וצדקיה לאחר כי	וצדקיה לאחד כי	print clear: dalet
+fix	40	7	אולם שנה במה	אולם שגה במה	at 6x: gimel (straight stem, corner at the foot, as in גלות and באגדת), not the round nun of כנכון
+fix	40	7	וממנה עד למשיחם	וממנו עד למשיחם	print clear: vav
+fix	40	8	בזמן כן כוזיבא	בזמן בן כוזיבא	print clear: bet
+fix	40	8	דוד הקרובה לבוא	דוד שקרובה לבוא	print clear at 6x: shin
+fix	40	9	ורק נתן אומר	ור' נתן אומר	print clear at 3x
+fix	40	10	ואולי בא ע"ז החילוף	ואולי בא עד"ז החילוף	print clear at 3x
+fix	40	11	ר' יוחנן מפתחות	ר' יוחנן ג' מפתחות	print has the numeral
+fix	40	11	רוב מעשה הנם מתדמים	רוב מעשה הנס מתדמים	at 3x: samekh, unlike the final mem of מתדמים beside it
+fix	40	11	באגדה שנמסכו ביד	באגדה שנמסרו ביד	print clear
+fix	40	12	להיותם כתות ראשיות	להיותם כחות ראשיות	at 3x: het, unlike the tav at the end of the same word
+fix	40	12	החכם ורמב"ן	החכם והרמב"ן	print clear
+fix	40	12	במאמר הנזגב	במאמר הנשגב	print clear
+fix	40	12	הראב"ד ז"ל בפירוש	הראב"ד ז"ל ונביא דבריו בשער (?) ומביא בעין יעקב (תענית פ"א) ומצאתי כתוב בשם הראב"ד ז"ל בפירוש	one printed line was left out in the typing (eye-skip from ז"ל to ז"ל); the (?) is in the print
+fix	40	16	שיבאו אלו, ולא	שיבאו אצלו, ולא	print clear at 3x
+# editor: one verse a paragraph, join not applied: join 40 19			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 20			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 21			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 22			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 23			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 24			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 25			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 26			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 27			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 28			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 29			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 30			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 31			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 32			the verses of the parable run on in one paragraph in the print
+# editor: one verse a paragraph, join not applied: join 40 33			the verses of the parable run on in one paragraph in the print
+# english: 9: "Only [R.] Nathan says that the three parts" should be "And R. Nathan says that the three parts" (print ור' נתן).
+# english: 10: "And perhaps this is also the source of the change" should be "And perhaps in this way there came the change" (print עד"ז = על דרך זה).
+# english: 11: "[Three] keys": the brackets go, the print has ג'. Note 11:1 (on הנם) can go: the print has הנס.
+# english: 12: "since they are chief classes and a root" should be "since they are chief forces and a root" (print כחות).
+# english: 12: left out: after "the Ra'avad, of blessed memory," add "and we shall bring his words in Gate (?)", then "and he brings in Ein Yaakov (Ta'anit, chapter 1): 'And I found written in the name of the Ra'avad, of blessed memory, in explanation: Were not given into the hand of an agent …'"; the phrase "in his explanation" changes with it.
+# english: 16: "He waited for them to come" should be "He waited for them to come to him" (print אצלו).
+# english: notes 2:2 (דשעי) and 5:3 (חשובה) can go or change: the print has the right words. In the other fixed places (rows 2, 3, 5, 7, 8) the English follows the right reading already.
+# as typed: 2 ביומא (מ')
+# as typed: 3 תשצ"ג (both times)
+# as typed: 5 יוש היטב: letter-spaced, yod, vav, shin, no mark of abbreviation, clear at 3x
+# as typed: 5 נגזר ממלת
+# as typed: 7 שבעה עשר (הדורות משלמה עד יכניה באמת שבעה עשר)
+# as typed: 8 כלומר שלא מצאם במקום אחר לפרשם
+# as typed: 9 זרים מישראל אך לא
+# as typed: 9 ד"ה ח' ד' כ"ב: the numeral is a het, clear at 3x
+# as typed: 9 כ"ז ליונים: a kaf and no letter before it, clear at 3x
+# as typed: 9 רע"ז: zayin, clear at 3x
+# as typed: 9 עדן ועדנין
+# as typed: 9 בדרשות קצין אלו
+# as typed: 12 אך עלומי: final kaf, clear at 6x
+# as typed: 12 הסוכה העליונה: samekh, vav, kaf (round, not a bet), clear at 6x
+# as typed: 16 הלכות נגעים
+# as typed: 16 ר' אליעזר בן ערך (both times)
+# as typed: 16 ולא ידע להשיבן בליפתן
+# Letters: the likely readings of the list for rows 2, 3, 5, 7, 8, 9, 11, 12 that are not named above are the fix lines.
+# Printer's errors or worn letters that the typed text has put right: row 3 להיסיף and row 16 שים לחץ (short vav) for להוסיף, שום; row 12 נדין for נדון (at 6x a yod); row 15 אָפפענטליכטן (tet) for אָפפענטליכען.
+# Vowel points, print against typed (letters the same, so no fix line): row 20 וַיָּקָם (typed וַיָּקֶם); row 21 וַיָּסַר (typed וַיָּסֵר); row 24 אֱלֹהֶיךָ (typed without the holam); row 25 the resh of ויגרשהו has a plain sheva (typed hataf patah); row 31 the lamed of וילך has a patah (typed tsere); row 32 וַתַּעַשׂ (typed וַתַּעֲשׂ). Rows 23 ויהי and 25 ויגרשהו: the typed dagesh in the yod looks stray; the print is too thick there to decide.
+# joins: the 16 verses of the parable (rows 18-33) stand in one run-on paragraph with their numbers in brackets. If the editor wants one verse a paragraph, leave the 15 join lines out.
+# No paragraph break of the print is missing in the typed rows. No note of the edition is called in rows 1-33.
+# Read: pp. 370-374, every line; also p. 368 (top and foot), p. 369 and the top of p. 375 to find the beginning and the end. No row or page was unreadable.
+# Counts: page 5, fix 22, join 15, doubt 0.

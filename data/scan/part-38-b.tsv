@@ -1,0 +1,48 @@
+# part 38, rows 41-65 (extracts from Ibn Ezra on the Psalms, Ps 73 to Ps 102). Row 41 begins on p. 347, a little below the middle, inside a line: "אך ריק זכיתי לבבי, דברי המשכיל" (p. 347 itself begins in row 39).
+# The last words of the piece, "וצדקתו לבני בנים" (row 65), are on p. 352, a little above the lower third; "(קג) ברכי נפשי" (part 39) follows as a new paragraph.
+page	38	42	ואחר כן תקחני, ואני כבוד	348
+page	38	46	שיחזקנה, ועוד כי מדת קשור	349
+page	38	53	טבעות. – מכון כסאך, על	350
+page	38	57	העליון). וטעם לביתך, שהוא כנגד	351
+page	38	64	להרגיל עצמו ללכת בה, עד	352
+fix	38	41	שלא תהא אמונה לבי	שלא תהא אמונת לבי	p. 347, clear ת (enlarged)
+fix	38	45	(עו) חשבתי ימים	(עז) חשבתי ימים	p. 348, clear ז; the number of the psalm (enlarged)
+fix	38	47	דרך קצרה, כמי והנבואה	דרך קצרה, כמו והנבואה	p. 349, the leg of the ו is pale, but it goes down to the line (enlarged)
+fix	38	53	(ראיה לשטתי)	(ראיה לשטתו)	p. 349, last line but two; the leg of the ו is thin, but it goes down to the line (enlarged)
+fix	38	53	בעכור שהזכיר כי השם	בעבור שהזכיר כי השם	p. 350, clear ב (enlarged)
+fix	38	54	והנח מעונתו	והנה מעונתו	p. 350, clear ה at the end (enlarged)
+fix	38	54	כמו הנה, כמו והגה	כמו הגה, כמו והגה	p. 350, clear ג, the same letter as in the next והגה (enlarged)
+fix	38	58	כי הוא הנותן בעינים לראות	כי הוא הנותן כח בעינים לראות	p. 351, the word כח is at the head of the line; left out in the typed text
+fix	38	58	נקודות הסרנים בגלגל	נקודות הסדנים בגלגל	p. 351, clear ד (enlarged)
+fix	38	59	כדור אחר בראיות	כדור אחד בראיות	p. 351, clear ד (enlarged)
+fix	38	65	אשר כה הדבק הנפש	אשר בה הדבק הנפש	p. 352, clear ב (enlarged)
+fix	38	65	שמים, שהוא חקו בכתב	שמים, שהוא הקו בכתב	p. 352, clear ה (enlarged); בכתב is as typed
+fix	38	65	חכמי שקול הרעת	חכמי שקול הדעת	p. 352, clear ד (enlarged)
+doubt	38	42	ע"ב בדברי חנוך	ע"ב or ע"כ בדברי חנוך	p. 347: the last letter is worn; the upper corner is round as in כ, and at the lower right there is a small spur as in ב. The sense asks for ע"כ (the English has "Therefore")
+doubt	38	50	***	(no stars)	p. 349: the print has no stars and no gap between (פב) and (פה), only a dash at the end of row 49 after "כל טוב."
+# english: 45: "(76)" should be "(77)"; the note 45:1 is no longer needed, because the print has עז
+# english: 53: "(a proof for my system)" should be "(a proof for his system)"
+# english: 54: "where 'His dwelling' stands over against 'His tabernacle'" should be "and so 'His dwelling' stands over against 'His tabernacle'"
+# english: 58: "for it is He who gives it to the eyes to see and to the ears to hear" should be "for it is He who gives power to the eyes to see and to the ears to hear"
+# english: 65: "which is the line of the circumference (raḥav)" follows a conjecture (הקו הרחב); the print has הקו בכתב, "which is the line, in writing". The note 65:3 must change: the text has הקו, only בכתב is doubtful
+# english: 65: "by which the soul is joined" is right already; the note 65:1 is no longer needed, because the print has בה
+# english: 41, 47, 53 (בעבור), 54 (הגה), 58 (poles), 59 (one ball), 65 (weighing of the mind): the English is right already
+# as typed: 41 בוני בדור (p. 347, clear נ and י, enlarged)
+# as typed: 41 וחכמת ישראל (p. 347, clear ת, enlarged)
+# as typed: 41 בקצורה מדעת (p. 347)
+# as typed: 49 והשער והפה (p. 349, enlarged)
+# as typed: 51 המזמור לעד (p. 349, enlarged)
+# as typed: 54 יורש עיפתה עושה, שחר עיפה (p. 350; the comma after עושה is in the print; the print has no point under the ת)
+# as typed: 54 בכל מעניהם (p. 350, clear, enlarged)
+# as typed: 55 לא תאונה סבוב (p. 350, clear, enlarged)
+# as typed: 57 כעדות השמים (p. 350)
+# as typed: 60 והוא מגזרת אליל (p. 351)
+# as typed: 65 וחקותם יסודו (p. 352, clear ד, enlarged)
+# as typed: 65 בחכמת המזלות (?) (p. 352)
+# Printer's errors or worn type that the typed text has put right, no finding: 42 התולרת for התולדת (p. 348); 60 ערן for עדן (p. 351);
+#   63 והשתהויה for והשתחויה (p. 351); 65 העמירם for העמידם (p. 352).
+# NOT DONE: data/scan/doubts-29-41.md was not read. The permission check refused the command that listed its headings ("Undermining Oversight"),
+#   and it was not read another way. The "as typed" lines above come from my own reading and from the notes of the English, not from that list.
+# Notes of the edition: no note is called in rows 41-65, and there is none at the foot of pp. 347-351.
+# Read: p. 347 from the beginning of row 41, pp. 348, 349, 350, 351 whole, p. 352 to the end of row 65. No place was unreadable.
+# Count: page 5, fix 13, join 0, doubt 2.

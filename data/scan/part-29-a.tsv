@@ -1,0 +1,47 @@
+# part 29, rows 1-17 (Gate 15). Part 29 begins in the lower half of p. 240 (heading, motto, first line of row 3); p. 240 is in pages.tsv for part 28.
+# First words of the piece: p. 240, שער טו דרך החיצונים. Last words (row 17, בהתגברות צד הזכרות או הנקבות): p. 247, middle; row 18 (ועל כן נקראים הנצחים) goes on in the same line.
+page	29	3	של חכמת הספירות, הנודעת לרוב	241	
+page	29	5	ולחולק, נמצא שזה אמת	242	
+page	29	8	פרטים, וכל אחת מהן	243	
+page	29	11	שאחריה האדוקה בה, עד	244	
+page	29	14	בכל אלה היתה מגמתו	245	
+page	29	14	והרעים, הם לדעתו לפעמים	246	
+page	29	17	נצחים, ביוני אַאָניס, לפי	247	
+fix	29	4	הכל מסכים ומיתאם להלמודים	הכל מסכים ומותאם להלמודים	print: ומותאם; same sense
+fix	29	6	סביב לשנה תר"ן	סביב לשנת תר"ן	print: לשנת; same sense
+fix	29	8	נמצא שם **הכיונים, נצרנים	נמצא שם **הביונים, נצרנים	print clear, letter-spaced: הביונים (the Ebionites, without the first alef)
+fix	29	10	ואחריו בסרר האצילות	ואחריו בסדר האצילות	print: בסדר
+fix	29	11	לכלל חיות בשם	לכלל חיות זו בשם	print: חיות זו
+fix	29	12	שהם מקור מחצבה ממעון	שהם מקור מחצבם ממעון	print: מחצבם
+fix	29	12	שע"י יצירה ועשיית	שע"י יצירת ועשיית	print: יצירת
+fix	29	15	ווה מה שהסמיך	וזה מה שהסמיך	print: וזה
+fix	29	17	הנצחיים הם עּצם אחד	הנצחיים הם עצם אחד	print: עצם, no point in the ayin
+fix	29	17	ומתמימים זה לוה	ומתמימים זה לזה	print: לזה
+fix	29	17	בהתגברות צר הזכרות	בהתגברות צד הזכרות	print: צד
+# english: 8: Ebionites is right already; but note 8:1 says that the text has הכיונים: the print has הביונים, so the note must be changed or taken out.
+# The other fixes ask for no change in the English of rows 4, 6, 10, 11, 12, 15, 17: it follows the right reading already.
+doubt	29	7	הקורא בזמניו	בזמניו	print clear at 3x: nun after the mem; as typed, but probably a printer's error for בזממיו (note 7:1)
+doubt	29	8	לנוצרים נדרו מקרבם	נדרו	at 3x: nun, dalet, resh, vav; as typed, but it gives no sense (note 8:2)
+doubt	29	11	כי מבראשית היה בעולם	היו (?)	worn end of the line, p. 244 line 3; at 3x a broken he, a trace of yod, then one narrow stroke: more like היו than היה; same sense
+doubt	29	16	ומעורך עמו	ומעורך	at 3x a clear final kaf, with a full stop before the word; as typed, but probably a printer's error for ומעורב
+# as typed: 4 נכרת (מתוכו)
+# as typed: 7 בזמניו (see doubt)
+# as typed: 8 נדרו (see doubt)
+# as typed: 10 דיקאָיאַזינס; עורענע (the print's last letter in דיקאיאזינס looks like a final mem, see below)
+# as typed: 11 ודמות אחר שית אלפי: the print has no colon
+# as typed: 16 ומעורך (see doubt)
+# as typed: 17 the print opens the quotation before שהם הנצחיים and has no closing mark; in ע"י it has plain gershayim (the typed closing mark there is wrong)
+# Note 27 (pp. 244-245, Rashi type), the print differs from the typed text:
+#   fn 27: typed שהוא לקוחה; print שהיא לקוחה
+#   fn 27: typed בשעת המין חזקיא; print בשטת המין חזקיא
+#   fn 27: typed לזה כונה במשנה; print לזה כונו במשנה
+#   fn 27: typed ונגד שטותיהם באלהות; print ונגד טעותיהם באלהות
+#   fn 27: typed ולא הזכרנום; print, at 3x, ולא תזכרנום (tav), probably a printer's error for הזכרנום; doubtful
+# english: fn 27: now 'against their systems about the Godhead'; it should say 'against their errors about the Godhead'. The other places of the note need no change.
+# as typed: fn 27 נסיי נסתר (print: letter-spaced נסיי נסתר)
+# as typed: fn 27 the full stop before תסובב is in the print
+# Printer's errors or worn letters that the typed text has put right (no fix): 4 וקדמיני (typed וקדמוני); 6 היותד (היותר);
+#   7 ערתנו (עדתנו); 8 כמי שנחלקו (כמו); 10 והיהם (והיחס). In the Greek words of rows 10 and 17 (נאאוס, דיקאיאזינס, אאניס) the last letter looks like a final mem; samekh kept.
+# Paragraphs: the print begins new ones at rows 3, 9, 14 and 16, as typed; the rows with + run on in the print. No join, no break.
+# Pages read: 240 (from the heading), 241, 242, 243, 244, 245, 246, 247 (to the end of row 17). No page or row was unreadable.
+# Counts: page 7, fix 11, join 0, doubt 4.

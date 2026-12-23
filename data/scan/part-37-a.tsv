@@ -1,0 +1,30 @@
+# part 37, rows 1-33 (excerpts from Ibn Ezra). Part 37 begins in the middle of p. 330 (פינחס ושעיר עזים); p. 329 belongs to part 36.
+# First words of the piece: p. 330, פינחס ושעיר עזים אחד. Last words (row 33, כי הזמן שעבר יקרא לפנים): p. 335, lower half; row 34 (מב) begins on the next line.
+page	37	9	(ב) והנה אשר אמר: באחרית הימים	331	
+page	37	13	זרה. וטעם הנני שלחני, אחרי	332	
+page	37	19	(כ) וזאת שאלה קשה, איך	333	
+page	37	26	בעבור שיפול קיר על האלמנה	334	
+page	37	31	יהיה זה, והלא השם ברא	335	
+fix	37	12	צר ואיד	צר ואור	at 8x: the last letter is a resh (round corner, unlike the dalet of איד two lines below); the letter before it is a vav with a worn foot, longer than a yod
+fix	37	16	פעמים הטעה הרגשת	פעמים תטעה הרגשת	print clear: תטעה
+fix	37	16	לא ידעו	לא ירעו	print clear, letter-spaced: resh (Isa 11:9)
+fix	37	17	נעמנים, במשמעו בלשון	נעמנים, כמשמעו בלשון	print clear: kaf
+fix	37	29	ראשם, בי כח	ראשם, כי כח	print clear: כי
+fix	37	32	גוזר, ומעם קצות	גוזר, וטעם קצות	print clear: tet
+fix	37	33	ונהרגו בחיריה במדינה	ונהרגו בחוריה במדינה	at 8x: head and foot of a vav, its stem is worn away
+# The fixes ask for no change in the English of rows 12, 16, 17, 29, 32, 33: it follows the right reading already.
+# english: 12: note 12:1 (on ואיד) can go or change: the print has ואור.
+# english: 16: note 16:1 (on ידעו) can go: the print has ירעו.
+# as typed: 9 רק פירושו נכון יהיה הר הבית: no quotation marks and no other stop in the print
+# as typed: 20 נשמה (נשאר נשמה ושאיה), clear at 4x
+# as typed: 24 תושיה וחכמה
+# as typed: 30 יהי חולה, ויהי שלם; both clear at 4x
+# as typed: 31 דעתו (ולפי דעתו הכל על גלותנו): the last letter is a vav, not a yod; the tav is worn and looks like a he
+# as typed: 31 כמשמעי: the last letter is a yod
+# as typed: 32 ולא ישנה בורא. קצות הארץ: the print has the full stop after בורא
+# as typed: 32 ולדעת אנשי התושיה
+# Punctuation, print against typed: row 11 no stop after הכתוב (כל הכתוב לחיים בירושלים); row 13 no stop after ראו (ראו עיני שהוא קדוש); row 20 only a comma after המלאכים (the typed stop is stray).
+# Printer's errors or worn letters that the typed text has put right: row 13 והכנים (final mem) for והכניס; row 20 יהלוף (he) for יחלוף; row 9 ידענו and הכלדיים, row 17 הדרומי: the dalet looks like a resh; row 17 הסדנים: the final mem is broken.
+# No edition note is called in rows 1-33. No paragraph break differs from the print.
+# Read: pp. 330 (from the middle) to 335 (to the end of row 33), every line; also p. 329 (lower part) to find the beginning. No row or page was unreadable.
+# Counts: page 5, fix 7, join 0, doubt 0.

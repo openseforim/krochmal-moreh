@@ -4,8 +4,8 @@
     "note": "The Mishnah about the fats of the Sabbath is Shabbat 15:3. The reference to Yoma 40 looks wrong; perhaps מ\"ו, 46: the words are quoted in Yoma 46a. Kept as the text gives it."
   },
   "2:2": {
-    "he": "והאיכא יומא דשטי דתלת שנין",
-    "note": "The text has דשטי. The Talmud (Arakhin 9b) has והאיכא יומא דשעי, \"But there is the day of the hours\", and so it is read here: the day that adds up from the 8 hours by which twelve lunar months exceed 354 days, in three years. The words \"of three years\" are not in the Talmud; they seem to be Krochmal's explanation."
+    "he": "והאיכא יומא דשעי דתלת שנין",
+    "note": "The day of the hours (Arakhin 9b) is the day that adds up from the 8 hours by which twelve lunar months exceed 354 days, in three years. The words \"of three years\" are not in the Talmud; they seem to be Krochmal's explanation."
   },
   "3:1": {
     "he": "כ\"ט י\"ב תשצ\"ג",
@@ -18,10 +18,6 @@
   "5:2": {
     "he": "ובזה יוש היטב",
     "note": "The text has יוש; read as a form of יושב (or יושר), \"is well settled\"."
-  },
-  "5:3": {
-    "he": "וחד תני השובה",
-    "note": "The text has השובה here and again in the correction, so that nothing would be corrected. The Talmud (Sukkah 50b) has חשובה (*ḥashuvah*, \"esteemed\"), and so it is read here; in the correction it is read as השובה (*ha-shuvah*, \"the torch\")."
   },
   "7:1": {
     "he": "הדורות משלמה עד יכניה באמת שבעה עשר",
@@ -46,10 +42,6 @@
   "9:5": {
     "he": "וארקילוס בנו י\"א",
     "note": "Read as eleven years of Archelaus (Josephus gives him nine or ten). No figures are given for Herod and Agrippa; with the thirty-seven years that Josephus gives Herod, four are left for Agrippa."
-  },
-  "11:1": {
-    "he": "רוב מעשה הנם מתדמים",
-    "note": "The text has הנם (\"they are\"); read as הנס, \"miracle\", as the subject of the paragraph calls for. \"The one who possesses the spiritual\" (בעל הרוחני) is taken as the man whose soul is spiritual, for whom the hidden miracle is done."
   },
   "12:1": {
     "he": "בסבת כחות אמצעיית, אך עלומי הטבע המיכאניקי והרוחני",
@@ -76,10 +68,6 @@
     "note": "The text has שונים (\"different ones\"); read as שנים, \"two\", because of \"no more\"."
   },
   "39:1": {
-    "he": "גאון עוזנו גר ישראל",
-    "note": "The text has גר; read as נר, \"lamp\" (cf. 2 Sam 21:17)."
-  },
-  "39:2": {
     "he": "ביחוד לשון אביהם של ישראל רב האי ז\"ל: דהנהו מילי דר' טרפון",
     "note": "In the responsum as Sefaria has it (Teshuvot HaRambam 163), these words are Maimonides' own; the quotation from Rav Hai comes after them and speaks of circumcising the sons of the Karaites on the Sabbath."
   },
@@ -124,10 +112,6 @@
     "note": "The text has בצורנו (\"our form\"); read as בציורנו, \"our representation\"."
   },
   "56:1": {
-    "he": "שרק אחרות כזו",
-    "note": "The text has אחרות (\"otherness\"); read as אחדות, \"unity\"."
-  },
-  "56:2": {
     "he": "בלי ששניהם עומדים בפני עצמם ונבדלים בהכרח לאותו ענין",
     "note": "The clause is hard; it may also be read \"without the two standing by themselves and distinct, by necessity for that thing\"."
   }

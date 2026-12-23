@@ -11,10 +11,6 @@
   "he": "ועל כן דעת חכם יון שהזרע לאשה, כזרע הזכר מקפיא",
   "note": "Read as חכמי יון and וזרע הזכר, with Ibn Ezra's commentary (Sefaria) on Lev 12:2. The \"therefore\" stands there too, though the opinion of the Greeks differs from the one before it (it denies that the child comes from the seed of both)."
  },
- "8:1": {
-  "he": "(בהויות)",
-  "note": "The word in parentheses is unclear, and Ibn Ezra's commentary (Sefaria) on Lev 16:16 does not have it. Perhaps a variant בהיות, \"since [the blood] is\", to the next word להיות."
- },
  "11:1": {
   "he": "השם המקובל",
   "note": "\"The received Name\" is unusual, but Ibn Ezra's commentary (Sefaria) on Lev 18:6 has it too; perhaps הנכבד, \"the honoured Name\". The parenthesis before it is not closed in the text; closed here after the verse, where Ibn Ezra's own words begin again."
@@ -24,8 +20,8 @@
   "note": "The text has אחי האב, \"the father's brother\"; read as אחות האב, \"the father's sister\", with Ibn Ezra's commentary (Sefaria) on Lev 20:19. The punishment for the wife of the father's brother is stated in the next verse (Lev 20:20)."
  },
  "14:2": {
-  "he": "והפך הארץ תדבק בעתות שהם שאר",
-  "note": "The text has \"the land will cleave at times that are kin\"; read as הדבק בעריות שהם שאר, after Ibn Ezra on Deut 31:16 (והפך המקום הדבק בעריות שהם שאר)."
+  "he": "והפך הארץ הדבק בעתות שהם שאר",
+  "note": "The text has \"the land that cleaves at times that are kin\"; בעתות is read as בעריות, after Ibn Ezra on Deut 31:16 (והפך המקום הדבק בעריות שהם שאר)."
  },
  "21:1": {
   "he": "כי אם בגדים ישאוהי",
@@ -40,16 +36,16 @@
   "note": "Can also be read \"an attribute of the Name\"; the play may be intended, since \"its secret is known\" follows."
  },
  "23:1": {
-  "he": "וינזרו מנזרתו, שמרחק",
-  "note": "The words are damaged. Read as מגזרת וינזרו, שמרחיק, with Ibn Ezra's commentary (Sefaria) on Num 6:2 (נזיר מגזירת וינזרו שירחיק מהתאות)."
+  "he": "וינזרו מגזרתו, שמרחק",
+  "note": "Read as מגזרת וינזרו, שמרחיק, with Ibn Ezra's commentary (Sefaria) on Num 6:2 (נזיר מגזירת וינזרו שירחיק מהתאות)."
  },
  "23:2": {
   "he": "שיחזיר לחטאת",
   "note": "The text has \"to bring back for a sin offering\"; read as שיחזור לחטאתו, \"to go back to his sin\", with Ibn Ezra's commentary (Sefaria) on Num 6:11. The sense: if abstaining had been the sin, he would not have been told to begin his Naziriteship again."
  },
  "24:1": {
-  "he": "לשון הקדש (כצ\"ל וכונתו המלאה)",
-  "note": "Read as וכונתו המלה, \"and he means the word\", so that לשון הקדש is \"the expression *hekdesh*\" and not \"the holy tongue\". It could also be \"he means the full spelling\". Ibn Ezra's commentary (Sefaria) on Num 11:18 has לשון התקדש, \"the expression *hitkaddesh*\"."
+  "he": "לשון תקדש (כצ\"ל וכונתו המלאה)",
+  "note": "The text has המלאה, \"the full [spelling]\"; read as המלה, \"the word\". For *tikdash* cf. Deut 22:9. Ibn Ezra's commentary (Sefaria) on Num 11:18 has לשון התקדש, \"the expression *hitkaddesh*\"."
  },
  "24:2": {
   "he": "מעל תחת האהל",
