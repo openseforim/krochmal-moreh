@@ -210,3 +210,70 @@ scan decides.
 | 33 | עשר ספירות בלימה; במספר עשר אצבעות | Sefer Yetzirah 1:2, 1:3 | numbering differs between editions |
 | 34 | כי המרובע כאחד | Ibn Ezra, place not known | not given |
 | 35 | וזה השם הנכבד הוא האחד | Ibn Ezra on Exod 33:21 (portion of Tissa) | given from memory |
+
+## Part 32
+### Words that look like typing faults
+| Row | Hebrew in the file | Likely reading | Remark |
+|---|---|---|---|
+| 1 | והפעם כמספר | במספר | |
+| 1 | “שהנקודה אינה כ”א … יצאו" | והיא כדרך כלל לכל התמונות … "כי מאתו יצאו" | ⚠1:1; quotation marks out of order |
+| 1 | וגם בשער שיחדנו … שגם למקובלים | | the clause has no verb; "[it is explained]" added |
+| 2 | במרחק ובטבע, פעולת המספר | במרחק, ובטבע פעולת המספר | comma |
+| 2 | תשעיות / תשיעות | | spelling varies |
+| 3 | וקטב פנימי | וקצב | ⚠3:1 |
+| 3 | היותם בכח הפעל | perhaps בכח ובפעל | translated as it stands |
+| 3 | בכח ציורית הרוחנית הכוללים | ציוריה הרוחניים | |
+| 4 | כמה ששמשו | במה ששמשו | |
+| 4 | ובקדמות לשוננו ההברות ההן הדומות לצורה | | elliptical; "those sounds which stood for form in the ancient state of our language" |
+| 8 | על העצמית המונח | העצמות | |
+| 8 | “ויש דבר סמוך … ולחות המים” | | the quotation runs through in the text; "and this is the form, which represents …" taken as Krochmal's gloss; compare with Ibn Ezra on Exod 25-26 |
+| 10 | כדבור קצר | בדבור | |
+| 11 | ער לאין סוף | עד | |
+| 11 | לא תהיה / תהיה יותר פרטית | | read of the form: "be that form more particular or more general" |
+| 12 | ולא תובל | תוכל | |
+| 12 | ואתן לך משל אחר | ואתן לך משל | ⚠12:1; perhaps doubled from row 13 |
+| 13 | ואתן לך משל אחר … משרתים לו | | no quotation marks in the text; put in by the sense |
+| 14 | והיא חיה | perhaps כי אם והיא חיה | "it is one when it is alive" |
+| 14 | בתחמשה דברים | בחמשה | |
+| 16 | יותר כללי ואישי | perhaps אנושי | ⚠16:1 |
+| 16 | וחשוב | וחשוך | ⚠16:2 |
+| 17 | במחשבה וכל פעולת מספר | לכל | |
+| 17 | ובאין שעור קצוב, בא לכלל | no comma | |
+| 25 | כח על ההויה | perhaps כח כל ההויה or כח אל ההויה | "a power for all becoming" |
+| 27 | או כללותו | אך כללותו | ⚠27:1 |
+| 28 | כל אחד להווה בפני עצמו | להויה | |
+| 29 | לקראו ולשומעו | לקוראו | |
+| 31 | יאמר בכח | יאמר ככה | ⚠31:1 |
+| 33 | יצחק הדוד | הדור | ⚠33:1 |
+| 33 | בספר והקבלה | הקבלה | |
+| 36 | ובסקריו | ובמקריו | |
+| 36 | ובשינוי עולמיי | | ⚠36:2; sense not certain |
+| 36 | ושאר הכחות החיוני | החיוניים | |
+| 36 | “ובעבור אלו השינוים … במקריהם | closing quotation mark missing | |
+| 38 | בנקית השכל ותארתו | והארתו | ⚠38:1 |
+| 39 | בכל אחר מהם | אחד | |
+| 40 | לאור אחת חיצוני | אחר | so in part 31, row 25 |
+| 40 | לעין הדק יותר | לענין | ⚠40:1 |
+| 40 | והוא ובביאור דבורי משל | והוא בביאור | |
+| 41 | שאמר, בלאָגיאָס | בלאָגאָס | the *Logos* |
+| 41 | הי' והאחר | והאחד | |
+| 36 | כנגד מחשבתו | | "in respect of his thought"; in Ibn Ezra himself perhaps "according to his thought" |
+### References to check
+| Row | Words | Reference (given or thought of) | Remark |
+|---|---|---|---|
+| 1 | הנה האחד אין לו תמונה | Ibn Ezra on Exod 33 (long commentary) | wording to compare |
+| 4 | דבר הזוגות | cf. Pesachim 109b | the discussion runs 109b-112a |
+| 4 | לפני אחד מה אתה סופר | Sefer Yetzirah 1:7 | numbering varies |
+| 4 | ששה קצות והיכל הקדש; לפיכך חבב שביעי | Sefer Yetzirah, ch. 4 | not given in the English |
+| 4, 8 | בלימה | Job 26:7; Sefer Yetzirah 1 | not given |
+| 8 | כל יש על שני דרכים | Ibn Ezra on Exod 25-26 | place not checked |
+| 11 | ספר הישר, שער ח' | attributed to Rabbenu Tam; gate number not checked | |
+| 14 | בחמשה דברים וכו' | Berakhot 10a | paraphrased; the Gemara: "these five 'Bless, my soul'" |
+| 30 | חכם בצווי; חכם לבך; תחכם באחריתך | Prov 27:11; 23:15; 19:20 | the first is only the one word |
+| 32 | והאדם | Gen 4:1 | Ibn Ezra may have another verse in mind (Gen 2-3) |
+| 33 | חכם לבב | Job 9:4 | |
+| 33 | ארבעה רבנים … יצחק | Sefer ha-Kabbalah of Abraham Ibn Daud | he may count five Isaacs, not four |
+| 36 | שמות ג' מ"ו | Exod 3:15 | ⚠36:1 |
+| 37 | לא יוסיף ולא יגרע | cf. Eccl 3:14 / Deut 13:1 | not given |
+| 38 | השר הגדול | cf. Dan 12:1 | given |
+| 41 | התורה וכסא הכבוד נבראו קודם העולם; ר' אבא | cf. Genesis Rabbah 1:4 | there R. Abba bar Kahana |

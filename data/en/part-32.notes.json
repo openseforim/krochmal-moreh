@@ -1,0 +1,50 @@
+{
+ "1:1": {
+  "he": "“הנה האחד אין לו תמונה” … “שהנקודה אינה כ”א כח מפעל רוחני להתהוות כל תמונה כי מאתו יצאו\"",
+  "note": "The quotation marks in the text are out of order: they take in Krochmal's clause about the point. Read as Ibn Ezra's sentence \"Behold, the one has no figure, and it is in the manner of a general to all the figures, for from it they came forth\", with Krochmal's explanations between its parts."
+ },
+ "3:1": {
+  "he": "וקטב פנימי או חיצוני",
+  "note": "The text has קטב (\"pole\"); read as קצב, \"measure\", which Krochmal joins with number in the section before (לכל קצב ומספר)."
+ },
+ "12:1": {
+  "he": "ואתן לך משל אחר. המובן האמתי",
+  "note": "The same words open the next row, before the parable of the soul, which Krochmal calls the second. Here, before the first parable, אחר (\"another\") may have been repeated by mistake, for \"And I will give you a parable\"."
+ },
+ "16:1": {
+  "he": "ומה שהוא יותר כללי ואישי",
+  "note": "The text has אישי (\"individual\"), which does not go with \"more general\" and stands against \"more particular and a part\". Perhaps אנושי, \"human\". Translated as it stands."
+ },
+ "16:2": {
+  "he": "היותר חלקיי ופרטי וחשוב",
+  "note": "The text has וחשוב (\"and important\"); read as וחשוך, \"and dark\", against \"more luminous\" in the same sentence."
+ },
+ "27:1": {
+  "he": "או כללותו במושגו התבוניי",
+  "note": "The text has או (\"or\"); read as אך, \"but\": each created thing is finite, but the totality of them is infinite."
+ },
+ "31:1": {
+  "he": "רק יאמר בכח",
+  "note": "The text has בכח (\"in potentiality\", \"by force\"); read as ככה, \"thus\": the plural form is right only for the name of the people, \"Israelites\"."
+ },
+ "33:1": {
+  "he": "יצחק הדוד",
+  "note": "The text has הדוד (\"the uncle\" or \"the beloved\"); read as הדור, \"the generation\", which suits a poet's praise of a great rabbi."
+ },
+ "36:1": {
+  "he": "(שמות ג' מ\"ו)",
+  "note": "Exodus 3 has only 22 verses. Probably 3:15 (ט\"ו), Ibn Ezra's long comment on the divine names."
+ },
+ "36:2": {
+  "he": "ובשינוי עולמיי",
+  "note": "Read as \"with perpetual change\". \"With a change of the [lower] world\" is also possible."
+ },
+ "38:1": {
+  "he": "בנקית השכל ותארתו",
+  "note": "The text has ותארתו (\"and its attribute\"); read as והארתו, \"and its illumination\", as in row 41: בנקיון הארת השכל."
+ },
+ "40:1": {
+  "he": "לעין הדק יותר",
+  "note": "The text has לעין (\"to the eye\"); read as לענין, \"in the matter\", since the next words are \"which is the substance of the intellect\"."
+ }
+}
