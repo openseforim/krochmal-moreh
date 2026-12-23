@@ -1,11 +1,11 @@
 {
   "2:1": {
     "he": "המשנה ביומא (מ')",
-    "note": "The saying about the fats of the Sabbath is Mishnah Shabbat 15:3; the reference to Yoma 40 looks wrong (perhaps מ\"ו, 46). Kept as the text gives it."
+    "note": "The Mishnah about the fats of the Sabbath is Shabbat 15:3. The reference to Yoma 40 looks wrong; perhaps מ\"ו, 46: the words are quoted in Yoma 46a. Kept as the text gives it."
   },
   "2:2": {
     "he": "והאיכא יומא דשטי דתלת שנין",
-    "note": "The text has דשטי; read as דשעי, \"of the hours\": the day that adds up from the 8 hours by which twelve lunar months exceed 354 days, in three years. The words \"of three years\" seem to be Krochmal's explanation."
+    "note": "The text has דשטי. The Talmud (Arakhin 9b) has והאיכא יומא דשעי, \"But there is the day of the hours\", and so it is read here: the day that adds up from the 8 hours by which twelve lunar months exceed 354 days, in three years. The words \"of three years\" are not in the Talmud; they seem to be Krochmal's explanation."
   },
   "3:1": {
     "he": "כ\"ט י\"ב תשצ\"ג",
@@ -21,7 +21,7 @@
   },
   "5:3": {
     "he": "וחד תני השובה",
-    "note": "The text has השובה here and again in the correction, so that nothing would be corrected. Read here as חשובה (*ḥashuvah*, \"esteemed\"), which the end of the paragraph calls for, and in the correction as השובה (*ha-shuvah*, \"the torch\")."
+    "note": "The text has השובה here and again in the correction, so that nothing would be corrected. The Talmud (Sukkah 50b) has חשובה (*ḥashuvah*, \"esteemed\"), and so it is read here; in the correction it is read as השובה (*ha-shuvah*, \"the torch\")."
   },
   "7:1": {
     "he": "הדורות משלמה עד יכניה באמת שבעה עשר",
@@ -61,11 +61,11 @@
   },
   "16:1": {
     "he": "ר' אליעזר בן ערך",
-    "note": "So in the text, throughout the paragraph; the disciple's name is Eleazar ben Arakh (Mishnah Avot 2:8)."
+    "note": "So in the text, throughout the paragraph; the disciple's name is Eleazar ben Arakh (Mishnah Avot 2:8), and so the midrash has it."
   },
   "16:2": {
     "he": "ולא ידע להשיבן בליפתן ... ב' תבשילין לפותין זה בזה",
-    "note": "The end of the midrash is uncertain; the second בליפתן may belong to the words of R. Eliezer and R. Yose, as an explanation of *leftan*."
+    "note": "The midrash (Kohelet Rabbah 7:7) has the same words, and its end is uncertain; the second בלפתן may belong to the words of R. Eliezer and R. Yose, as an explanation of *leftan*."
   },
   "36:1": {
     "he": "עד כי בשתי מהם",
@@ -80,8 +80,8 @@
     "note": "The text has גר; read as נר, \"lamp\" (cf. 2 Sam 21:17)."
   },
   "39:2": {
-    "he": "שרש השכל והמדע; העיקר בינותי מתוקף שאלתו",
-    "note": "The division of the sentence is uncertain; שרש השכל והמדע is taken as a title of the man addressed."
+    "he": "ביחוד לשון אביהם של ישראל רב האי ז\"ל: דהנהו מילי דר' טרפון",
+    "note": "In the responsum as Sefaria has it (Teshuvot HaRambam 163), these words are Maimonides' own; the quotation from Rav Hai comes after them and speaks of circumcising the sons of the Karaites on the Sabbath."
   },
   "40:1": {
     "he": "ע\"י התרתרים",
@@ -89,7 +89,7 @@
   },
   "41:1": {
     "he": "אינם בכלל מינים דפקרי בעיקר",
-    "note": "The text has דפקרי (\"who break loose\"); read as דכפרי, \"who deny\", as in the words of Rav Hai quoted above."
+    "note": "The text has דפקרי (\"who break loose\"); read as דכפרי, \"who deny\", as in the words quoted above in row 39 and in the responsum itself (Teshuvot HaRambam 163)."
   },
   "47:1": {
     "he": "דיא רעדוקציאָן",
